@@ -1,0 +1,17 @@
+<!-- @dsCard group="Components" viewport="700x330" name="Feedback" subtitle="Dialog · Toast · Tooltip" -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{padding:20px;box-sizing:border-box}.r{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.k{font:var(--text-code);font-size:11px;color:var(--fg-3);width:74px}svg.lucide{width:16px;height:16px}</style></head><body><div id="root"></div>
+<script type="text/babel">
+const NS=window.NKisiDesignSystem_ca5d07;
+const I=({n})=><i data-lucide={n}></i>;
+function App(){const {Dialog,Toast,Tooltip,Button,IconButton}=NS;return (<>
+<div style={{display:'flex',gap:20,alignItems:'flex-start'}}><Dialog inline width={330} title="Archive object?" onClose={()=>{}} actions={<><Button variant="ghost" size="sm">Cancel</Button><Button size="sm">Archive</Button></>}>It will leave the public collection. You can restore it later.</Dialog>
+<div style={{display:'flex',flexDirection:'column',gap:10,flex:1}}><Toast tone="success" title="Saved" onClose={()=>{}} style={{width:'100%'}}>Collection updated.</Toast><Toast tone="danger" style={{width:'100%'}}>Upload failed. Try again.</Toast>
+<div style={{paddingTop:40,paddingLeft:30}}><Tooltip open content="Copy link"><IconButton variant="secondary" label="Copy"><I n="link"/></IconButton></Tooltip></div></div></div></>);}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);setTimeout(()=>window.lucide&&lucide.createIcons(),60);
+</script></body></html>

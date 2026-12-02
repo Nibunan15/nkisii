@@ -1,0 +1,211 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Founder intro · GSAP iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+body{margin:0;background:#0A1213;color:var(--fg-1);font-family:var(--font-sans)}a{color:var(--teal-400)}a:hover{color:var(--teal-300)}
+.top{position:sticky;top:0;z-index:50;display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 12px;background:#141C1D;border-bottom:1px solid #3A4A4C}
+.btn{white-space:nowrap;height:36px;display:inline-flex;align-items:center;padding:0 14px;font:700 14px var(--font-sans);text-decoration:none;border:1px solid #3A4A4C;background:#24302F;color:#E6EEEE;cursor:pointer}
+.btn.p{background:#44E0E2;border-color:#44E0E2;color:#070E0F}
+.wrap{max-width:1320px;margin:0 auto;padding:40px 24px 160px;display:flex;flex-direction:column;gap:96px}
+.var{display:flex;flex-direction:column;gap:18px}
+.head{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.bdg{padding:8px 12px;background:#44E0E2;color:#070E0F;font:700 20px/1 var(--font-mono)}
+.ttl{font:600 26px/1.2 var(--font-sans);white-space:nowrap}
+.dsc{font-size:16px;line-height:1.5;color:var(--ink-300);max-width:900px;text-wrap:pretty}
+.fi{position:relative;overflow:hidden;background:var(--ink-950);border:1px solid #3A4A4C;min-height:720px;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(40px,5vw,80px);padding:clamp(48px,6vw,80px) clamp(24px,6vw,88px);align-items:center;box-sizing:border-box}
+@media(max-width:1100px){.fi{grid-template-columns:minmax(0,1fr);gap:56px}.frame{max-width:360px}}
+.frame{position:relative;width:100%;max-width:400px;aspect-ratio:3/4;justify-self:center;z-index:2}
+.photo{position:absolute;inset:0;overflow:hidden;background:#13201f;color:var(--fg-3)}
+.pz{position:absolute;inset:0}
+.photo image-slot{position:absolute;inset:0;width:100%;height:100%;display:block}
+.copy{position:relative;z-index:4;display:flex;flex-direction:column;gap:22px;min-width:0}
+.eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent);display:flex;gap:12px;align-items:center}
+.eb i{display:block;width:40px;height:1px;background:var(--teal-400)}
+.nm{margin:0;font:var(--text-display);font-size:clamp(44px,5.6vw,78px);line-height:1;letter-spacing:var(--ls-display);color:var(--fg-1)}
+.wd{display:inline-block;white-space:nowrap}.ch{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}.ch>span{display:inline-block;transform-origin:0 100%}
+.role{font:700 13px var(--font-mono);letter-spacing:.12em;color:var(--fg-3)}
+.q{margin:0;font:var(--text-h2);font-size:clamp(22px,2.2vw,28px);color:var(--fg-1);text-wrap:balance}.q .w{display:inline-block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--border-1);border:1px solid var(--border-1)}
+.st{background:var(--ink-950);padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.st{min-width:0}.st b{font:700 clamp(22px,2.6vw,34px)/1 var(--font-display,serif);white-space:nowrap;color:var(--teal-400)}.st span{font:700 11px/1.35 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3)}
+.creds{display:flex;flex-wrap:wrap;gap:8px}.creds span{padding:8px 12px;border:1px solid var(--border-1);font:600 13px var(--font-sans);color:var(--fg-2)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}.cta{height:48px;padding:0 22px;display:inline-flex;align-items:center;font:700 15px var(--font-sans);text-decoration:none;background:var(--teal-400);color:#04191A}.cta:hover{color:#04191A;background:var(--teal-300)}.cta.s{background:transparent;color:var(--fg-1);border:1px solid var(--border-2)}.cta.s:hover{color:var(--fg-1);border-color:var(--teal-400)}
+.gl{position:absolute;left:0;right:0;height:1px;background:rgba(68,224,226,.16);transform-origin:left;pointer-events:none}
+.gv{position:absolute;top:0;bottom:0;width:1px;background:rgba(68,224,226,.12);transform-origin:top;pointer-events:none}
+.iris{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+.bl{position:absolute;inset:-1px}
+.amark{position:absolute;left:27%;top:27%;width:46%;z-index:4;pointer-events:none;filter:drop-shadow(0 0 24px rgba(68,224,226,.5))}
+.ring{position:absolute;inset:-16px;width:calc(100% + 32px);height:calc(100% + 32px);overflow:visible;pointer-events:none}
+.corner{position:absolute;width:22px;height:22px;border-color:#44E0E2;border-style:solid;border-width:0;pointer-events:none}
+.sig{position:absolute;left:0;top:0;pointer-events:none;z-index:3;overflow:visible;filter:drop-shadow(0 0 6px rgba(68,224,226,.7))}
+.mq{position:absolute;left:0;bottom:36px;display:flex;white-space:nowrap;pointer-events:none;z-index:0}
+.mq span{font:700 180px/1 var(--font-display,serif);letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.14);padding-right:60px}
+.shards{position:absolute;inset:0;pointer-events:none;z-index:5;perspective:900px}
+.sh{position:absolute;background-repeat:no-repeat;will-change:transform}
+.sh .tn{position:absolute;inset:0;opacity:0;box-shadow:inset 0 0 0 1px rgba(234,252,252,.18)}
+.curt{position:absolute;inset:0;display:flex;pointer-events:none;z-index:3}.curt i{flex:1;display:block}
+.plate{position:absolute;left:0;top:0;bottom:0;width:46%;background:linear-gradient(180deg,#0F2729,#0A1A1C);border-right:1px solid rgba(68,224,226,.25);pointer-events:none;z-index:0}
+.idx{position:absolute;right:-28px;top:-40px;font:700 120px/1 var(--font-display,serif);color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.5);pointer-events:none;z-index:4}
+.slc{position:absolute;inset:0;overflow:hidden}.slc image-slot{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hud{position:absolute;font:700 11px var(--font-mono);letter-spacing:.12em;color:var(--fg-accent);white-space:nowrap;pointer-events:none;z-index:6}.hud b{font-weight:700;color:var(--fg-1)}.hud-t{left:0;top:-36px}.hud-b{left:0;bottom:-36px}.hud-r{right:0;bottom:-36px}
+.veil{position:absolute;inset:0;z-index:2;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(68,224,226,.13) 0 1px,transparent 1px 4px),linear-gradient(rgba(8,26,28,.82),rgba(8,26,28,.92))}
+.scan .trail{position:absolute;left:10%;right:10%;bottom:2px;height:70px;background:linear-gradient(to top,rgba(68,224,226,.28),rgba(68,224,226,0));pointer-events:none}
+.slc .fl{position:absolute;inset:0;background:linear-gradient(90deg,rgba(68,224,226,0),rgba(68,224,226,.75),rgba(234,252,252,.9));opacity:0;pointer-events:none;mix-blend-mode:screen}
+.caret{position:absolute;left:0;top:.08em;width:.07em;height:.86em;background:#44E0E2;box-shadow:0 0 14px #44E0E2;opacity:0;pointer-events:none}
+.log{position:absolute;left:18px;right:18px;bottom:18px;z-index:4;display:flex;flex-direction:column;gap:7px;font:600 12px/1.3 var(--font-mono);color:var(--teal-300);pointer-events:none}.log span{white-space:nowrap;overflow:hidden;min-height:1.3em}
+.log{position:absolute;left:18px;right:18px;bottom:18px;z-index:4;display:flex;flex-direction:column;gap:7px;font:600 12px/1.3 var(--font-mono);color:var(--teal-300);pointer-events:none}.log span{white-space:nowrap;overflow:hidden;min-height:1.3em}
+.stamp{position:absolute;right:-20px;top:30px;z-index:6;padding:8px 12px;border:2px solid #44E0E2;color:#44E0E2;font:700 13px var(--font-mono);letter-spacing:.16em;background:rgba(8,26,28,.88);transform:rotate(-6deg);pointer-events:none;box-shadow:0 0 24px rgba(68,224,226,.35)}
+.scan{position:absolute;left:-10%;right:-10%;height:2px;background:#44E0E2;box-shadow:0 0 18px #44E0E2;pointer-events:none;z-index:5;opacity:0}
+.glow{position:absolute;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(68,224,226,.18),transparent 70%)}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="image-slot.js"></script></head><body>
+<div class="top"><a class="btn p" href="Website.html" target="_self">← Back to website</a><a class="btn" href="FounderBirdRevealIterations.html">Bird reveal</a><a class="btn" href="AboutFounderIterations.html">About founder 3D</a><span style="width:1px;height:20px;background:#3A4A4C;margin:0 6px"></span><a class="btn" href="#1a">1a · Aperture</a><a class="btn" href="#1b">1b · Signal line</a><a class="btn" href="#1c">1c · Mark → founder</a><a class="btn" href="#1d">1d · Curtain</a><a class="btn" href="#1e">1e · Decode</a></div>
+<div class="wrap">
+<div class="var" id="1a"><div class="head"><span class="bdg">1a</span><span class="ttl">Aperture</span><button class="btn" data-replay="a">↻ Replay</button></div><span class="dsc">Grid lines sweep in, faceted teal blades close around the N’kisi mark like a camera iris, the mark spins away and the blades swirl open on the portrait. Name rises letter by letter, quote un-blurs word by word, stats count up.</span>
+<section class="fi" id="sa"><div class="gl" style="top:18%"></div><div class="gl" style="top:82%"></div><div class="gv" style="left:50%"></div><div class="glow" style="left:-120px;top:40px;width:720px;height:720px"></div>
+<div class="frame"><div class="photo"><div class="pz"><image-slot id="founder-photo" shape="rect" fit="cover" placeholder="Drop Ajith's portrait"></image-slot></div></div><div class="iris"></div><img class="amark" src="assets/nkisi-mark.png" alt=""><svg class="ring"><rect x="1" y="1" width="calc(100% - 2px)" height="calc(100% - 2px)" fill="none" stroke="#44E0E2" stroke-width="1.5"></rect></svg></div>
+<div class="copy"></div></section></div>
+<div class="var" id="1b"><div class="head"><span class="bdg">1b</span><span class="ttl">Signal line</span><button class="btn" data-replay="b">↻ Replay</button></div><span class="dsc">A glowing teal line enters from the left edge, splits to trace the portrait frame from both sides, then runs on to underline his name. The photo opens from the centre as the frame closes; a giant outlined name drifts behind.</span>
+<section class="fi" id="sb"><div class="mq"><span>AJITH SELVARAJU</span><span>FOUNDER · CEO</span><span>AJITH SELVARAJU</span><span>FOUNDER · CEO</span></div>
+<div class="frame"><div class="photo"><div class="pz"><image-slot id="founder-photo" shape="rect" fit="cover" placeholder="Drop Ajith's portrait"></image-slot></div></div></div>
+<div class="copy"></div></section></div>
+<div class="var" id="1c"><div class="head"><span class="bdg">1c</span><span class="ttl">Mark → founder</span><button class="btn" data-replay="c">↻ Replay</button></div><span class="dsc">The N’kisi parrot mark assembles in the centre, shatters into 20 faceted shards that tumble through space, then lock into the portrait frame as a teal mosaic. The tiles flip away from the centre to reveal the founder — the brand literally becomes the person.</span>
+<section class="fi" id="sc"><div class="glow" style="left:50%;top:50%;width:760px;height:760px;margin:-380px 0 0 -380px"></div>
+<div class="frame"><div class="photo"><div class="pz"><image-slot id="founder-photo" shape="rect" fit="cover" placeholder="Drop Ajith's portrait"></image-slot></div></div><span class="corner" style="left:-14px;top:-14px;border-top-width:2px;border-left-width:2px"></span><span class="corner" style="right:-14px;top:-14px;border-top-width:2px;border-right-width:2px"></span><span class="corner" style="left:-14px;bottom:-14px;border-bottom-width:2px;border-left-width:2px"></span><span class="corner" style="right:-14px;bottom:-14px;border-bottom-width:2px;border-right-width:2px"></span></div>
+<div class="copy"></div><div class="shards"></div></section></div>
+<div class="var" id="1d"><div class="head"><span class="bdg">1d</span><span class="ttl">Curtain</span><button class="btn" data-replay="d">↻ Replay</button></div><span class="dsc">A dark plate wipes in, five teal curtain strips rise in staggered shades and then lift away one by one to unveil the portrait, while a large outlined “01” settles on the corner. Editorial, calm and premium.</span>
+<section class="fi" id="sd"><div class="plate"></div>
+<div class="frame"><div class="photo"><div class="pz"><image-slot id="founder-photo" shape="rect" fit="cover" placeholder="Drop Ajith's portrait"></image-slot></div><div class="curt"><i style="background:#083238"></i><i style="background:#106570"></i><i style="background:#15828D"></i><i style="background:#1DB1BA"></i><i style="background:#44E0E2"></i></div></div><span class="idx">01</span></div>
+<div class="copy"></div></section></div>
+<div class="var" id="1e"><div class="head"><span class="bdg">1e</span><span class="ttl">Decode</span><button class="btn" data-replay="e">↻ Replay</button></div><span class="dsc">v2 — an identity-scan sequence. HUD brackets lock on, eight slices glide in with a teal colour-split glitch, a scan line sweeps down and develops the photo from a dark scan-line veil. Scan/match counters hit 100%, and his name and title decode from random characters.</span>
+<section class="fi" id="se"><div class="glow eglow" style="left:-160px;top:20px;width:800px;height:800px;opacity:0"></div><div class="gl" style="top:50%"></div>
+<div class="frame"><div class="photo slices"></div><div class="veil"></div><div class="scan"><span class="trail"></span></div><span class="corner hc" style="left:-14px;top:-14px;border-top-width:2px;border-left-width:2px"></span><span class="corner hc" style="right:-14px;top:-14px;border-top-width:2px;border-right-width:2px"></span><span class="corner hc" style="left:-14px;bottom:-14px;border-bottom-width:2px;border-left-width:2px"></span><span class="corner hc" style="right:-14px;bottom:-14px;border-bottom-width:2px;border-right-width:2px"></span><span class="hud hud-t">N’KISI / FOUNDER-001</span><span class="hud hud-b">SCAN <b class="sv">000</b>%</span><span class="hud hud-r">MATCH <b class="mv">0</b>%</span></div>
+<div class="copy"></div></section></div>
+</div>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const COPY='<div class="eb"><i></i><span>About the founder</span></div><h2 class="nm">Ajith Selvaraju</h2><span class="role">FOUNDER &amp; CEO · N’KISI GLOBAL CONSULTING</span><blockquote class="q">“Clarity in thinking creates excellence in execution.”</blockquote><div class="stats"><div class="st"><b data-to="12000" data-suf="+">12,000+</b><span>Individuals trained</span></div><div class="st"><b data-to="2020" data-from="1990" data-raw="1">2020</b><span>Founded N’kisi</span></div><div class="st"><b data-to="2023" data-from="1990" data-raw="1">2023</b><span>TN Startup Award · Title Winner</span></div></div><div class="creds"><span>IIPE, Canada — Certified Trainer</span><span>Life Academy — GOAL Facilitator</span><span>MBA · Knowledge Business School</span><span>PSG College of Technology</span></div><div class="ctas"><a class="cta" href="#">Read founder’s profile</a><a class="cta s" href="#">Work with Ajith</a></div>';
+document.querySelectorAll('.copy').forEach(c=>{c.innerHTML=COPY;const n=c.querySelector('.nm');n.innerHTML=n.textContent.split(' ').map(w=>'<span class="wd">'+[...w].map(ch=>'<span class="ch"><span>'+ch+'</span></span>').join('')+'</span>').join(' ');const q=c.querySelector('.q');q.innerHTML=q.textContent.split(' ').map(w=>'<span class="w">'+w+'</span>').join(' ')});
+const fmt=(b,v)=>(b.dataset.raw?Math.round(v):Math.round(v).toLocaleString('en-IN'))+(b.dataset.suf||'');
+function textTL(c,opt){const $=s=>c.querySelectorAll(s);const tl=gsap.timeline();
+tl.fromTo($('.eb i'),{scaleX:0},{scaleX:1,transformOrigin:'left',duration:.6,ease:'expo.out'})
+.fromTo($('.eb span'),{opacity:0,x:-10},{opacity:1,x:0,duration:.5},'<.1')
+.add(opt&&opt.noRise?gsap.to({},{duration:.9}):gsap.fromTo($('.ch>span'),{yPercent:115,rotate:12},{yPercent:0,rotate:0,duration:.9,stagger:.035,ease:'expo.out'}),'<.05')
+.fromTo($('.role'),{opacity:0,letterSpacing:'.42em'},{opacity:1,letterSpacing:'.12em',duration:1,ease:'expo.out'},'-=.6')
+.fromTo($('.q .w'),{opacity:0,y:14,filter:'blur(6px)'},{opacity:1,y:0,filter:'blur(0px)',duration:.6,stagger:.05,ease:'power3.out'},'-=.6')
+.fromTo($('.st'),{opacity:0,y:24},{opacity:1,y:0,duration:.6,stagger:.1,ease:'power3.out'},'-=.3');
+$('.st b').forEach((b,i)=>{const from=+(b.dataset.from||0),o={v:from};b.textContent=fmt(b,from);tl.to(o,{v:+b.dataset.to,duration:1.5,ease:'power2.out',onUpdate:()=>b.textContent=fmt(b,o.v)},i?'<.12':'<')});
+tl.fromTo($('.creds span'),{opacity:0,x:-16},{opacity:1,x:0,duration:.45,stagger:.07,ease:'power2.out'},'-=1.1')
+.fromTo($('.cta'),{opacity:0,y:16},{opacity:1,y:0,duration:.5,stagger:.08,ease:'back.out(1.8)'},'-=.3');return tl}
+const rel=(el,sec)=>{const a=el.getBoundingClientRect(),b=sec.getBoundingClientRect();return {x:a.left-b.left,y:a.top-b.top,w:a.width,h:a.height}};
+
+/* 1a Aperture */
+(()=>{const iris=document.querySelector('#sa .iris');const P=[[0,0],[50,0],[100,0],[100,50],[100,100],[50,100],[0,100],[0,50]];const C=[['#15828D','#0C4A52'],['#1DB1BA','#106570'],['#106570','#083238'],['#44E0E2','#15828D']];
+P.forEach((p,i)=>{const q=P[(i+1)%8];const d=document.createElement('div');d.className='bl';d.style.clipPath=`polygon(50% 50%, ${p[0]}% ${p[1]}%, ${q[0]}% ${q[1]}%)`;d.style.background=`linear-gradient(${i*45}deg,${C[i%4][0]},${C[i%4][1]})`;iris.appendChild(d)})})();
+function buildA(sec){const tl=gsap.timeline({paused:true});const bl=sec.querySelectorAll('.bl'),mark=sec.querySelector('.amark'),pz=sec.querySelector('.pz'),rc=sec.querySelector('.ring rect');const f=sec.querySelector('.frame').getBoundingClientRect();const len=2*(f.width+f.height+64);rc.style.strokeDasharray=len;
+tl.fromTo(sec.querySelectorAll('.gl'),{scaleX:0},{scaleX:1,duration:1.3,stagger:.1,ease:'expo.inOut'})
+.fromTo(sec.querySelectorAll('.gv'),{scaleY:0},{scaleY:1,duration:1.3,ease:'expo.inOut'},'<.1')
+.fromTo(bl,{scale:0,rotation:150,opacity:0},{scale:1,rotation:0,opacity:1,duration:1.1,stagger:.05,ease:'expo.out'},.2)
+.fromTo(mark,{scale:0,opacity:0,rotation:-40},{scale:1,opacity:1,rotation:0,duration:.8,ease:'back.out(2)'},.7)
+.to(mark,{scale:.25,opacity:0,rotation:220,duration:.55,ease:'power3.in'},'+=.6')
+.to(bl,{rotation:-60,scale:2.8,opacity:0,duration:1.3,stagger:{each:.035,from:'random'},ease:'expo.inOut'},'<.15')
+.fromTo(pz,{scale:1.35,filter:'brightness(.35)'},{scale:1,filter:'brightness(1)',duration:2,ease:'expo.out'},'<.35')
+.fromTo(rc,{strokeDashoffset:len},{strokeDashoffset:0,duration:1.5,ease:'expo.inOut'},'<')
+.add(textTL(sec.querySelector('.copy')),'<.2');return tl}
+
+/* 1b Signal line */
+const mq=gsap.to('#sb .mq',{xPercent:-50,duration:40,ease:'none',repeat:-1});
+function buildB(sec){sec.querySelector('.sig')?.remove();const S=sec.getBoundingClientRect(),W=S.width,H=S.height;const f=rel(sec.querySelector('.frame'),sec),n=rel(sec.querySelector('.nm'),sec);
+const lm=[f.x,f.y+f.h/2],rm=[f.x+f.w,f.y+f.h/2],uy=n.y+n.h+8;
+const dA=`M -10 ${lm[1]+60} C ${lm[0]*.35} ${lm[1]-140}, ${lm[0]*.7} ${lm[1]+140}, ${lm[0]} ${lm[1]}`;
+const dT=`M ${lm[0]} ${lm[1]} L ${f.x} ${f.y} L ${f.x+f.w} ${f.y} L ${rm[0]} ${rm[1]} C ${rm[0]+50} ${rm[1]}, ${n.x-50} ${uy}, ${n.x} ${uy} L ${n.x+n.w} ${uy}`;
+const dB=`M ${lm[0]} ${lm[1]} L ${f.x} ${f.y+f.h} L ${f.x+f.w} ${f.y+f.h} L ${rm[0]} ${rm[1]}`;
+const ns='http://www.w3.org/2000/svg';const svg=document.createElementNS(ns,'svg');svg.setAttribute('class','sig');svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+const mk=d=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#44E0E2');p.setAttribute('stroke-width','2');svg.appendChild(p);const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L;return [p,L]};
+const [pA,LA]=mk(dA),[pT,LT]=mk(dT),[pB,LB]=mk(dB);const dot=document.createElementNS(ns,'circle');dot.setAttribute('r','5');dot.setAttribute('fill','#EAFCFC');svg.appendChild(dot);sec.appendChild(svg);
+const v=900;const follow=(p,L)=>function(){const pt=p.getPointAtLength(L*this.progress());dot.setAttribute('cx',pt.x);dot.setAttribute('cy',pt.y)};
+const photo=sec.querySelector('.photo');const tl=gsap.timeline({paused:true});
+tl.fromTo('#sb .mq',{opacity:0},{opacity:1,duration:1.2},0)
+.fromTo(dot,{opacity:0},{opacity:1,duration:.2},0)
+.fromTo(photo,{clipPath:'inset(50% 0% 50% 0%)'},{clipPath:'inset(50% 0% 50% 0%)',duration:.01},0)
+.fromTo(pA,{strokeDashoffset:LA},{strokeDashoffset:0,duration:LA/v,ease:'power1.in',onUpdate:follow(pA,LA)},.1)
+.fromTo(pB,{strokeDashoffset:LB},{strokeDashoffset:0,duration:LB/v,ease:'none'})
+.fromTo(pT,{strokeDashoffset:LT},{strokeDashoffset:0,duration:LT/v,ease:'power1.out',onUpdate:follow(pT,LT)},'<')
+.to(photo,{clipPath:'inset(0% 0% 0% 0%)',duration:1.3,ease:'expo.inOut'},'<'+(LB/v*.85))
+.fromTo(sec.querySelector('.pz'),{scale:1.2},{scale:1,duration:1.8,ease:'expo.out'},'<')
+.to(dot,{attr:{r:14},opacity:0,duration:.6,ease:'power2.out'},'>-.1')
+.add(textTL(sec.querySelector('.copy')),'<-'+(LT/v*.55));return tl}
+
+/* 1c Mark → founder */
+function buildC(sec){const box=sec.querySelector('.shards');box.innerHTML='';const S=sec.getBoundingClientRect(),W=S.width,H=S.height;const f=rel(sec.querySelector('.frame'),sec);
+const mw=Math.min(300,W*.34),mh=mw*399/340,mx=(W-mw)/2,my=(H-mh)/2,C=4,R=5;const pal=['#0C4A52','#106570','#15828D','#1DB1BA','#44E0E2'];const tiles=[];
+for(let r=0;r<R;r++)for(let c=0;c<C;c++){const d=document.createElement('div');d.className='sh';Object.assign(d.style,{left:mx+c*mw/C+'px',top:my+r*mh/R+'px',width:mw/C+'px',height:mh/R+'px',backgroundImage:'url(assets/nkisi-mark.png)',backgroundSize:`${mw}px ${mh}px`,backgroundPosition:`${-c*mw/C}px ${-r*mh/R}px`});const t=document.createElement('div');t.className='tn';t.style.background=`linear-gradient(${gsap.utils.random(0,360)}deg,${pal[(r+c)%5]},${pal[(r+c+2)%5]})`;d.appendChild(t);box.appendChild(d);tiles.push(d)}
+const tins=tiles.map(t=>t.firstChild),photo=sec.querySelector('.photo'),cor=sec.querySelectorAll('.corner'),tl=gsap.timeline({paused:true});
+tl.set(photo,{opacity:0}).fromTo(cor,{opacity:0,scale:.4},{opacity:0,scale:.4,duration:.01},0)
+.fromTo(tiles,{opacity:0,scale:.3,rotation:()=>gsap.utils.random(-40,40)},{opacity:1,scale:1,rotation:0,duration:.8,stagger:{each:.025,from:'center'},ease:'back.out(1.6)'},.1)
+.to(tiles,{x:()=>gsap.utils.random(-W*.34,W*.34),y:()=>gsap.utils.random(-H*.32,H*.32),rotation:()=>gsap.utils.random(-220,220),rotationX:()=>gsap.utils.random(-60,60),scale:()=>gsap.utils.random(.55,1.15),duration:1.1,ease:'power3.out',stagger:{each:.012,from:'center'}},'+=.55')
+.to(tins,{opacity:1,duration:.7,stagger:.012},'<.1')
+.to(tiles,{left:i=>f.x+(i%C)*f.w/C,top:i=>f.y+Math.floor(i/C)*f.h/R,width:f.w/C+.5,height:f.h/R+.5,x:0,y:0,rotation:0,rotationX:0,scale:1,duration:1.25,ease:'expo.inOut',stagger:{each:.03,from:'random'}},'+=.1')
+.set(photo,{opacity:1})
+.to(tiles,{rotationY:92,opacity:0,duration:.6,ease:'power2.in',stagger:{grid:[R,C],from:'center',each:.06}},'+=.2')
+.fromTo(sec.querySelector('.pz'),{scale:1.15},{scale:1,duration:1.6,ease:'expo.out'},'<')
+.to(cor,{opacity:1,scale:1,duration:.6,stagger:.06,ease:'back.out(2)'},'<.3')
+.add(textTL(sec.querySelector('.copy')),'<');return tl}
+
+/* 1d Curtain */
+function buildD(sec){const st=sec.querySelectorAll('.curt i'),tl=gsap.timeline({paused:true});
+tl.fromTo(sec.querySelector('.plate'),{scaleX:0},{scaleX:1,transformOrigin:'left',duration:1.1,ease:'expo.inOut'})
+.fromTo(st,{scaleY:0},{scaleY:1,transformOrigin:'50% 100%',duration:.7,stagger:.08,ease:'expo.out'},'-=.5')
+.to(st,{scaleY:0,transformOrigin:'50% 0%',duration:.9,stagger:.1,ease:'expo.inOut'},'+=.25')
+.fromTo(sec.querySelector('.pz'),{scale:1.25,yPercent:6},{scale:1,yPercent:0,duration:1.8,ease:'expo.out'},'<')
+.fromTo(sec.querySelector('.idx'),{opacity:0,y:40},{opacity:1,y:0,duration:1,ease:'expo.out'},'<.4')
+.add(textTL(sec.querySelector('.copy')),'<');return tl}
+
+/* 1e Decode */
+(()=>{const box=document.querySelector('#se .slices');for(let i=0;i<8;i++){const d=document.createElement('div');d.className='slc';d.style.clipPath=`inset(${i*12.5}% 0 ${100-(i+1)*12.5-.3}% 0)`;d.innerHTML='<image-slot id="founder-photo" shape="rect" fit="cover" placeholder="'+(i===3?"Drop Ajith's portrait":'')+'"></image-slot><i class="fl"></i>';box.appendChild(d)}})();
+const GL='ABCDEFGHJKLMNPQRSTUVWXYZ0123456789#%&@';
+function decodeName(tl,c,pos){const nm=c.querySelector('.nm');nm.style.position='relative';let cr=nm.querySelector('.caret');if(!cr){cr=document.createElement('span');cr.className='caret';nm.appendChild(cr)}
+const fg=getComputedStyle(nm).color,chs=[...nm.querySelectorAll('.ch>span')];
+chs.forEach(e=>{e.dataset.c=e.dataset.c||e.textContent;e.textContent=e.dataset.c;const w=e.parentNode;w.style.width='';w.style.width=w.getBoundingClientRect().width+'px';w.style.textAlign='center'});
+const pos2=chs.map(e=>{const w=e.parentNode;return [w.offsetLeft+w.offsetWidth+6,w.offsetTop]});
+tl.addLabel('nm',pos);tl.fromTo(cr,{opacity:0,x:pos2[0][0]-30,y:pos2[0][1]},{opacity:1,duration:.08},'nm');let end=0;
+chs.forEach((e,i)=>{const o={p:0},st=i*.07+Math.random()*.05,d=.3+Math.random()*.2;end=Math.max(end,st+d);let last=-1;
+tl.fromTo(e,{opacity:0,y:-8,color:'#44E0E2',scale:1},{opacity:1,y:0,duration:.18,ease:'power2.out'},'nm+='+st)
+.fromTo(o,{p:0},{p:1,duration:d,ease:'none',onStart:()=>gsap.set(cr,{x:pos2[i][0],y:pos2[i][1]}),onUpdate:()=>{const k=o.p<1?Math.floor(o.p*7):99;if(k===last)return;last=k;e.textContent=k===99?e.dataset.c:GL[Math.floor(Math.random()*GL.length)]},onComplete:()=>{e.textContent=e.dataset.c}},'nm+='+st)
+.fromTo(e,{scale:1.3},{scale:1,duration:.45,ease:'back.out(3)',immediateRender:false},'nm+='+(st+d))
+.to(e,{color:fg,duration:.5,ease:'power2.out',clearProps:'color'},'<')});
+tl.to(cr,{opacity:0,duration:.12,repeat:3,yoyo:true},'nm+='+end).set(cr,{opacity:0})
+.to(nm,{keyframes:[{textShadow:'-4px 0 0 rgba(68,224,226,.9), 4px 0 0 rgba(186,244,244,.6)',x:3,duration:.05},{textShadow:'3px 0 0 rgba(68,224,226,.9), -3px 0 0 rgba(186,244,244,.6)',x:-2,duration:.05},{textShadow:'0px 0 0 rgba(68,224,226,0), 0px 0 0 rgba(186,244,244,0)',x:0,duration:.1}]},'nm+='+(end+.15))}
+function decode(tl,els,dur,pos){els.forEach(e=>{e.dataset.c=e.dataset.c||e.textContent});const o={p:0};tl.fromTo(o,{p:0},{p:1,duration:dur,ease:'none',onUpdate:()=>els.forEach(e=>{const t=e.dataset.c,k=o.p*t.length;e.textContent=[...t].map((c,i)=>c===' '||i<k?c:GL[Math.floor(Math.random()*GL.length)]).join('')}),onComplete:()=>els.forEach(e=>e.textContent=e.dataset.c)},pos)}
+function buildE(sec){const $=q=>sec.querySelectorAll(q),sl=$('.slc'),scan=sec.querySelector('.scan'),veil=sec.querySelector('.veil'),c=sec.querySelector('.copy'),sv=sec.querySelector('.sv'),mv=sec.querySelector('.mv');
+const chs=[...c.querySelectorAll('.ch>span')];const tl=gsap.timeline({paused:true}),cnt={s:0,m:0};sv.textContent='000';mv.textContent='0';
+const CS='drop-shadow(-9px 0 0 rgba(68,224,226,.85)) drop-shadow(9px 0 0 rgba(186,244,244,.55))',C0='drop-shadow(0px 0 0 rgba(68,224,226,0)) drop-shadow(0px 0 0 rgba(186,244,244,0))';
+tl.fromTo(sec.querySelector('.gl'),{scaleX:0},{scaleX:1,duration:1,ease:'expo.inOut'})
+.fromTo($('.hc'),{opacity:0,scale:2.2},{opacity:1,scale:1,duration:.6,stagger:.06,ease:'expo.out'},'-=.6')
+.fromTo($('.hud'),{opacity:0,y:6},{opacity:1,y:0,duration:.4,stagger:.08},'<.2')
+.add(()=>{},'hudIn')
+.fromTo(veil,{clipPath:'inset(0% 0% 0% 0%)',opacity:0},{clipPath:'inset(0% 0% 0% 0%)',opacity:1,duration:.3},'<')
+.fromTo(sl,{xPercent:i=>i%2?110:-110,opacity:0,skewX:i=>i%2?-24:24},{xPercent:0,opacity:1,skewX:0,duration:.9,stagger:.06,ease:'expo.out'},'<')
+.fromTo($('.slc .fl'),{opacity:1,scaleX:i=>i%2?-1:1},{opacity:0,duration:.7,stagger:.06,ease:'power2.out'},'<.15')
+.to(sl,{xPercent:()=>gsap.utils.random(-4,4),duration:.06,repeat:5,yoyo:true,ease:'none'})
+.to(sl,{xPercent:0,duration:.2,ease:'power2.out'});
+tl.fromTo(scan,{top:'0%',opacity:1},{top:'100%',opacity:1,duration:1.5,ease:'power2.inOut'},'+=.1')
+.to(veil,{clipPath:'inset(100% 0% 0% 0%)',duration:1.5,ease:'power2.inOut'},'<')
+.to(cnt,{s:100,m:100,duration:1.5,ease:'power2.inOut',onUpdate:()=>{sv.textContent=String(Math.round(cnt.s)).padStart(3,'0');mv.textContent=Math.round(Math.min(100,cnt.m*1.04))}},'<')
+.to(scan,{opacity:0,duration:.25})
+.fromTo(sec.querySelector('.eglow'),{opacity:0,scale:.8},{opacity:1,scale:1,duration:1.4,ease:'expo.out'},'<')
+.to($('.hc'),{keyframes:[{x:(i)=>i%2?8:-8,y:(i)=>i<2?-8:8,duration:.25,ease:'power2.out'},{x:0,y:0,duration:.5,ease:'back.out(2.5)'}]},'<')
+.fromTo($('.slc'),{filter:'brightness(1.6)'},{filter:'brightness(1)',duration:.6,ease:'power2.out',stagger:{each:.03,from:'end'}},'<')
+.fromTo(sec.querySelector('.slices'),{scale:1.08},{scale:1,duration:1.4,ease:'expo.out'},'<')
+.addLabel('txt','-=1.6').add(textTL(c,{noRise:true}),'txt');
+decodeName(tl,c,'txt+=.2');decode(tl,[c.querySelector('.role')],1.2,'txt+=.7');decode(tl,[sec.querySelector('.hud-t'),c.querySelector('.eb span')],.8,'hudIn');return tl}
+
+const V={a:buildA,b:buildB,c:buildC,d:buildD,e:buildE},cur={},secOf=k=>document.getElementById('s'+k);
+function run(k,play){if(cur[k])cur[k].kill();const tl=V[k](secOf(k));cur[k]=tl;if(RM){tl.progress(1);return}play?tl.play(0):tl.pause(0)}
+function init(){Object.keys(V).forEach(k=>{run(k,false);ScrollTrigger.create({trigger:secOf(k),start:'top 65%',once:true,onEnter:()=>cur[k].play(0)})});
+document.querySelectorAll('[data-replay]').forEach(b=>b.addEventListener('click',()=>run(b.dataset.replay,true)));
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>Object.keys(V).forEach(k=>{if(cur[k].progress()===1){run(k,false);cur[k].progress(1)}}),250)})}
+(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>requestAnimationFrame(init));
+</script></body></html>

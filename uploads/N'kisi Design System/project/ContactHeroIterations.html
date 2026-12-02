@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact hero · GSAP 3D iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+body{margin:0;background:#0A1213;color:var(--fg-1);font-family:var(--font-sans)}a{color:var(--teal-400)}a:hover{color:var(--teal-300)}
+.top{position:fixed;left:0;right:0;top:0;height:56px;box-sizing:border-box;z-index:50;display:flex;gap:8px;align-items:center;padding:0 12px;background:#141C1D;border-bottom:1px solid #3A4A4C;overflow-x:auto}
+.btn{white-space:nowrap;height:36px;display:inline-flex;align-items:center;padding:0 14px;font:700 14px var(--font-sans);text-decoration:none;border:1px solid #3A4A4C;background:#24302F;color:#E6EEEE;cursor:pointer;flex:none}.btn.p{background:#44E0E2;border-color:#44E0E2;color:#070E0F}.btn:hover{color:#fff;border-color:#44E0E2}.btn.p:hover{color:#070E0F}
+main{padding-top:56px}
+.vh{max-width:1280px;margin:0 auto;padding:96px 24px 32px;display:flex;flex-direction:column;gap:14px}.vh .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.bdg{padding:8px 12px;background:#44E0E2;color:#070E0F;font:700 20px/1 var(--font-mono)}.ttl{font:600 26px/1.2 var(--font-sans)}.dsc{margin:0;font-size:16px;line-height:1.5;color:var(--ink-300);max-width:880px;text-wrap:pretty}
+.hero{position:relative;height:calc(100vh - 56px);min-height:620px;overflow:hidden;background:var(--ink-950);border-top:1px solid #23302F;border-bottom:1px solid #23302F}
+.in{position:absolute;left:0;top:0;bottom:0;z-index:5;width:min(560px,92%);padding:0 0 0 clamp(24px,5vw,72px);display:flex;flex-direction:column;justify-content:center;gap:20px;box-sizing:border-box;pointer-events:none}
+.in a{pointer-events:auto}
+.eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
+.h1{margin:0;font:var(--text-display);font-size:clamp(56px,8.4vw,124px);line-height:.92;letter-spacing:var(--ls-display);color:var(--fg-1)}
+.wd{display:inline-block;white-space:nowrap}.ch{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.05em}.ch>span{display:inline-block}
+.lead{margin:0;font:var(--text-body-lg);font-size:18px;color:var(--fg-2);max-width:440px;text-wrap:pretty}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.cta{height:48px;padding:0 22px;display:inline-flex;align-items:center;gap:10px;font:700 15px var(--font-sans);text-decoration:none;background:#44E0E2;color:#04191A}.cta:hover{color:#04191A;background:var(--teal-300)}
+.cta.g{background:transparent;color:var(--fg-1);border:1px solid var(--border-2,#3A4A4C)}.cta.g:hover{border-color:#44E0E2;color:#fff}
+.adr{display:flex;gap:8px;align-items:center;font:500 14px var(--font-mono);color:var(--fg-3)}
+.cta svg,.adr svg{width:17px;height:17px;flex:none}
+.shade{position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(90deg,rgba(7,14,15,.96) 0%,rgba(7,14,15,.9) 34%,rgba(7,14,15,0) 58%)}
+.stage{position:absolute;inset:0;z-index:1}
+.persp{position:absolute;left:68%;top:50%;width:0;height:0;perspective:1400px;transform:scale(var(--k,1))}
+.tilt,.obj{position:absolute;left:0;top:0;transform-style:preserve-3d}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* cube */
+.cube{--s:300px;position:absolute;width:var(--s);height:var(--s);left:calc(var(--s)/-2);top:calc(var(--s)/-2);transform-style:preserve-3d}
+.face{position:absolute;inset:0;box-sizing:border-box;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;background:linear-gradient(150deg,rgba(68,224,226,.2),rgba(10,24,25,.94) 62%);border:1px solid rgba(68,224,226,.5);backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:inset 0 0 60px rgba(68,224,226,.1);color:var(--fg-1);text-decoration:none}
+.face .ic{width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:#44E0E2;color:#04191A;margin-bottom:auto}.face .ic svg{width:22px;height:22px}
+.face .k{font:700 11px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg-accent)}
+.face b{font:600 22px/1.25 var(--font-sans);text-wrap:balance}.face b.sm{font-size:17px;line-height:1.4}
+.face.big b{font:var(--text-display);font-size:58px;line-height:.95}
+.face.grid{background:rgba(10,24,25,.94) repeating-linear-gradient(0deg,transparent 0 29px,rgba(68,224,226,.18) 29px 30px),repeating-linear-gradient(90deg,transparent 0 29px,rgba(68,224,226,.18) 29px 30px)}
+.flr{position:absolute;left:-260px;top:200px;width:520px;height:120px;background:radial-gradient(closest-side,rgba(68,224,226,.28),transparent);filter:blur(10px)}
+.steps{position:absolute;left:-240px;top:250px;width:480px;display:flex;justify-content:center;gap:18px;font:700 12px var(--font-mono);letter-spacing:.08em;color:var(--fg-3)}.steps span{display:flex;gap:6px;transition:color .3s}.steps span.on{color:#44E0E2}
+/* envelope */
+.env{--w:480px;--h:320px;position:absolute;width:var(--w);height:var(--h);left:calc(var(--w)/-2);top:calc(var(--h)/-2 + 50px);transform-style:preserve-3d}
+.env>*{position:absolute}
+.e-bk{inset:0;background:#0D1A1B repeating-linear-gradient(135deg,rgba(68,224,226,.10) 0 10px,transparent 10px 20px);border:1px solid rgba(68,224,226,.35)}
+.e-lt{left:20px;right:20px;top:12px;height:calc(var(--h) - 24px);box-sizing:border-box;padding:22px 26px;background:#F2F7F7 linear-gradient(180deg,#FFFFFF,#E9F1F1);color:#0A1213;display:flex;flex-direction:column;gap:11px;box-shadow:0 18px 36px rgba(0,0,0,.35)}
+.e-lt:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:#2CB8BA}
+.e-lt .hd{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px solid #CFDCDC;font:700 11px var(--font-mono);letter-spacing:.1em;color:#5B6E6F}.e-lt .hd b{font:var(--text-display);font-size:18px;letter-spacing:0;color:#0A1213}
+.e-lt .sg{margin-top:auto;font:italic 500 14px var(--font-sans);color:#5B6E6F}
+.e-lt .tw{display:inline-block;opacity:0}
+.e-pk:after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(135deg,#44E0E2 0 12px,#0D1A1B 12px 24px,#E6EEEE 24px 36px,#0D1A1B 36px 48px);opacity:.85}
+.e-pm{left:28px;bottom:30px;width:92px;height:92px;border:2px solid rgba(68,224,226,.55);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:700 10px/1.2 var(--font-mono);letter-spacing:.08em;color:rgba(68,224,226,.8);text-align:center;transform-origin:center}
+.e-pm i{font-style:normal;font-size:13px;color:#E6EEEE}
+.e-st{right:26px;bottom:28px;width:70px;height:84px;background:#44E0E2;padding:5px;box-sizing:border-box;outline:2px dashed #0D1A1B;outline-offset:-3px}
+.e-st span{display:flex;flex-direction:column;justify-content:space-between;height:100%;box-sizing:border-box;padding:6px;border:1px solid #04191A;font:700 9px var(--font-mono);color:#04191A}.e-st b{font:var(--text-display);font-size:24px;line-height:1}
+.e-sh{left:4%;right:4%;bottom:-64px;height:50px;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent)}
+.dust{position:absolute;left:0;top:0;width:8px;height:8px;border-radius:50%;background:radial-gradient(circle,#44E0E2 0 25%,rgba(68,224,226,.25) 40%,transparent 70%);pointer-events:none;will-change:transform}
+.e-lt,.e-fl,.e-sl{will-change:transform}.env{will-change:transform}
+.e-lt .k{font:700 11px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:#0E7F81}
+.e-lt h3{margin:0;font:var(--text-display);font-size:38px;line-height:1;color:#0A1213}
+.e-lt a,.e-lt span.r{display:flex;gap:10px;align-items:center;color:#0A1213;font:600 15px/1.35 var(--font-sans);text-decoration:none}.e-lt a:hover{color:#0E7F81}.e-lt svg{width:16px;height:16px;flex:none;color:#0E7F81}
+.e-pk{inset:0}.e-pk svg,.e-fl svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
+.e-fl{left:0;top:0;width:100%;height:58%;transform-origin:50% 0}.e-fl .fi{display:none}.e-fl.in .fi{display:inline}.e-fl.in .fo{display:none}
+.e-gl{position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(68,224,226,.28),transparent);transform:translateX(-120%);pointer-events:none}
+.e-lt{overflow:hidden}.e-lt a,.e-lt span.r{padding:5px 8px;margin:0 -8px;transition:background .2s}.e-lt a:hover{background:rgba(44,184,186,.14)}
+.e-sl{left:calc(50% - 30px);top:calc(58% - 34px);width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7FF0F1,#2CB8BA 60%,#178C8E);display:flex;align-items:center;justify-content:center;font:var(--text-display);font-size:26px;color:#04191A;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+/* cards */
+.deck{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.bc{--w:320px;--h:200px;position:absolute;width:var(--w);height:var(--h);left:calc(var(--w)/-2);top:calc(var(--h)/-2);box-sizing:border-box;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#152A2B,#0B1617);border:1px solid rgba(68,224,226,.42);box-shadow:0 30px 60px rgba(0,0,0,.55);color:var(--fg-1);text-decoration:none;overflow:hidden}
+.bc:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px circle at var(--mx,30%) var(--my,20%),rgba(255,255,255,.14),transparent 65%);mix-blend-mode:screen}
+.bc .k{font:700 11px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg-accent)}
+.bc .tp{display:flex;justify-content:space-between;align-items:center}.bc .tp svg{width:22px;height:22px;color:#44E0E2}
+.bc b{font:600 21px/1.3 var(--font-sans);text-wrap:balance}.bc b.sm{font-size:16px}
+.bc.brand{background:linear-gradient(135deg,#5BEBEC,#2CB8BA);color:#04191A;border-color:#7FF0F1}.bc.brand .k{color:#04191A}.bc.brand b{font:var(--text-display);font-size:40px;line-height:.95}
+.bc:hover{border-color:#44E0E2}
+@media(max-width:1200px){.persp{--k:.85}}
+@media(max-width:900px){.in{width:100%;padding:0 24px 48px;justify-content:flex-end}.shade{background:linear-gradient(0deg,rgba(7,14,15,.97) 38%,rgba(7,14,15,.2) 72%)}.persp{left:50%!important;top:30%;--k:.62}.h1{font-size:64px}}
+@media(max-width:560px){.persp{--k:.46}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script></head><body>
+<div class="top"><a class="btn p" href="Website.html" target="_self">← Back to website</a><a class="btn" href="ui_kits/website/contact.html">Live contact page</a><span style="width:1px;height:20px;background:#3A4A4C;flex:none"></span><button class="btn" data-r="a">1a Signal globe</button><button class="btn" data-r="b">1b Contact cube</button><button class="btn" data-r="c">1c Open envelope</button><button class="btn" data-r="d">1d Card deck</button></div>
+<main>
+<div class="vh"><div class="row"><span class="bdg">1a</span><span class="ttl">Signal globe</span></div><p class="dsc">A 3D dot globe turns to India; signal arcs fire out from Salem HQ to the cities we serve. Move the mouse to steer it. Scrolling dives the camera into Salem.</p></div>
+<section class="hero" id="ca" data-screen-label="1a Signal globe"><div class="stage"><canvas></canvas></div><div class="shade"></div><div class="in"></div></section>
+<div class="vh"><div class="row"><span class="bdg">1b</span><span class="ttl">Contact cube</span></div><p class="dsc">A glass cube assembles from exploded faces. Each face is one way to reach us. Scrolling turns it face by face: Hello → Phone → Email → Visit. Faces are clickable.</p></div>
+<section class="hero" id="cb" data-screen-label="1b Contact cube"><div class="stage"><div class="persp"><div class="flr"></div><div class="tilt"><div class="cube"></div></div><div class="steps"></div></div></div><div class="shade"></div><div class="in"></div></section>
+<div class="vh"><div class="row"><span class="bdg">1c</span><span class="ttl">Open envelope</span></div><p class="dsc">An airmail envelope spins in, gets stamped and postmarked Salem, shakes, breaks its N' seal and opens in 3D. The letter rises with a bounce, types "Hello, N'kisi." and reveals our details. Hover lifts the letter; scrolling brings it to centre and toward you.</p></div>
+<section class="hero" id="cc" data-screen-label="1c Open envelope"><div class="stage"><div class="persp"><div class="tilt"><div class="env"></div></div></div></div><div class="shade"></div><div class="in"></div></section>
+<div class="vh"><div class="row"><span class="bdg">1d</span><span class="ttl">Card deck</span></div><p class="dsc">Four business cards drop in and stack, with a light sheen following the cursor. Scrolling fans the deck out in 3D so every contact card is in reach.</p></div>
+<section class="hero" id="cd" data-screen-label="1d Card deck"><div class="stage"><div class="persp"><div class="tilt"><div class="deck"></div></div></div></div><div class="shade"></div><div class="in"></div></section>
+<div style="height:60vh"></div>
+</main>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,TOP='top 56px',IR={immediateRender:false},D=Math.PI/180,lerp=(a,b,t)=>a+(b-a)*t,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ICO={phone:'<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>',mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',msg:'<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>'};
+const ic=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICO[n]}</svg>`;
+const C_PH=['+91-8012308008','tel:+918012308008'],C_EM=['born2manifestskills@gmail.com','mailto:born2manifestskills@gmail.com'],C_AD='61/62 A, Mettu Street, Idappadi, Salem – 637101, Tamil Nadu';
+const COPY=`<span class="eb">N'kisi Institute</span><h1 class="h1">${'Contact Us'.split(' ').map(w=>`<span class="wd">${[...w].map(c=>`<span class="ch"><span>${c}</span></span>`).join('')}</span>`).join(' ')}</h1><p class="lead">Reach us directly or send an enquiry — our team will get back to you shortly.</p><div class="ctas"><a class="cta" href="${C_PH[1]}">${ic('phone')}${C_PH[0]}</a><a class="cta g" href="${C_EM[1]}">${ic('mail')}Email us</a></div><span class="adr">${ic('pin')}Idappadi, Salem · Tamil Nadu</span>`;
+$$('.hero .in').forEach(e=>e.innerHTML=COPY);
+const txt=(sec,tl,at=0)=>tl.fromTo($$('.ch>span',sec),{yPercent:115},{yPercent:0,duration:1.1,stagger:.05,ease:'expo.out'},at).fromTo($$('.eb,.lead,.ctas,.adr',sec),{opacity:0,y:20},{opacity:1,y:0,duration:.9,stagger:.08,ease:'expo.out'},at+.25);
+const txtOut=(sec,tl)=>tl.fromTo($('.in',sec),{opacity:1,y:0},{opacity:0,y:-60,ease:'power2.in',duration:.6,...IR},0);
+const mouse={};const track=sec=>{const m={x:0,y:0,sx:0,sy:0};sec.addEventListener('pointermove',e=>{const r=sec.getBoundingClientRect();m.x=(e.clientX-r.left)/r.width*2-1;m.y=(e.clientY-r.top)/r.height*2-1});sec.addEventListener('pointerleave',()=>{m.x=0;m.y=0});return m};
+const tilt=(sec,el,ax=12,ay=8)=>{const rx=gsap.quickTo(el,'rotationX',{duration:1,ease:'power3'}),ry=gsap.quickTo(el,'rotationY',{duration:1,ease:'power3'});sec.addEventListener('pointermove',e=>{const r=sec.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*ax*2);rx(-((e.clientY-r.top)/r.height-.5)*ay*2)});sec.addEventListener('pointerleave',()=>{rx(0);ry(0)})};
+const vis={};const io=new IntersectionObserver(es=>es.forEach(e=>vis[e.target.id]=e.isIntersecting));$$('.hero').forEach(h=>io.observe(h));
+
+/* 1a Signal globe */
+const A=$('#ca'),cv=$('canvas',A),g=cv.getContext('2d'),am=track(A);let AW=0,AH=0,dpr=1;
+const aSize=()=>{const r=A.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);AW=r.width;AH=r.height;cv.width=AW*dpr;cv.height=AH*dpr};aSize();addEventListener('resize',aSize);
+const GN=1400,GP=[...Array(GN)].map((_,i)=>{const la=Math.asin(1-2*(i+.5)/GN),lo=i*2.39996;return [Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]});
+const vec=(la,lo)=>[Math.cos(la*D)*Math.sin(lo*D),Math.sin(la*D),Math.cos(la*D)*Math.cos(lo*D)];
+const HQ=vec(11.66,77.8),CITIES=[['Bengaluru',12.97,77.59],['Chennai',13.08,80.27],['Coimbatore',11.0,76.96],['Erode',11.34,77.72],['Hyderabad',17.38,78.48],['Mumbai',19.07,72.87],['Kolkata',22.57,88.36],['New Delhi',28.6,77.2]].map(c=>({n:c[0],v:vec(c[1],c[2])}));
+const gS={r:0,arc:0,zoom:0};
+const aDraw=t=>{const sm=.06;am.sx+=(am.x-am.sx)*sm;am.sy+=(am.y-am.sy)*sm;const mob=AW<900,z=gS.zoom;
+const rot=lerp(-78*D+Math.sin(t*.25)*.35+am.sx*.5,-77.8*D,z),tl=lerp(.3+am.sy*.25,11.66*D,z),cr=Math.cos(rot),sr=Math.sin(rot),ct=Math.cos(tl),st=Math.sin(tl);
+const R=Math.min(AH*(mob?.28:.38),AW*(mob?.42:.3))*gS.r*(1+z*2.4),ox=lerp(mob?AW*.5:AW*.68,AW*.5,z),oy=lerp(mob?AH*.32:AH*.5,AH*.5,z);
+const P=(v,al=1)=>{const x=v[0]*cr+v[2]*sr,zz=-v[0]*sr+v[2]*cr,y=v[1]*ct-zz*st,z2=v[1]*st+zz*ct;return [ox+x*R*al,oy-y*R*al,z2]};
+g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,AW,AH);if(R<2)return;
+const hl=g.createRadialGradient(ox,oy,R*.2,ox,oy,R*1.25);hl.addColorStop(0,'rgba(68,224,226,.07)');hl.addColorStop(1,'rgba(68,224,226,0)');g.fillStyle=hl;g.beginPath();g.arc(ox,oy,R*1.25,0,7);g.fill();
+for(const v of GP){const p=P(v);if(p[2]<0){if(z>.2)continue;g.fillStyle='rgba(68,224,226,.07)'}else g.fillStyle='rgba(68,224,226,'+(.14+.7*p[2]).toFixed(2)+')';const s=p[2]>0?1.2+p[2]*.9:.9;g.fillRect(p[0]-s/2,p[1]-s/2,s,s)}
+g.strokeStyle='rgba(68,224,226,.25)';g.lineWidth=1;g.beginPath();g.arc(ox,oy,R,0,7);g.stroke();
+const h=P(HQ);g.font='600 11px ui-monospace,monospace';
+CITIES.forEach((c,j)=>{const pj=cl((gS.arc*1.6-j*.08)/.6);if(pj<=0)return;const n=40,k=Math.round(n*pj),dot=HQ[0]*c.v[0]+HQ[1]*c.v[1]+HQ[2]*c.v[2],alt=.06+.25*(1-dot)*6;g.beginPath();let last;
+for(let i=0;i<=k;i++){const s=i/n,v=[lerp(HQ[0],c.v[0],s),lerp(HQ[1],c.v[1],s),lerp(HQ[2],c.v[2],s)],l=Math.hypot(...v),a=(1+Math.min(.28,alt)*Math.sin(Math.PI*s))/l;last=P(v,a);i?g.lineTo(last[0],last[1]):g.moveTo(last[0],last[1])}
+g.strokeStyle='rgba(68,224,226,.75)';g.lineWidth=1.4;g.stroke();
+if(pj>=1){const cp=P(c.v);g.fillStyle='#44E0E2';g.beginPath();g.arc(cp[0],cp[1],2.6,0,7);g.fill();if(z<.3&&cp[2]>.3){g.fillStyle='rgba(230,238,238,'+(.75*(1-z*3)).toFixed(2)+')';g.fillText(c.n,cp[0]+7,cp[1]+4)}
+const s=(t*.35+j*.17)%1,v=[lerp(HQ[0],c.v[0],s),lerp(HQ[1],c.v[1],s),lerp(HQ[2],c.v[2],s)],l=Math.hypot(...v),hp=P(v,(1+Math.min(.28,alt)*Math.sin(Math.PI*s))/l);g.fillStyle='#fff';g.shadowColor='#44E0E2';g.shadowBlur=10;g.beginPath();g.arc(hp[0],hp[1],2,0,7);g.fill();g.shadowBlur=0}});
+if(h[2]>0&&gS.arc>0){for(let q=0;q<2;q++){const ph=((t*.6+q*.5)%1);g.strokeStyle='rgba(68,224,226,'+(.8*(1-ph)).toFixed(2)+')';g.lineWidth=1.5;g.beginPath();g.arc(h[0],h[1],4+ph*(30+z*60),0,7);g.stroke()}
+g.fillStyle='#44E0E2';g.shadowColor='#44E0E2';g.shadowBlur=18;g.beginPath();g.arc(h[0],h[1],4.5,0,7);g.fill();g.shadowBlur=0;
+g.fillStyle='#E6EEEE';g.font='700 12px ui-monospace,monospace';g.fillText('SALEM · HQ',h[0]+12,h[1]-10)}};
+const introA=()=>{const tl=gsap.timeline();tl.fromTo(gS,{r:0},{r:1,duration:2,ease:'expo.out'},0).fromTo(gS,{arc:0},{arc:1,duration:2.4,ease:'power2.inOut'},.6);txt(A,tl,.3);return tl};
+
+/* 1b Contact cube */
+const B=$('#cb'),BC=$('.cube',B);
+const FACES=[[0,0,`<div class="face big"><span class="ic">${ic('msg')}</span><span class="k">01 · N'kisi Global Consulting</span><b>Say hello.</b></div>`],
+[90,0,`<a class="face" href="${C_PH[1]}"><span class="ic">${ic('phone')}</span><span class="k">02 · Call us</span><b>${C_PH[0]}</b></a>`],
+[180,0,`<a class="face" href="${C_EM[1]}"><span class="ic">${ic('mail')}</span><span class="k">03 · Email</span><b class="sm">${C_EM[0]}</b></a>`],
+[-90,0,`<div class="face"><span class="ic">${ic('pin')}</span><span class="k">04 · Visit</span><b class="sm">${C_AD}</b></div>`],[0,90,'<div class="face grid"></div>'],[0,-90,'<div class="face grid"></div>']];
+BC.innerHTML=FACES.map(f=>f[2]).join('');const BF=[...BC.children];
+$('.steps',B).innerHTML=['Hello','Phone','Email','Visit'].map((s,i)=>`<span><em style="font-style:normal">0${i+1}</em>${s}</span>`).join('');const BS=$$('.steps span',B);
+const cS={d:150,sr:0,o:1,spin:0};
+const bDraw=t=>{const S=BC.offsetWidth,q=cl(-cS.sr/90);BF.forEach((f,i)=>{f.style.transform=`rotateY(${FACES[i][0]}deg) rotateX(${FACES[i][1]}deg) translateZ(${cS.d*S/300}px)`;f.style.opacity=cS.o});
+const iy=-28+Math.sin(t*.5)*10;BC.style.transform=`rotateX(${lerp(-16,-8,q)}deg) rotateY(${lerp(iy,0,q)+cS.sr+cS.spin}deg)`;const cur=Math.round(-cS.sr/90);BS.forEach((s,i)=>s.classList.toggle('on',i===cur))};
+const introB=()=>{const tl=gsap.timeline();tl.fromTo(cS,{d:520,o:0,spin:-200},{d:150,o:1,spin:0,duration:2,ease:'expo.out'},0).fromTo('#cb .flr',{opacity:0,scale:.4},{opacity:1,scale:1,duration:1.6,ease:'expo.out'},.3).fromTo(BS,{opacity:0,y:10},{opacity:1,y:0,stagger:.08,duration:.6},1);txt(B,tl,.3);return tl};
+tilt(B,$('.tilt',B),10,8);
+
+/* 1c Open envelope */
+const Cs=$('#cc'),EV=$('.env',Cs),HEL="Hello, N'kisi.";
+EV.innerHTML=`<div class="e-sh"></div><div class="e-bk"></div><div class="e-lt"><div class="hd"><b>N'kisi</b><span>ENQUIRY · SALEM</span></div><span class="k">Let's talk</span><h3>${[...HEL].map(c=>`<span class="tw">${c===' '?'&nbsp;':c}</span>`).join('')}</h3><a href="${C_PH[1]}">${ic('phone')}${C_PH[0]}</a><a href="${C_EM[1]}">${ic('mail')}${C_EM[0]}</a><span class="r">${ic('pin')}Idappadi, Salem – 637101</span><span class="sg">— Team N'kisi Global Consulting</span><i class="e-gl"></i></div><div class="e-pk"><svg viewBox="0 0 480 320" preserveAspectRatio="none"><defs><linearGradient id="epg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F3A3B"></stop><stop offset="1" stop-color="#102223"></stop></linearGradient></defs><polygon points="0,0 240,173 480,0 480,320 0,320" fill="url(#epg)"></polygon><polyline points="0,0 240,173 480,0" fill="none" stroke="rgba(68,224,226,.35)" stroke-width="1.5"></polyline><path d="M0 320 L190 150 M480 320 L290 150" stroke="rgba(0,0,0,.25)" stroke-width="1.5"></path></svg></div><div class="e-pm"><span>SALEM</span><i>637101</i><span>TAMIL NADU</span></div><div class="e-st"><span>INDIA<b>N'</b></span></div><div class="e-fl"><svg viewBox="0 0 480 186" preserveAspectRatio="none"><defs><linearGradient id="efg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27504F"></stop><stop offset="1" stop-color="#183334"></stop></linearGradient><pattern id="efp" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#0F2122"></rect><rect width="6" height="14" fill="rgba(68,224,226,.22)"></rect></pattern></defs><polygon class="fo" points="0,0 480,0 240,186" fill="url(#efg)" stroke="rgba(68,224,226,.45)" stroke-width="1.5"></polygon><polygon class="fi" points="0,0 480,0 240,186" fill="url(#efp)" stroke="rgba(68,224,226,.35)" stroke-width="1.5"></polygon></svg></div><div class="e-sl">N'</div>`;
+const [eSh,eBk,eLt,ePk,ePm,eSt,eFl,eSl]=[...EV.children],eTw=$$('.tw',eLt);const eS={fa:0,ly:0,lz:1,ls:1,lr:0,seal:1,sk:0};
+const CP=$('.persp',Cs),DU=[...Array(12)].map(()=>{const d=document.createElement('i');d.className='dust';CP.appendChild(d);return {el:d,x:(Math.random()-.5)*900,y:(Math.random()-.5)*600,z:(Math.random()-.5)*700,v:.2+Math.random()*.5,p:Math.random()*6}});
+eBk.style.transform='translateZ(0)';ePk.style.transform='translateZ(14px)';ePm.style.transform='translateZ(16px) rotate(-14deg)';eSt.style.transform='translateZ(16px) rotate(6deg)';eSh.style.transform='translateZ(-40px)';
+let eH=EV.offsetHeight,eC={};addEventListener('resize',()=>eH=EV.offsetHeight);ScrollTrigger.addEventListener('refresh',()=>eH=EV.offsetHeight);const sty=(el,k,v)=>{if(eC[k]!==v){eC[k]=v;el.style.transform=v}};
+const cDraw=t=>{t=t||0;if(!eH)eH=EV.offsetHeight||320;const bob=0;sty(eLt,'l',`translate3d(0,${(eS.ly*eH+bob).toFixed(1)}px,${(eS.lz+6).toFixed(1)}px) rotateX(${eS.lr.toFixed(2)}deg) scale(${eS.ls.toFixed(3)})`);
+const inside=eS.fa>90;if(eC.in!==inside){eC.in=inside;eFl.classList.toggle('in',inside)}sty(eFl,'f',`translateZ(${inside?-24:20}px) rotateX(${eS.fa.toFixed(1)}deg)`);
+if(eS.seal>0||eC.s!==0){sty(eSl,'s',`translateZ(24px) scale(${(.6+eS.seal*.4).toFixed(3)}) rotate(${((1-eS.seal)*40).toFixed(1)}deg)`);eSl.style.opacity=eS.seal;eC.s=eS.seal}
+DU.forEach(d=>{const y=((d.y-t*d.v*40)%600+900)%600-300;d.el.style.transform=`translate3d(${(d.x+Math.sin(t*.6+d.p)*20).toFixed(1)}px,${y.toFixed(1)}px,${d.z.toFixed(0)}px)`})};
+const introC=()=>{Object.assign(eS,{fa:0,ly:0,lz:1,ls:1,lr:0,seal:1,sk:0});gsap.set(eTw,{opacity:0});const tl=gsap.timeline();
+tl.fromTo(EV,{z:-1600,rotationY:80,rotationX:40,rotationZ:-18,opacity:0},{z:0,rotationY:-16,rotationX:12,rotationZ:0,opacity:1,duration:1.8,ease:'expo.out'},0)
+.fromTo([ePm,eSt],{scale:2.4,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.12,ease:'back.out(2.4)'},.9)
+.to(EV,{rotationZ:2,duration:.12,yoyo:true,repeat:3,ease:'sine.inOut'},1.35)
+.fromTo(eS,{seal:1},{seal:0,duration:.5,ease:'back.in(2)'},1.5).fromTo(eS,{fa:0},{fa:180,duration:1.1,ease:'power3.inOut'},1.75)
+.fromTo(eS,{ly:0,lr:0},{ly:-.72,lr:-5,duration:1.1,ease:'power3.out'},2.5).to(eS,{lr:0,duration:.9,ease:'back.out(3)'},3.35).fromTo(EV,{y:0},{y:10,duration:.25,yoyo:true,repeat:1,ease:'power2.out'},2.5).fromTo($('.e-gl',eLt),{x:'-120%'},{x:'330%',duration:1.1,ease:'power2.inOut'},3.9)
+.fromTo(eTw,{opacity:0},{opacity:1,duration:.01,stagger:.045,ease:'none'},2.9)
+.fromTo($$('a,.r,.sg',eLt),{opacity:0,x:-14},{opacity:1,x:0,duration:.5,stagger:.12,ease:'power3.out'},3.5);txt(Cs,tl,.3);return tl};
+eLt.addEventListener('pointerenter',()=>gsap.to(eS,{lz:'+=30',duration:.5,ease:'power3.out'}));eLt.addEventListener('pointerleave',()=>gsap.to(eS,{lz:'-=30',duration:.6,ease:'power3.out'}));
+tilt(Cs,$('.tilt',Cs),14,10);
+
+/* 1d Card deck */
+const Dd=$('#cd'),DK=$('.deck',Dd);
+DK.innerHTML=`<div class="bc brand"><div class="tp"><span class="k">N'kisi Global Consulting</span></div><b>Contact<br>Us</b></div>
+<a class="bc" href="${C_PH[1]}"><div class="tp"><span class="k">Phone</span>${ic('phone')}</div><b>${C_PH[0]}</b></a>
+<a class="bc" href="${C_EM[1]}"><div class="tp"><span class="k">Email</span>${ic('mail')}</div><b class="sm">${C_EM[0]}</b></a>
+<div class="bc"><div class="tp"><span class="k">Visit</span>${ic('pin')}</div><b class="sm">${C_AD}</b></div>`;
+const DC=[...DK.children],DN=DC.length,dS={f:0},dIn=DC.map(()=>({y:0,rx:0,o:1}));
+const dDraw=t=>{const W=DC[0].offsetWidth,f=dS.f;DC.forEach((c,i)=>{const m=i-(DN-1)/2,fl=Math.sin(t*1.2+i)*6*(1-f),I=dIn[i];
+gsap.set(c,{x:lerp(i*16,m*W*.62,f),y:lerp(-i*18,Math.abs(m)*22,f)+fl+I.y,z:lerp(-i*46,-Math.abs(m)*50,f),rotationZ:lerp(-i*4,m*3,f),rotationY:lerp(0,-m*14,f),rotationX:I.rx,opacity:I.o,zIndex:DN-i})});
+gsap.set(DK,{rotationX:lerp(16,4,f),rotationY:lerp(-22,0,f),x:lerp(0,0,f)});gsap.set($('.persp',Dd),{left:innerWidth<900?'50%':lerp(68,50,f)+'%'})};
+Dd.addEventListener('pointermove',e=>DC.forEach(c=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+const introD=()=>{const tl=gsap.timeline();[...dIn].reverse().forEach((I,k)=>tl.fromTo(I,{y:-900,rx:80,o:0},{y:0,rx:0,o:1,duration:1.3,ease:'expo.out'},.15+k*.14));txt(Dd,tl,.3);return tl};
+tilt(Dd,$('.tilt',Dd),12,8);
+
+/* loop + triggers */
+gsap.ticker.add(()=>{const t=gsap.ticker.time;if(vis.ca)aDraw(t);if(vis.cb)bDraw(t);if(vis.cc)cDraw(t);if(vis.cd)dDraw(t)});
+const INTRO={a:introA,b:introB,c:introC,d:introD},played={};const play=k=>{played[k]=1;INTRO[k]()};
+if(RM){gS.r=1;gS.arc=1;eS.fa=180;eS.ly=-.7;eS.seal=0;gsap.set(eTw,{opacity:1});gsap.set(EV,{rotationY:-16,rotationX:12})}
+else{['a','b','c','d'].forEach(k=>ScrollTrigger.create({trigger:'#c'+k,start:'top 70%',once:true,onEnter:()=>played[k]||play(k)}));
+const ta=gsap.timeline({scrollTrigger:{trigger:A,start:TOP,end:'+=140%',scrub:1,pin:true}});txtOut(A,ta);ta.fromTo(gS,{zoom:0},{zoom:1,ease:'power2.inOut',duration:1,...IR},0);
+const tb=gsap.timeline({scrollTrigger:{trigger:B,start:TOP,end:'+=260%',scrub:1,pin:true}});tb.to(cS,{sr:-90,duration:1,ease:'power2.inOut'}).to({},{duration:.4}).to(cS,{sr:-180,duration:1,ease:'power2.inOut'}).to({},{duration:.4}).to(cS,{sr:-270,duration:1,ease:'power2.inOut'}).to({},{duration:.3});
+const tc=gsap.timeline({scrollTrigger:{trigger:Cs,start:TOP,end:'+=140%',scrub:1,pin:true}});txtOut(Cs,tc);tc.fromTo(eS,{ly:-.7,lz:1,ls:1,sk:0},{ly:-.86,lz:200,ls:1.12,sk:1,ease:'power2.inOut',duration:1,...IR},0).fromTo(EV,{y:0,rotationX:12,rotationY:-16},{y:150,rotationX:4,rotationY:0,ease:'power2.inOut',duration:1,...IR},0).fromTo(CP,{left:'68%'},{left:'50%',ease:'power2.inOut',duration:1,...IR},0);
+const td=gsap.timeline({scrollTrigger:{trigger:Dd,start:TOP,end:'+=140%',scrub:1,pin:true}});txtOut(Dd,td);td.fromTo(dS,{f:0},{f:1,ease:'power2.inOut',duration:1,...IR},0)}
+$$('[data-r]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.r,s=$('#c'+k);scrollTo({top:(s.parentElement.classList.contains('pin-spacer')?s.parentElement:s).getBoundingClientRect().top+scrollY-56});played[k]=1;setTimeout(()=>INTRO[k](),60)}));
+</script>
+</body></html>

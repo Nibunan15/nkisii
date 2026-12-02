@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Projects grid · GSAP scroll iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+body{margin:0;background:#0A1213;color:var(--fg-1);font-family:var(--font-sans)}a{color:var(--teal-400)}a:hover{color:var(--teal-300)}
+.top{position:fixed;left:0;right:0;top:0;height:56px;box-sizing:border-box;z-index:50;display:flex;gap:8px;align-items:center;padding:0 12px;background:#141C1D;border-bottom:1px solid #3A4A4C;overflow-x:auto}
+.btn{white-space:nowrap;height:36px;display:inline-flex;align-items:center;padding:0 14px;font:700 14px var(--font-sans);text-decoration:none;border:1px solid #3A4A4C;background:#24302F;color:#E6EEEE;cursor:pointer;flex:none}.btn.p{background:#44E0E2;border-color:#44E0E2;color:#070E0F}
+main{padding-top:56px}
+.vh{max-width:1280px;margin:0 auto;padding:96px 24px 24px;display:flex;flex-direction:column;gap:14px}.vh .row{display:flex;gap:14px;align-items:center}
+.bdg{padding:8px 12px;background:#44E0E2;color:#070E0F;font:700 20px/1 var(--font-mono)}.ttl{font:600 26px/1.2 var(--font-sans);white-space:nowrap}.dsc{font-size:16px;line-height:1.5;color:var(--ink-300);max-width:880px;text-wrap:pretty}
+.wrap{max-width:1280px;margin:0 auto;padding:24px 24px 96px;box-sizing:border-box}
+.pc{position:relative;overflow:hidden;background:var(--surface-1);border:1px solid var(--border-1);display:flex;flex-direction:column;gap:14px;padding:24px;min-height:200px;box-sizing:border-box}
+.pc .tp{display:flex;justify-content:space-between;align-items:center}.pc .n{font:700 14px/1 var(--font-mono);color:var(--fg-accent)}
+.pc .k{padding:5px 10px;font:700 11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--surface-2,#1A2A2C);color:var(--fg-2)}.pc .k.c{color:#44E0E2;background:rgba(68,224,226,.1)}
+.pc .t{font:var(--text-h3);color:var(--fg-1);text-wrap:balance}.pc .d{margin:0;font-size:15px;line-height:1.5;color:var(--fg-2);text-wrap:pretty}.pc .o{margin-top:auto;padding-top:14px;border-top:1px solid var(--border-1);color:var(--fg-3);font-size:13px;display:flex;justify-content:space-between;gap:10px}.pc .o span:first-child{font:700 11px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}.w>span{display:inline-block}
+/* 1b */
+.hz{position:relative;height:calc(100vh - 56px);overflow:hidden;background:var(--ink-950);border-top:1px solid #23302F;border-bottom:1px solid #23302F}
+.hz .bar{position:absolute;left:24px;right:24px;top:24px;display:flex;gap:18px;align-items:center;z-index:2}.hz .ln{flex:1;height:1px;background:var(--border-1);position:relative}.hz .ln i{position:absolute;inset:0;background:#44E0E2;transform:scaleX(0);transform-origin:left}
+.hz .trk{position:absolute;left:0;top:50%;display:flex;gap:20px;padding:0 24px;transform:translateY(-50%);will-change:transform}
+.hz .pc{width:340px;height:380px;flex:none}.hz .pc .t{font-size:26px}.hz .big{position:absolute;right:16px;bottom:-14px;font:700 120px/1 var(--font-display,serif);color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.2)}
+/* 1c */
+.stk{position:relative;height:calc(100vh - 56px);overflow:hidden;background:var(--ink-950);border-top:1px solid #23302F;border-bottom:1px solid #23302F;perspective:1400px}
+.stk .pc{position:absolute;left:58%;top:50%;width:min(520px,86vw);height:320px;margin:-160px 0 0 calc(min(520px,86vw)/-2);box-shadow:0 40px 80px rgba(0,0,0,.5);transform-origin:50% 100%}.stk .pc .t{font-size:30px}.stk .pc .d{font-size:16px}.stk .pc .n{font-size:16px}
+.stk .side{position:absolute;left:clamp(24px,5vw,64px);top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:12px;width:220px}
+.stk .cw{height:76px;overflow:hidden}.stk .side b{display:block;font:700 76px/1 var(--font-display,serif);color:#44E0E2}.stk .of{font:700 12px var(--font-mono);letter-spacing:.12em;color:var(--fg-3)}
+.stk .pv{width:2px;height:120px;background:var(--border-1);position:relative}.stk .pv i{position:absolute;inset:0;background:#44E0E2;transform-origin:top;transform:scaleY(0);box-shadow:0 0 10px rgba(68,224,226,.6)}
+.stk .cur{display:flex;flex-direction:column;gap:6px}.stk .ck{font:700 11px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:#44E0E2}.stk .co{font:600 15px/1.35 var(--font-sans);color:var(--fg-2)}
+.stk .bgw{position:absolute;left:58%;top:50%;transform:translate(-50%,-50%);font:700 clamp(120px,18vw,260px)/1 var(--font-display,serif);color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.1);white-space:nowrap;pointer-events:none}.stk .bgw span{display:inline-block}
+.stk .pc.hot{border-color:rgba(68,224,226,.7)!important;box-shadow:0 0 0 1px rgba(68,224,226,.4),0 0 30px rgba(68,224,226,.25)!important}
+.stk .glw{position:absolute;left:58%;top:50%;width:700px;height:700px;margin:-350px;border-radius:50%;background:radial-gradient(closest-side,rgba(68,224,226,.14),transparent 70%);pointer-events:none}
+/* 1d */
+.mz{position:relative;height:calc(100vh - 56px);overflow:hidden;background:var(--ink-950);border-top:1px solid #23302F;border-bottom:1px solid #23302F;perspective:1200px}
+.mz .grid{position:absolute;left:50%;top:50%;width:1440px;transform-origin:50% 50%;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}.mz .pc{min-height:0;height:auto;padding:18px;gap:10px;width:calc((100% - 80px)/6);box-sizing:border-box}.mz .pc .w,.mz .pc .w>span{display:inline;overflow:visible;padding:0}.mz .pc .t{font-size:17px;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.mz .pc .d{font-size:13px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.mz .pc .o{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px}
+.mspot{position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(68,224,226,.12),transparent 70%);opacity:0;transition:opacity .4s}.mz:hover .mspot{opacity:1}
+.msw{position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(100deg,transparent 40%,rgba(234,252,252,.12) 50%,transparent 60%);background-size:300% 100%;background-position:130% 0;mix-blend-mode:screen}
+.mz .ct i{font-style:normal;color:#44E0E2}.mz .ct .msub{font:600 15px var(--font-sans);font-style:normal;color:var(--fg-3)}
+.mleg{position:absolute;right:24px;bottom:18px;z-index:6;display:flex;gap:18px;font:700 11px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3);opacity:0}.mleg span{display:flex;gap:8px;align-items:center}.mleg i{display:block;width:10px;height:10px}
+.mz .pc.cp{border-color:rgba(68,224,226,.45);box-shadow:inset 0 0 0 1px rgba(68,224,226,.15),0 0 30px rgba(68,224,226,.12)}
+.mz .grid{transform-style:preserve-3d}.mz .pc{transition:border-color .3s}
+.mz .ct{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;pointer-events:none;text-align:center}
+.mz .ct b{font:var(--text-display);font-size:clamp(64px,10vw,150px);line-height:.9;color:var(--fg-1)}.mz .ct span{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
+@media(max-width:1100px){.stk .pc{left:62%!important}.stk .bgw,.stk .pc.hot{border-color:rgba(68,224,226,.7)!important;box-shadow:0 0 0 1px rgba(68,224,226,.4),0 0 30px rgba(68,224,226,.25)!important}
+.stk .glw{left:62%}}@media(max-width:760px){.stk .side{display:none}.stk .pc{left:50%!important}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script></head><body>
+<div class="top"><a class="btn p" href="Website.html" target="_self">← Back to website</a><a class="btn" href="ui_kits/website/projects.html">Live projects page</a><span style="width:1px;height:20px;background:#3A4A4C;margin:0 6px;flex:none"></span><a class="btn" href="#1a">1a · Tilt-up grid</a><a class="btn" href="#1b">1b · Side track</a><a class="btn" href="#1c">1c · Card deck</a><a class="btn" href="#1d">1d · Zoom mosaic</a></div>
+<main>
+<div class="vh" id="1a"><div class="row"><span class="bdg">1a</span><span class="ttl">Tilt-up grid</span></div><span class="dsc">Live version. Same grid; each row tips up from below in 3D as it enters, numbers count up, titles rise word by word, a teal line draws above the organisation. Columns drift at different speeds while scrolling; cards tilt toward the cursor.</span></div>
+<section class="wrap"><div class="grid" id="ga"></div></section>
+<div class="vh" id="1b"><div class="row"><span class="bdg">1b</span><span class="ttl">Side track</span></div><span class="dsc">The section pins and all 17 project cards slide sideways as you scroll. Cards rise and straighten as they reach the centre, a progress line and counter track the position.</span></div>
+<section class="hz"><div class="bar"><span class="eb" style="font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent);white-space:nowrap">Latest works</span><span class="ln"><i></i></span><span style="font:700 14px var(--font-mono);white-space:nowrap"><b class="cnum">01</b> / 17</span></div><div class="trk"></div></section>
+<div class="vh" id="1c"><div class="row"><span class="bdg">1c</span><span class="ttl">Card deck</span></div><span class="dsc">v2 — projects are dealt one at a time from alternating sides with a 3D flip, landing on a growing pile that steps back and dims. The left panel rolls the counter, fills a progress bar and names the current organisation; a giant Corporate/Academic word swaps behind. At the end the pile un-stacks and every card glides into a neat, flat grid of all 17 projects — hover a card to highlight it.</span></div>
+<section class="stk"><div class="bgw"><span>Corporate</span></div><div class="glw"></div><div class="side"><div class="cw"><b class="cnum">01</b></div><span class="of">OF 17 PROJECTS</span><div class="pv"><i></i></div><div class="cur"><span class="ck">Corporate</span><span class="co">Confederation of Indian Industry (CII)</span></div></div></section>
+<div class="vh" id="1d"><div class="row"><span class="bdg">1d</span><span class="ttl">Zoom mosaic</span></div><span class="dsc">v2 — a “17 Projects” title counts up over a dim, oversized wall. Scrolling zooms the camera out and flattens the tilted wall while scattered cards fly in from different depths and lock into a centred 6-6-5 mosaic, lighting up from the centre. A light sweep crosses the finished mosaic, Corporate cards glow teal with a legend, a cursor spotlight follows you and cards lift on hover.</span></div>
+<section class="mz"><div class="mspot"></div><div class="grid"></div><div class="msw"></div><div class="ct"><span>Our projects</span><b><i class="mc">17</i> Projects</b><em class="msub">Corporate &amp; academic programs across India</em></div><div class="mleg"><span><i style="background:#44E0E2"></i>Corporate · 2</span><span><i style="background:#3A4A4C"></i>Academic · 15</span></div></section>
+<div style="height:50vh"></div>
+</main>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const P=[['Confederation of Indian Industry (CII)','Corporate Team Building Activity for 12+ companies around Tamil Nadu','Corporate'],['Christ University, Bengaluru','Branding workshop for Graduates','Academic'],['Kongu Business School, Erode','Ad-Strategies Workshop','Academic'],['SRM University, Chennai','Branding Workshop','Academic'],['One School of Business','Marketing Workshop','Academic'],['Milton Roy India Pvt Ltd, Chennai','Corporate Team Building Activity for 120 Employees','Corporate'],['New Horizon College of Engineering, Bengaluru','Outbound Training for 180 students','Academic'],['Knowledge Institute of Technology, Salem','Freshers Induction Program for 550+ students','Academic'],['Velalar College of Engineering & Technology','Branding workshop','Academic'],['Sri Krishna College of Engineering','Guest Lecture','Academic'],['Shri Shanmugha College of Engineering','Freshers Induction Program','Academic'],['Nandha College of Engineering, Erode','Guest Lecture','Academic'],['Gnanamani College of Technology','Soft skill Training','Academic'],['Muthayammal Engineering College, Namakkal','Workshop','Academic'],["Idhaya Women's College",'Guest Lecture','Academic'],['St. Francis College, Bengaluru','Guest Lecture','Academic'],['National College','Guest Lecture','Academic']];
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],TOP='top 56px',N=P.length,nn=i=>String(i+1).padStart(2,'0'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pjSplit=o=>{const m=o.match(/^(.*?),\s*([^,]+)$/);return m&&!/Ltd|Pvt/.test(m[2])?[m[1],m[2]]:[o,'']};const pjType=w=>/team building/i.test(w)?'Team Building':/outbound/i.test(w)?'Outbound Training':/induction/i.test(w)?'Induction Program':/guest lecture/i.test(w)?'Guest Lecture':/soft skill/i.test(w)?'Soft-skill Training':'Workshop';const card=(p,i,ex='')=>{const [nm,pl]=pjSplit(p[0]);return `<article class="pc"><div class="tp"><span class="n">${nn(i)}</span><span class="k${p[2]==='Corporate'?' c':''}">${p[2]}</span></div><div class="t">${nm.split(' ').map(w=>`<span class="w"><span>${w}</span></span>`).join(' ')}</div><p class="d">${p[1]}</p><div class="o"><span>${pjType(p[1])}</span>${pl?`<span>${pl}</span>`:''}</div>${ex}</article>`};
+$('#ga').innerHTML=P.map((p,i)=>card(p,i,'<span class="ln2" style="position:absolute;left:24px;right:24px;bottom:62px;height:1px;background:#44E0E2;transform:scaleX(0);transform-origin:left"></span>')).join('');
+$('.hz .trk').innerHTML=P.map((p,i)=>card(p,i,`<span class="big">${nn(i)}</span>`)).join('');
+$('.stk').insertAdjacentHTML('beforeend',P.map((p,i)=>card(p,i)).join(''));
+$('.mz .grid').innerHTML=P.map((p,i)=>card(p,i)).join('');$$('.mz .pc').forEach((c,i)=>P[i][2]==='Corporate'&&c.classList.add('cp'));
+if(!RM){
+/* 1a */
+$$('#ga .pc').forEach(c=>{const tl=gsap.timeline({paused:true}),o={v:0},n=$('.n',c),i=+n.textContent;tl.fromTo(c,{opacity:0,y:90,rotationX:-28,transformPerspective:1200,transformOrigin:'50% 0%'},{opacity:1,y:0,rotationX:0,duration:1,ease:'expo.out'}).fromTo($$('.w>span',c),{yPercent:110},{yPercent:0,duration:.8,stagger:.04,ease:'expo.out'},'<.15').to(o,{v:i,duration:.8,onUpdate:()=>n.textContent=String(Math.round(o.v)).padStart(2,'0')},'<').fromTo($('.ln2',c),{scaleX:0},{scaleX:1,duration:.8,ease:'expo.inOut'},'<.15').fromTo($('.o',c),{opacity:0,y:12},{opacity:1,y:0,duration:.6},'<.3');gsap.set(c,{opacity:0});c._tl=tl;
+const rx=gsap.quickTo(c,'rotationX',{duration:.5,ease:'power3'}),ry=gsap.quickTo(c,'rotationY',{duration:.5,ease:'power3'});c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*12);rx(-((e.clientY-r.top)/r.height-.5)*10)});c.addEventListener('pointerleave',()=>{rx(0);ry(0)})});
+let gpx=[];const gPar=()=>{gpx.forEach(t=>t.kill());gpx=[];if(innerWidth<900)return;const cs=$$('#ga .pc'),cols=Math.round($('#ga').clientWidth/cs[0].offsetWidth)||3;cs.forEach((c,i)=>{const col=i%cols,amt=(col-(cols-1)/2)*-28;const inner=c.querySelector('.tp').parentNode;const pc=amt/c.offsetHeight*100;gpx.push(gsap.fromTo(c,{yPercent:-pc},{yPercent:pc,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'bottom top',scrub:true}}))})};gPar();let grt;addEventListener('resize',()=>{clearTimeout(grt);grt=setTimeout(gPar,250)});
+ScrollTrigger.batch('#ga .pc',{start:'top 88%',once:true,onEnter:b=>b.forEach((c,i)=>gsap.delayedCall(i*.09,()=>c._tl.play()))});
+/* 1b */
+const trk=$('.hz .trk'),cards=$$('.pc',trk),dist=()=>trk.scrollWidth-innerWidth;
+const hz=gsap.to(trk,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.hz',start:TOP,end:()=>'+='+dist()*1.1,scrub:1,pin:true,invalidateOnRefresh:true,onUpdate:s=>{gsap.set('.hz .ln i',{scaleX:s.progress});$('.hz .cnum').textContent=nn(Math.min(N-1,Math.floor(s.progress*N*.999)))}}});
+cards.forEach(c=>gsap.fromTo(c,{y:90,rotation:6,opacity:.35},{keyframes:[{y:0,rotation:0,opacity:1,ease:'power2.out'},{y:-50,rotation:-5,opacity:.4,ease:'power2.in'}],ease:'none',scrollTrigger:{trigger:c,containerAnimation:hz,start:'left right',end:'right left',scrub:true}}));
+/* 1c */const sc=$$('.stk .pc'),S1=$('.stk'),cn=$('.stk .cnum'),ck=$('.stk .ck'),co=$('.stk .co'),bw=$('.stk .bgw span');let ci=0;
+const rnd=sc.map((_,i)=>({r:gsap.utils.random(-6,6),x:gsap.utils.random(-28,28),side:i%2?1:-1}));
+const setCur=(i,dir)=>{if(i===ci)return;const prev=ci;ci=i;gsap.timeline().to(cn,{yPercent:-100*dir,duration:.2,ease:'power2.in'}).add(()=>cn.textContent=nn(i)).fromTo(cn,{yPercent:100*dir},{yPercent:0,duration:.45,ease:'expo.out'});
+gsap.fromTo([ck,co],{opacity:0,y:10*dir},{opacity:1,y:0,duration:.45,stagger:.05,ease:'power3.out'});ck.textContent=P[i][2];co.textContent=P[i][0];
+if(P[prev][2]!==P[i][2])gsap.timeline().to(bw,{yPercent:-40*dir,opacity:0,duration:.25}).add(()=>bw.textContent=P[i][2]).fromTo(bw,{yPercent:40*dir,opacity:0},{yPercent:0,opacity:1,duration:.5,ease:'expo.out'})};
+const pvi=$('.stk .pv i');
+const stl=gsap.timeline({scrollTrigger:{trigger:S1,start:TOP,end:'+='+(N*45+120)+'%',scrub:1,pin:true,onUpdate:s=>{const k=Math.min(1,s.progress/.82);gsap.set(pvi,{scaleY:k});setCur(Math.min(N-1,Math.floor(k*N*.999)),s.direction||1)}}});
+sc.forEach((c,i)=>{c.style.zIndex=i+1;const q=rnd[i];
+stl.fromTo(c,{y:()=>innerHeight*.9,x:q.side*320,rotation:q.side*28,rotationY:q.side*-60,opacity:0,scale:1.1},{y:0,x:q.x,rotation:q.r,rotationY:0,opacity:1,scale:1,duration:1,ease:'power3.out',immediateRender:true},i);
+if(i)stl.to(sc.slice(0,i),{y:(j)=>-(i-j)*10,scale:(j)=>1-(i-j)*.015,filter:(j)=>'brightness('+Math.max(.35,.8-(i-j)*.08)+')',duration:.8,ease:'power2.out'},i)});
+const gridT=()=>{const W=S1.clientWidth,H=S1.clientHeight,cw=sc[0].offsetWidth,ch=sc[0].offsetHeight,cx=parseFloat(getComputedStyle(sc[0]).left),cy=H/2,cols=W<760?3:W<1100?5:6,rows=Math.ceil(N/cols),pad=W<760?16:40,g=12,cellW=(W-pad*2-g*(cols-1))/cols,cellH=(H-96-g*(rows-1))/rows,k=Math.min(cellW/cw,cellH/ch),gw=cols*cw*k+(cols-1)*g,gh=rows*ch*k+(rows-1)*g,x0=(W-gw)/2+cw*k/2,y0=(H-gh)/2+ch*k/2+20;return sc.map((_,i)=>{const r=Math.floor(i/cols),cl=i%cols,inRow=Math.min(cols,N-r*cols),off=(cols-inRow)*(cw*k+g)/2;return {x:x0+off+cl*(cw*k+g)-cx,y:y0+r*(ch*k+g)-cy-ch*(1-k)/2,s:k}})};let GT=null;
+stl.addLabel('fan','+=.4').add(()=>{},'fan').to('.stk .side',{opacity:0,x:-30,duration:.8},'fan').to('.stk .bgw',{opacity:.25,duration:1},'fan')
+.to(sc,{x:i=>(GT=GT||gridT())[i].x,y:i=>(GT=GT||gridT())[i].y,rotation:0,rotationY:0,scale:i=>(GT=GT||gridT())[i].s,filter:'brightness(1)',duration:2,ease:'power3.inOut',stagger:{each:.035,from:'end'}},'fan')
+.fromTo(sc,{boxShadow:'0 40px 80px rgba(0,0,0,.5)'},{boxShadow:'0 10px 24px rgba(0,0,0,.35)',duration:1},'fan+=1');
+addEventListener('resize',()=>{GT=null});
+sc.forEach((c,i)=>{c.addEventListener('pointerenter',()=>{if(stl.scrollTrigger.progress>.97)c.classList.add('hot')});c.addEventListener('pointerleave',()=>c.classList.remove('hot'))});stl.scrollTrigger.vars.onLeaveBack=()=>sc.forEach(c=>c.classList.remove('hot'));
+/* 1d */
+const mg=$('.mz .grid'),mc=$$('.pc',mg);
+gsap.set(mg,{xPercent:-50,yPercent:-50});
+const MZ=$('.mz'),mcn=$('.mz .mc'),mo={v:0};
+gsap.timeline({scrollTrigger:{trigger:MZ,start:'top 75%',once:true}}).fromTo('.mz .ct>*',{opacity:0,y:40},{opacity:1,y:0,duration:1,stagger:.12,ease:'expo.out'}).to(mo,{v:N,duration:1.4,ease:'power2.out',onUpdate:()=>mcn.textContent=Math.round(mo.v)},'<.2');
+const mtl=gsap.timeline({scrollTrigger:{trigger:MZ,start:TOP,end:'+=180%',scrub:1,pin:true}});
+mtl.fromTo(mg,{scale:2.4,rotationX:45,rotationZ:-12},{scale:()=>Math.min(1,(innerWidth-48)/mg.offsetWidth,(MZ.clientHeight-70)/mg.offsetHeight),rotationX:0,rotationZ:0,ease:'power2.inOut',duration:1},0)
+.fromTo(mc,{z:()=>gsap.utils.random(-700,250),rotationY:()=>gsap.utils.random(-35,35)},{z:0,rotationY:0,ease:'power2.inOut',duration:1,stagger:{each:.01,from:'random'}},0)
+.fromTo(mc,{opacity:.12,filter:'brightness(.5)'},{opacity:1,filter:'brightness(1)',stagger:{each:.03,grid:'auto',from:'center'},ease:'none',duration:.5},.35)
+.fromTo('.mz .ct',{opacity:1,scale:1},{opacity:0,scale:.7,ease:'power2.in',duration:.35},0)
+.fromTo('.msw',{backgroundPosition:'130% 0'},{backgroundPosition:'-30% 0',ease:'power1.inOut',duration:.35},1)
+.fromTo('.mleg',{opacity:0,y:12},{opacity:1,y:0,duration:.2},1.05);
+MZ.addEventListener('pointermove',e=>{const r=MZ.getBoundingClientRect();MZ.style.setProperty('--mx',(e.clientX-r.left)+'px');MZ.style.setProperty('--my',(e.clientY-r.top)+'px')});
+mc.forEach(c=>{const zq=gsap.quickTo(c,'z',{duration:.4,ease:'power3'});c.addEventListener('pointerenter',()=>{if(mtl.scrollTrigger.progress>.9){zq(40);c.style.borderColor='rgba(68,224,226,.7)'}});c.addEventListener('pointerleave',()=>{zq(0);c.style.borderColor=''})});
+}
+$$('.top a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));scrollTo({top:t.getBoundingClientRect().top+scrollY-56})}));
+</script></body></html>

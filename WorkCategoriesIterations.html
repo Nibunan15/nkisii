@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>College · Content · Corporate — iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+body{margin:0;background:var(--ink-950);color:var(--fg-1);font-family:var(--font-sans)}a{color:var(--fg-accent)}a:hover{color:var(--teal-300)}
+.top{position:fixed;top:16px;left:16px;z-index:5000;display:flex;gap:8px;flex-wrap:wrap}.top a{padding:10px 14px;background:rgba(3,8,9,.9);border:1px solid var(--border-2);color:var(--fg-1);font:600 13px/1 var(--font-sans);text-decoration:none}.top a:first-child{background:var(--teal-400);color:var(--ink-950);border-color:var(--teal-400)}.top a:hover{border-color:var(--teal-400)}
+.ph{max-width:1280px;margin:0 auto;padding:120px var(--gutter) 24px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box}
+.ph .bd{display:flex;gap:10px;align-items:center;font:700 12px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg-accent)}.ph .bd b{display:grid;place-items:center;width:32px;height:32px;background:var(--teal-400);color:var(--ink-950);font:700 15px var(--font-mono);clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%)}
+.ph h2{margin:0;font:var(--text-h2);text-wrap:balance}.ph p{margin:0;color:var(--fg-2);max-width:660px;line-height:1.6;text-wrap:pretty}
+.v{position:relative;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1);background:#061012}
+.v .hd{display:flex;flex-direction:column;gap:12px}.v .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}.v h2{margin:0;font:var(--text-h1);color:var(--fg-1)}.v h2 i{font-style:normal;color:#44E0E2}
+.v .ic{width:52px;height:52px;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm);flex:none}.v .ic svg{width:24px;height:24px}
+.v .no{font:700 12px var(--font-mono);color:var(--fg-3)}.v h3{margin:0;font:var(--text-h2);color:var(--fg-1)}
+.v .ct{display:flex;align-items:baseline;gap:8px;font:700 12px var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:#44E0E2}.v .ct b{font:700 28px/1 var(--font-display);letter-spacing:0}
+.v p{margin:0;color:var(--fg-2);font-size:16px;line-height:1.6;text-wrap:pretty}
+.v .ls{display:flex;flex-direction:column}.v .rw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--border-1);font-size:14.5px;line-height:1.4;color:var(--fg-1);font-weight:600;text-decoration:none}.v .rw small{font-size:13px;font-weight:500;color:var(--fg-3)}.v .rw .nm{display:flex;gap:10px;align-items:center}.v .rw svg{width:16px;height:16px;color:#44E0E2}.v .rw.more span{color:#44E0E2;font:700 12px var(--font-mono);letter-spacing:.12em;text-transform:uppercase}.v a.rw:hover{color:#44E0E2}
+/* B prism */
+#cb .pin{height:100vh;box-sizing:border-box;padding:80px var(--gutter) 40px;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-rows:auto 1fr;gap:24px 64px;align-items:center}
+#cb .hd{grid-column:1;grid-row:1}#cb .tabs{grid-column:1;grid-row:2;align-self:start;display:flex;flex-direction:column}
+#cb .tabs button{all:unset;cursor:pointer;position:relative;display:flex;gap:16px;align-items:baseline;padding:18px 0;border-top:1px solid var(--border-1);font:600 clamp(24px,2.6vw,36px)/1.1 var(--font-display);color:var(--fg-3);transition:color .4s}#cb .tabs button span{font:700 12px var(--font-mono);color:var(--fg-3)}#cb .tabs button i{position:absolute;left:0;top:-1px;height:2px;width:100%;background:#44E0E2;transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.2,.8,.2,1)}#cb .tabs button.on{color:var(--fg-1)}#cb .tabs button.on span{color:#44E0E2}#cb .tabs button.on i{transform:scaleX(1)}#cb .tabs button:hover{color:var(--fg-2)}
+#cb .scn{grid-column:2;grid-row:1/3;position:relative;height:min(74vh,620px);perspective:1800px}
+#cb .prism{position:absolute;inset:0;transform-style:preserve-3d}
+#cb .face{position:absolute;inset:0;box-sizing:border-box;padding:34px;display:flex;flex-direction:column;gap:14px;background:linear-gradient(160deg,#132629,#0A1517);border:1px solid var(--border-1);backface-visibility:hidden;overflow:hidden;transition:border-color .5s,box-shadow .5s}#cb .face.on{border-color:rgba(68,224,226,.55);box-shadow:0 0 70px rgba(68,224,226,.12)}
+#cb .ftop{display:flex;justify-content:space-between;align-items:center}
+/* C depth */
+#cc .pin{height:100vh;box-sizing:border-box;padding:80px var(--gutter) 40px;max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+#cc .dep{position:relative;flex:1;perspective:1400px;transform-style:preserve-3d}
+#cc .pl{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:48px;box-sizing:border-box;background:linear-gradient(140deg,#132629,#081315);border:1px solid rgba(68,224,226,.35);box-shadow:0 50px 100px rgba(0,0,0,.55);overflow:hidden;transform-origin:50% 100%}
+#cc .pl .l{position:relative;display:flex;flex-direction:column;gap:16px}#cc .pl h3{font-size:clamp(40px,5vw,72px);line-height:1}#cc .big{position:absolute;right:-10px;bottom:-60px;font:800 300px/1 var(--font-display);color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.14);pointer-events:none}
+#cc .prog{display:flex;gap:8px}#cc .prog i{flex:1;height:2px;background:rgba(255,255,255,.12);overflow:hidden}#cc .prog b{display:block;height:100%;background:#44E0E2;transform-origin:left;transform:scaleX(0)}
+/* D fold */
+#cd{padding:104px 0}#cd>.hd{max-width:1280px;margin:0 auto 40px;padding:0 var(--gutter);box-sizing:border-box}
+#cd .fold{max-width:1280px;margin:0 auto;padding:0 var(--gutter);box-sizing:border-box;display:flex;gap:12px;height:620px;perspective:1600px}
+#cd .fp{position:relative;flex:1 1 0;min-width:88px;overflow:hidden;cursor:pointer;background:linear-gradient(170deg,#132629,#091416);border:1px solid var(--border-1);transform-style:preserve-3d;transition:border-color .5s}#cd .fp.on{cursor:default;border-color:rgba(68,224,226,.55);box-shadow:0 40px 80px rgba(0,0,0,.45)}
+#cd .cl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:28px 0;transition:opacity .4s}#cd .fp.on .cl{opacity:0;pointer-events:none}
+#cd .vn{font:700 12px var(--font-mono);color:#44E0E2}#cd .vt{writing-mode:vertical-rl;transform:rotate(180deg);font:600 40px/1 var(--font-display);color:var(--fg-1);letter-spacing:.02em}
+#cd .op{position:absolute;inset:0;padding:36px;display:flex;flex-direction:column;gap:16px;opacity:0;pointer-events:none;transition:opacity .3s;min-width:420px}#cd .fp.on .op{opacity:1;pointer-events:auto}#cd .op .tp{display:flex;justify-content:space-between;align-items:center}#cd .op h3{font-size:48px;line-height:1}
+@media(max-width:860px){#cb .pin{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr}#cb .tabs{grid-row:2;flex-direction:row;gap:12px}#cb .tabs button{font-size:18px}#cb .scn{grid-column:1;grid-row:3}#cc .pl{grid-template-columns:minmax(0,1fr);padding:28px}#cd .fold{flex-direction:column;height:auto}#cd .fp{min-height:90px}#cd .op{position:relative;min-width:0}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script><script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>window.React={useRef:()=>({}),useEffect:()=>{},createElement:()=>null};</script>
+<script src="ui_kits/website/WorkCats3D.js"></script>
+</head><body>
+<nav class="top"><a href="Website.html">← Back to website</a><a href="#ca">A</a><a href="#cb">B</a><a href="#cc">C</a><a href="#cd">D</a></nav>
+<div class="ph" data-screen-label="A 3D card deal"><span class="bd"><b>A</b>3D card deal (live)</span><h2>Three cards dealt from a 3D fan</h2><p>What's on the Work page now. Cards fly in tilted and fanned, icons spin in, rows flip down and counts tick up. Hovering tilts a card toward the cursor with a teal glare while the others lean away. College shows 5 rows with “Show all 15”.</p></div>
+<section id="ca"></section>
+<div class="ph" data-screen-label="B Rotating prism"><span class="bd"><b>B</b>Rotating prism</span><h2>One prism, three faces</h2><p>The section pins and a three-sided 3D prism turns face by face as you scroll, snapping to College, Content and Corporate. A big tab list on the left tracks the active face — click to jump.</p></div>
+<section id="cb" class="v"></section>
+<div class="ph" data-screen-label="C Depth stack"><span class="bd"><b>C</b>Depth stack</span><h2>Each category flies forward</h2><p>Pinned full-width panels. Scrolling sends the current category tipping up and away past you while the next rushes forward from the distance; rows swing in from the side. The whole stack leans with the cursor.</p></div>
+<section id="cc" class="v"></section>
+<div class="ph" data-screen-label="D Folding panels"><span class="bd"><b>D</b>Folding panels</span><h2>Unfold the lens you need</h2><p>Three tall panels swing open like doors on scroll. Hover or click one and it unfolds wide while the others fold back in 3D, showing only their vertical titles.</p></div>
+<section id="cd" class="v"></section>
+<div class="ph" style="padding-bottom:120px"><p><a href="ui_kits/website/projects.html">See A live on the Work page →</a></p></div>
+<script src="ui_kits/website/WorkCatsVariants.js"></script>
+</body></html>

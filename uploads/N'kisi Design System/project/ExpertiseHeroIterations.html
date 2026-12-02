@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Expertise · Hero — professional iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+html,body{margin:0;background:#030809;color:var(--fg-1);font-family:var(--font-sans)}a{color:#44E0E2}a:hover{color:#7FF0F1}
+.bar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:rgba(3,8,9,.92);border-bottom:1px solid rgba(255,255,255,.08)}
+.bar a{text-decoration:none;font:600 14px/1 var(--font-sans);padding:10px 14px;border:1px solid rgba(255,255,255,.14);color:var(--fg-1)}.bar a:hover{border-color:#44E0E2;color:#44E0E2}.bar a.back{background:#44E0E2;color:#04191A;border-color:#44E0E2}.bar .sep{width:1px;height:24px;background:rgba(255,255,255,.14)}
+.intro{min-height:44vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:120px 24px 40px}
+.lab{display:flex;flex-direction:column;gap:8px;padding:80px 6vw 24px;max-width:900px}.lab b{font:700 13px/1 var(--font-mono);color:#44E0E2;letter-spacing:.14em}.lab span{color:var(--fg-2);font-size:16px;line-height:1.55;text-wrap:pretty}
+.cue{font:700 12px/1 var(--font-mono);letter-spacing:.2em;color:var(--fg-3)}
+.hero{position:relative;min-height:min(100vh,860px);overflow:hidden;background:var(--ink-950,#061012);border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}
+.wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px var(--gutter,32px) 72px;box-sizing:border-box}
+.crumb{display:flex;gap:8px;font:var(--text-label);color:var(--fg-3)}.crumb b{font-weight:inherit;color:var(--fg-1)}
+.eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
+.h1{margin:0;font:var(--text-display);font-size:clamp(44px,6.2vw,88px);line-height:1;letter-spacing:var(--ls-display);color:var(--fg-1);text-wrap:balance}
+.lead{margin:0;color:var(--fg-2);font-size:clamp(16px,1.3vw,19px);line-height:1.6;max-width:540px;text-wrap:pretty}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;white-space:nowrap;flex:none;font:600 15px/1 var(--font-sans);text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}.btn.p:hover{background:#7FF0F1;color:#04191A}
+.btn.s{border:1px solid var(--border-2);color:var(--fg-1)}.btn.s:hover{border-color:#44E0E2;color:#44E0E2}
+.btn .ar{transition:transform .3s}.btn:hover .ar{transform:translateX(4px)}
+.mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase;white-space:nowrap}
+.ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}.ln>span{display:block}
+.rule{height:1px;background:var(--border-1);transform-origin:left}
+/* 12a editorial split */
+#pa .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+#pa .wrap{padding-top:80px;padding-bottom:48px}#pa .fig{max-height:min(560px,62vh)}#pa .idx{margin-top:32px!important}
+#pa .l{display:flex;flex-direction:column;gap:24px}
+#pa .fig{position:relative;aspect-ratio:4/5;max-height:640px;width:100%;overflow:hidden;background:#081315;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,0 100%)}
+#pa .fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}#pa .fig img.on{opacity:1}
+#pa .fig:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,8,9,.75),transparent 40%)}
+#pa .cap{position:absolute;left:24px;right:24px;bottom:22px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+#pa .cap b{font:600 17px/1.3 var(--font-sans);color:#fff}
+#pa .idx{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:48px;border-top:1px solid var(--border-1)}
+#pa .ix{position:relative;padding:16px 12px 0 0;color:var(--fg-3);font-size:13px;line-height:1.35;cursor:pointer;transition:color .3s}
+#pa .ix b{display:block;font:700 11px/1 var(--font-mono);margin-bottom:8px;color:inherit}
+#pa .ix i{position:absolute;left:0;right:12px;top:-1px;height:2px;background:#44E0E2;transform:scaleX(0);transform-origin:left}
+#pa .ix.on,#pa .ix:hover{color:var(--fg-1)}#pa .ix.on b{color:#44E0E2}
+/* 12b centred + practice grid */
+#pb .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
+#pb .lead{max-width:640px}#pb .ctas{width:100%;justify-content:center}#pb .h1{font-size:clamp(36px,5vw,72px)}
+#pb .tiles{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--border-1);border-left:1px solid var(--border-1);margin-top:48px;text-align:left}
+#pb .tl{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px 26px 28px;border-right:1px solid var(--border-1);border-bottom:1px solid var(--border-1);text-decoration:none;color:var(--fg-1);overflow:hidden;transition:background .4s}
+#pb .tl .k{display:flex;justify-content:space-between}#pb .tl .k b{font:700 12px/1 var(--font-mono);color:#44E0E2}
+#pb .tl .t{font:600 19px/1.3 var(--font-sans)}#pb .tl .ar{color:var(--fg-3);transition:transform .35s,color .35s}
+#pb .tl:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:#44E0E2;transform:scaleY(0);transform-origin:top;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+#pb .tl.on,#pb .tl:hover{background:rgba(68,224,226,.05)}#pb .tl.on:before,#pb .tl:hover:before{transform:scaleY(1)}#pb .tl:hover .ar,#pb .tl.on .ar{transform:translate(4px,-4px);color:#44E0E2}
+#pb .bgl{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:80px 80px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent);mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent)}
+/* 12c full-bleed + panel */
+#pc .bg{position:absolute;inset:0;z-index:0}#pc .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease}#pc .bg img.on{opacity:1}
+#pc .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,8,9,.92) 0%,rgba(3,8,9,.78) 45%,rgba(3,8,9,.25) 100%)}
+#pc .wrap{display:flex;align-items:center;min-height:min(100vh,860px)}
+#pc .pnl{display:flex;flex-direction:column;gap:24px;max-width:600px}
+#pc .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:12px;border-top:1px solid var(--border-2)}
+#pc .st{display:flex;flex-direction:column;gap:8px;padding:20px 20px 0 0}
+#pc .st b{font-family:var(--font-display,serif);font-weight:700;font-size:clamp(28px,2.8vw,40px);line-height:1;color:var(--fg-1);font-variant-numeric:tabular-nums}#pc .st b em{font-style:normal;color:var(--fg-accent);font-size:.6em}
+#pc .st span{color:var(--fg-2);font-size:13px;line-height:1.4}
+#pc .now{position:absolute;right:var(--gutter,32px);bottom:32px;z-index:3;display:flex;align-items:center;gap:14px;padding:14px 18px;background:rgba(3,8,9,.8);border:1px solid var(--border-1)}
+#pc .now .pb{width:80px;height:2px;background:rgba(255,255,255,.15)}#pc .now .pb i{display:block;height:100%;background:#44E0E2;transform-origin:left;transform:scaleX(0)}
+#pc .now span{font:600 14px/1.2 var(--font-sans);color:var(--fg-1);white-space:nowrap}
+/* 12d rotating word v2 */
+#pd .bgn{position:absolute;right:-2vw;top:50%;transform:translateY(-50%);z-index:0;font-family:var(--font-display,serif);font-weight:700;font-size:clamp(220px,34vw,520px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.07);pointer-events:none;height:.82em;overflow:hidden}
+#pd .bgn span{display:block}
+#pd .bgl{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:80px 80px;-webkit-mask-image:radial-gradient(ellipse 60% 70% at 30% 50%,#000,transparent);mask-image:radial-gradient(ellipse 60% 70% at 30% 50%,#000,transparent)}
+#pd .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center;min-height:calc(min(100vh,860px) - 168px)}
+#pd .l{display:flex;flex-direction:column;gap:24px}
+#pd .h1{font-size:clamp(40px,5.2vw,76px)}
+#pd .rotw{display:inline-flex;flex-direction:column;gap:10px;max-width:100%}
+#pd .rot{display:block;position:relative;height:1.14em;overflow:hidden;color:#44E0E2;white-space:nowrap}
+#pd .rot .w{position:absolute;left:0;top:0;white-space:nowrap}#pd .rot .w>span{display:inline-block}
+#pd .ul{display:block;height:2px;background:#44E0E2;transform-origin:left;width:0}
+#pd .meta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#pd .cnt{font:700 13px/1 var(--font-mono);color:var(--fg-3);letter-spacing:.12em;white-space:nowrap}#pd .cnt b{color:var(--fg-1);font-weight:700}
+#pd .dots{display:flex;gap:8px}#pd .dots i{position:relative;width:28px;height:3px;background:rgba(255,255,255,.14);cursor:pointer;overflow:hidden;transition:width .5s cubic-bezier(.2,.8,.2,1)}#pd .dots i b{position:absolute;inset:0;background:#44E0E2;transform:scaleX(0);transform-origin:left}#pd .dots i.on{width:56px}#pd .dots i.done b{transform:scaleX(1)}
+#pd .pz{all:unset;cursor:pointer;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border-2);color:var(--fg-2);font:700 11px/1 var(--font-mono)}#pd .pz:hover{border-color:#44E0E2;color:#44E0E2}
+#pd .stack{position:relative;aspect-ratio:1;width:100%;max-width:540px;justify-self:end}
+#pd .frm{position:absolute;left:10%;top:8%;width:80%;height:84%;border:1px solid rgba(68,224,226,.35);z-index:0}
+#pd .pc{position:absolute;overflow:hidden;background:#081315;border:1px solid var(--border-1)}
+#pd .pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#pd .pc.a{left:0;top:0;width:66%;height:70%;z-index:1;filter:grayscale(.4) brightness(.8)}#pd .pc.b{right:0;bottom:12%;width:58%;height:58%;z-index:2;box-shadow:0 24px 60px rgba(0,0,0,.55);clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}
+#pd .card{position:absolute;left:4%;bottom:0;z-index:3;width:min(64%,330px);display:flex;flex-direction:column;gap:10px;padding:18px 20px;background:#030809;border:1px solid var(--border-1)}
+#pd .card .t{font:600 16px/1.3 var(--font-sans);color:var(--fg-1)}#pd .card p{margin:0;color:var(--fg-2);font-size:13.5px;line-height:1.5;min-height:4.5em}
+#pd .card a{font:600 13px/1 var(--font-sans);color:#44E0E2;text-decoration:none;display:inline-flex;gap:6px}#pd .card a:hover span{transform:translateX(3px)}#pd .card a span{transition:transform .3s}
+#pd .spot{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px circle at var(--sx,70%) var(--sy,40%),rgba(68,224,226,.07),transparent 70%)}
+#pd .pc.b{transform-style:preserve-3d;will-change:transform}
+#pd .gl{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(300px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.18),transparent 60%);opacity:0;transition:opacity .4s;mix-blend-mode:soft-light}
+#pd .stack:hover .gl{opacity:1}
+#pd .shn{position:absolute;top:-20%;bottom:-20%;left:0;width:30%;z-index:3;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.25),transparent);transform:translateX(-200%) skewX(-14deg)}
+#pd .cm{position:absolute;width:18px;height:18px;z-index:4;pointer-events:none;border-color:#44E0E2;border-style:solid;border-width:0}
+#pd .cm.tl{left:-8px;top:-8px;border-left-width:1px;border-top-width:1px}#pd .cm.br{right:-8px;bottom:-8px;border-right-width:1px;border-bottom-width:1px}
+#pd .card .pl{position:absolute;left:0;top:-1px;height:2px;width:100%;background:#44E0E2;transform:scaleX(0);transform-origin:left}
+#pd .ul{box-shadow:0 0 14px rgba(68,224,226,.6)}
+#pd .pt{position:absolute;width:3px;height:3px;border-radius:50%;background:#44E0E2;opacity:.35;pointer-events:none;z-index:0}
+#pd .lead .lw{display:inline-block}
+#pd .key{font:700 10px/1 var(--font-mono);letter-spacing:.14em;color:var(--fg-3);white-space:nowrap}
+#pd .amb{position:absolute;right:0;top:0;width:60%;height:100%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 60% 55% at 60% 50%,#000,transparent 75%);mask-image:radial-gradient(ellipse 60% 55% at 60% 50%,#000,transparent 75%)}
+#pd .amb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(70px) saturate(1.4);opacity:.28}
+#pd .pc.a img{filter:blur(.6px)}
+#pd .nx{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;margin-left:auto;padding:6px 14px 6px 6px;border:1px solid var(--border-1);transition:border-color .3s,background .3s}#pd .nx:hover{border-color:#44E0E2;background:rgba(68,224,226,.06)}
+#pd .nx img{width:44px;height:44px;object-fit:cover;display:block}
+#pd .nx .nt{font:600 13px/1.2 var(--font-sans);color:var(--fg-1);white-space:nowrap;max-width:200px;overflow:hidden;text-overflow:ellipsis}
+@keyframes pdNudge{0%,86%,100%{transform:translateX(0)}90%{transform:translateX(6px)}95%{transform:translateX(0)}}
+#pd .btn.p .ar{animation:pdNudge 4s ease-in-out infinite}
+#pd .bgn{transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+@media (max-width:900px){#pa .grid,#pd .grid{grid-template-columns:1fr}#pa .fig{aspect-ratio:16/10}#pa .idx{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}#pb .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}#pd .stack{max-width:100%;justify-self:stretch;aspect-ratio:16/11}#pc .now{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<nav class="bar"><a class="back" href="Website.html">← Back to website</a><span class="sep"></span><a href="#pa">12a · Editorial split</a><a href="#pb">12b · Practice grid</a><a href="#pc">12c · Full-bleed + proof</a><a href="#pd">12d · Rotating focus</a></nav>
+<header class="intro"><span class="eb">Professional · restrained motion</span><h1 class="h1" style="font-size:clamp(32px,4vw,50px)">Expertise page · Hero</h1><span class="cue">Calm, purposeful animation · plays once, then gentle auto-rotation</span></header>
+<div class="lab"><b>12a · EDITORIAL SPLIT</b><span>A clear headline, the intro copy and two CTAs on the left. On the right, one large photo that cross-fades between services every 5s with a slow drift. A six-item practice index along the bottom underlines the active service. Text reveals line by line once.</span></div>
+<section class="hero" id="pa"></section>
+<div class="lab"><b>12b · PRACTICE GRID</b><span>A centred statement over a faint grid, then a clean 3×2 practice grid. The tiles fade up in sequence and the rules draw in. A quiet teal accent moves from tile to tile on its own, and hovering a tile takes over.</span></div>
+<section class="hero" id="pb"></section>
+<div class="lab"><b>12c · FULL-BLEED + PROOF</b><span>A full-bleed service photo with a slow cross-fade behind a solid left column: headline, copy, CTAs and three proof figures that count up once. A small "Now showing" tag in the corner names the photo, with a thin timer.</span></div>
+<section class="hero" id="pc"></section>
+<div class="lab"><b>12d · ROTATING FOCUS</b><span>v2: "Expertise in" with the service name rolling in letter by letter and a teal underline that resizes to fit. On the right, a layered composition with an offset outline frame, photos that wipe in from different directions and a card showing the category, description and "Learn more". A faint outline number rolls in the background, the dot timers fill, there is a pause button, and hovering the photos pauses the rotation.</span></div>
+<section class="hero" id="pd"></section>
+<div class="intro" style="min-height:40vh"><span class="cue">END OF ITERATIONS</span><a href="Website.html">← Back to website</a></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const U='https://nkisi.in/wp-content/uploads/elementor/thumbs/';
+const S=[['HR Consulting','Consulting',U+'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg'],['Business Consulting','Consulting',U+'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg'],['Brand Strategy','Consulting',U+'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'],['Corporate Outbound Training','Training',U+'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg'],['Leadership and Development','Training',U+'0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp'],['Organizational Transformation','Training',U+'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg']];
+const N=S.length,$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const LEAD='We empower organizations, leaders, professionals, and institutions through strategic consulting, behavioral transformation, leadership development, and performance-driven learning solutions.';
+const crumb='<div class="crumb"><span>Home</span><span>/</span><b>Expertise</b></div>';
+const ctas='<div class="ctas"><a class="btn p" href="#">Explore services <span class="ar">→</span></a><a class="btn s" href="#">Work with us</a></div>';
+const lines=t=>t.split('|').map(x=>`<span class="ln"><span>${x}</span></span>`).join('');
+const once=(el,fn)=>ScrollTrigger.create({trigger:el,start:'top 75%',once:true,onEnter:fn});
+const cycle=(el,fn,d)=>{let c=null;ScrollTrigger.create({trigger:el,start:'top bottom',end:'bottom top',onToggle:s=>{if(s.isActive){if(!c)c=gsap.delayedCall(d,function f(){fn();c=gsap.delayedCall(d,f)});else c.resume()}else c&&c.pause()}});return {reset:()=>{if(c){c.kill();c=gsap.delayedCall(d,function f(){fn();c=gsap.delayedCall(d,f)})}}}};
+const reveal=(el,tl,at=0)=>tl.from([$('.crumb',el),$('.eb',el)],{opacity:0,y:12,duration:.7,stagger:.08,ease:'power3.out'},at).from($$('.h1 .ln>span',el),{yPercent:105,duration:1,stagger:.1,ease:'expo.out'},at+.1).from([$('.lead',el),$('.ctas',el)],{opacity:0,y:16,duration:.8,stagger:.1,ease:'power3.out'},at+.45);
+
+/* 12a */
+(()=>{const el=$('#pa');
+el.innerHTML=`<div class="wrap"><div class="grid"><div class="l">${crumb}<span class="eb">Our expertise</span><h1 class="h1">${lines('Bringing the best|version of the organization|&amp; individuals')}</h1><p class="lead">${LEAD}</p>${ctas}</div><figure class="fig" style="margin:0">${S.map((s,i)=>`<img src="${s[2]}" alt="${s[0]}"${i?'':' class="on"'}>`).join('')}<figcaption class="cap"><div style="display:flex;flex-direction:column;gap:8px"><span class="mono cx" style="color:#44E0E2">01 · Consulting</span><b class="cn">${S[0][0]}</b></div></figcaption></figure></div><div class="idx">${S.map((s,i)=>`<div class="ix${i?'':' on'}" data-i="${i}"><i></i><b>0${i+1}</b>${s[0]}</div>`).join('')}</div></div>`;
+const ims=$$('.fig img',el),ixs=$$('.ix',el),cx=$('.cx',el),cn=$('.cn',el);let cur=0,bar;const D=5;
+const drift=i=>gsap.fromTo(ims[i],{scale:1.08},{scale:1,duration:D+1.2,ease:'none',overwrite:true});
+const timer=i=>{bar&&bar.kill();ixs.forEach(x=>gsap.set($('i',x),{scaleX:0}));bar=gsap.to($('i',ixs[i]),{scaleX:1,duration:D,ease:'none'})};
+const show=i=>{ims[cur].classList.remove('on');ims[i].classList.add('on');drift(i);ixs.forEach((x,k)=>x.classList.toggle('on',k===i));gsap.fromTo([cx,cn],{opacity:0,y:8},{opacity:1,y:0,duration:.6,stagger:.06,onStart:()=>{cx.textContent=`0${i+1} · ${S[i][1]}`;cn.textContent=S[i][0]}});timer(i);cur=i};
+const c=cycle(el,()=>show((cur+1)%N),D);ixs.forEach(x=>x.addEventListener('click',()=>{show(+x.dataset.i);c.reset()}));
+if(!RM)once(el,()=>{const tl=gsap.timeline();reveal(el,tl);tl.from($('.fig',el),{clipPath:'inset(0 0 100% 0)',duration:1.3,ease:'expo.inOut'},.2).add(()=>{drift(0);timer(0)},.3).from(ixs,{opacity:0,y:10,duration:.6,stagger:.05},.8)});
+})();
+
+/* 12b */
+(()=>{const el=$('#pb');
+el.innerHTML=`<div class="bgl"></div><div class="wrap">${crumb}<span class="eb">Our expertise</span><h1 class="h1">${lines('Six practices. One aim:|The best version of you.')}</h1><p class="lead">${LEAD}</p>${ctas}<div class="tiles">${S.map((s,i)=>`<a class="tl" href="#" data-i="${i}"><div class="k"><b>0${i+1}</b><span class="ar">↗</span></div><span class="t">${s[0]}</span><span class="mono">${s[1]}</span></a>`).join('')}</div></div>`;
+const tls=$$('.tl',el);let cur=-1,hov=false;
+const act=i=>{tls.forEach((t,k)=>t.classList.toggle('on',k===i));cur=i};
+tls.forEach(t=>{t.addEventListener('pointerenter',()=>{hov=true;act(-1)});t.addEventListener('pointerleave',()=>hov=false)});
+cycle(el,()=>{if(!hov)act((cur+1)%N)},2.8);
+if(!RM)once(el,()=>{const tl=gsap.timeline();reveal(el,tl);tl.from($('.tiles',el),{clipPath:'inset(0 100% 0 0)',duration:1.2,ease:'expo.inOut'},.5).from(tls,{opacity:0,y:18,duration:.7,stagger:.07,ease:'power3.out'},.8)});
+})();
+
+/* 12c */
+(()=>{const el=$('#pc');
+el.innerHTML=`<div class="bg">${S.map((s,i)=>`<img src="${s[2]}" alt=""${i?'':' class="on"'}>`).join('')}</div><div class="wrap"><div class="pnl">${crumb}<span class="eb">Our expertise</span><h1 class="h1">${lines('Consulting and training|that moves people|and performance')}</h1><p class="lead">${LEAD}</p>${ctas}<div class="stats"><div class="st"><b><span data-v="160">160</span><em>+</em></b><span>Institutions &amp; organizations served</span></div><div class="st"><b><span data-v="40">40</span><em>+</em></b><span>Industry experts associated</span></div><div class="st"><b><span data-v="4.6" data-d="1">4.6</span><em>/5</em></b><span>Client satisfaction rating</span></div></div></div></div><div class="now"><span class="mono">Now showing</span><span class="nn">${S[0][0]}</span><div class="pb"><i></i></div></div>`;
+const ims=$$('.bg img',el),nn=$('.nn',el),pb=$('.pb i',el);let cur=0,bt;const D=6;
+const kb=i=>gsap.fromTo(ims[i],{scale:1.06,xPercent:-1},{scale:1,xPercent:1,duration:D+1.6,ease:'none',overwrite:true});
+const t=()=>{bt&&bt.kill();bt=gsap.fromTo(pb,{scaleX:0},{scaleX:1,duration:D,ease:'none'})};
+cycle(el,()=>{const i=(cur+1)%N;ims[cur].classList.remove('on');ims[i].classList.add('on');kb(i);gsap.fromTo(nn,{opacity:0},{opacity:1,duration:.6,onStart:()=>nn.textContent=S[i][0]});t();cur=i},D);
+if(!RM)once(el,()=>{const tl=gsap.timeline();reveal(el,tl);tl.add(()=>{kb(0);t()},0).from($('.stats',el),{opacity:0,y:16,duration:.7},.9).from($('.now',el),{opacity:0,x:20,duration:.7},1);
+ $$('.st b span',el).forEach((n,k)=>{const v=+n.dataset.v,d=+(n.dataset.d||0),o={v:0};tl.to(o,{v,duration:1.6,ease:'power2.out',onUpdate:()=>n.textContent=d?o.v.toFixed(d):Math.round(o.v)},1+k*.1)})});
+})();
+
+/* 12d */
+(()=>{const el=$('#pd');
+const DS=['Supporting organizations in talent development, employee engagement, behavioral alignment, and performance enhancement strategies.','Helping businesses improve operational efficiency, strategic direction, growth planning, and organizational effectiveness.','Building impactful brand positioning, communication strategy, perception management, and audience engagement.','High-impact activity-based learning programs focused on leadership, collaboration, adaptability, and execution.','Enhancing leadership capability, communication, execution excellence, team collaboration, and workplace performance.','Industry-oriented workshops and capability-building initiatives for students, faculty, and future professionals.'];
+const word=t=>`<span class="w">${[...t].map(c=>`<span>${c===' '?'&nbsp;':c}</span>`).join('')}</span>`;
+el.innerHTML=`<div class="spot"></div><div class="amb"><img src="${S[0][2]}" alt=""></div><div class="bgl"></div><div class="bgn"><span>01</span></div><div class="wrap"><div class="grid"><div class="l">${crumb}<span class="eb">Our expertise</span><h1 class="h1"><span class="ln"><span>Expertise in</span></span><span class="rotw"><span class="rot">${word(S[0][0])}</span><span class="ul"></span></span></h1><p class="lead">${LEAD}</p>${ctas}<div class="meta"><span class="cnt"><b class="cc">01</b> / 06</span><div class="dots">${S.map((s,i)=>`<i title="${s[0]}"><b></b></i>`).join('')}</div><button class="pz" aria-label="Pause">II</button><span class="key">← → keys</span><button class="nx" aria-label="Next service"><img src="${S[1][2]}" alt=""><span style="display:flex;flex-direction:column;gap:4px;text-align:left"><span class="mono">Next up</span><span class="nt">${S[1][0]}</span></span></button></div></div><div class="stack"><div class="frm"></div><div class="pc a"><img src="${S[1][2]}" alt=""></div><div class="pc b"><img src="${S[0][2]}" alt=""><i class="gl"></i><i class="shn"></i></div><i class="cm tl"></i><i class="cm br"></i><div class="card"><i class="pl"></i><span class="mono lc" style="color:#44E0E2">${S[0][1]}</span><span class="t">${S[0][0]}</span><p class="dd">${DS[0]}</p><a href="#">Learn more <span>→</span></a></div></div></div></div>`;
+const rot=$('.rot',el),ul=$('.ul',el),dots=$$('.dots i',el),pa=$('.pc.a',el),pb=$('.pc.b',el),frm=$('.frm',el),lc=$('.lc',el),tt=$('.card .t',el),dd=$('.dd',el),cc=$('.cc',el),bgn=$('.bgn',el),pz=$('.pz',el);
+let cur=0,paused=false,hold=false,bar;const D=4.2;let timer,go;
+const amb=i=>{const a=$('.amb',el);if(!a)return;const n=document.createElement('img');n.src=S[i][2];a.appendChild(n);gsap.fromTo(n,{opacity:0},{opacity:1,duration:1.6,onComplete:()=>$$('img',a).slice(0,-1).forEach(x=>x.remove())})};
+const nextUp=i=>{const nx=$('.nx',el);if(!nx)return;const j=(i+1)%N;gsap.timeline().to(nx,{opacity:0,x:8,duration:.25}).add(()=>{$('img',nx).src=S[j][2];$('.nt',nx).textContent=S[j][0]}).to(nx,{opacity:1,x:0,duration:.5})};
+const fitUl=(anim)=>{const wEl=$('.w:last-child',rot);rot.style.fontSize='';const avail=$('.l',el).clientWidth;let w=wEl.getBoundingClientRect().width;if(w>avail){rot.style.fontSize=(avail/w*.98)+'em';w=wEl.getBoundingClientRect().width}rot.style.width=w+'px';anim?gsap.to(ul,{width:w,duration:.8,ease:'expo.inOut'}):gsap.set(ul,{width:w})};
+const wipe=(box,src,dir)=>{const n=document.createElement('img');n.src=src;box.appendChild(n);gsap.fromTo(n,{clipPath:dir===1?'inset(0 0 0 100%)':dir===2?'inset(0 100% 0 0)':'inset(100% 0 0 0)',scale:1.12},{clipPath:'inset(0 0 0 0%)',scale:1,duration:1.1,ease:'expo.inOut',onComplete:()=>$$('img',box).slice(0,-1).forEach(x=>x.remove())})};
+const roll=(box,txt)=>{const o=$('span',box),n=document.createElement('span');n.textContent=txt;box.appendChild(n);gsap.fromTo(n,{yPercent:100},{yPercent:0,duration:.9,ease:'expo.inOut'});gsap.to(o,{yPercent:-100,duration:.9,ease:'expo.inOut',onComplete:()=>o.remove()})};
+timer=()=>{bar&&bar.kill();dots.forEach((d,k)=>{d.classList.toggle('on',k===cur);d.classList.toggle('done',k<cur);gsap.set($('b',d),{scaleX:k<cur?1:0})});if(paused||hold)return;bar=gsap.to($('b',dots[cur]),{scaleX:1,duration:D,ease:'none',onComplete:()=>go((cur+1)%N)})};
+go=i=>{if(i===cur)return;const dr=((i-cur+N)%N)<=N/2?1:-1;const o=$('.w',rot);rot.insertAdjacentHTML('beforeend',word(S[i][0]));const n=$('.w:last-child',rot);
+ gsap.to($$('span',o),{yPercent:-110*dr,duration:.5,stagger:.012,ease:'power3.in',onComplete:()=>o.remove()});gsap.fromTo($$('span',n),{yPercent:110*dr},{yPercent:0,duration:.7,stagger:.015,ease:'expo.out',delay:.25});
+ gsap.timeline().to(ul,{scaleX:0,transformOrigin:'right',duration:.35,ease:'power2.in'}).add(()=>{fitUl(false);gsap.set(ul,{transformOrigin:'left'})}).to(ul,{scaleX:1,duration:.7,ease:'expo.out'},'+=.15');
+ wipe(pb,S[i][2],dr>0?1:2);gsap.delayedCall(.12,()=>wipe(pa,S[(i+1)%N][2],0));amb(i);nextUp(i);
+ gsap.fromTo(frm,{x:0,y:0},{x:i%2?-14:14,y:i%2?10:-10,duration:1.2,ease:'power3.inOut'});
+ gsap.timeline().to([lc,tt,dd],{opacity:0,y:-6,duration:.25,stagger:.03}).add(()=>{lc.textContent=S[i][1];tt.textContent=S[i][0];dd.textContent=DS[i]}).to([lc,tt,dd],{opacity:1,y:0,duration:.5,stagger:.05});
+ cc.textContent='0'+(i+1);gsap.fromTo(cc,{opacity:0,y:6},{opacity:1,y:0,duration:.4});roll(bgn,'0'+(i+1));
+ cur=i;timer()};
+dots.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+pz.addEventListener('click',()=>{paused=!paused;pz.textContent=paused?'▶':'II';pz.setAttribute('aria-label',paused?'Play':'Pause');if(!paused)timer();else bar&&bar.pause()});
+$('.stack',el).addEventListener('pointerenter',()=>{hold=true;bar&&bar.pause()});$('.stack',el).addEventListener('pointerleave',()=>{hold=false;if(!paused)bar?bar.resume():timer()});
+el.addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;gsap.to(pa,{x:x*-12,y:y*-12,duration:1.2,ease:'power3'});gsap.to(pb,{x:x*14,y:y*14,duration:1.2,ease:'power3'})});
+addEventListener('resize',()=>fitUl(false));
+let started=false;
+$('.nx',el).addEventListener('click',()=>go((cur+1)%N));
+const stk=$('.stack',el),gl=$('.gl',el),shn=$('.shn',el),pl=$('.pl',el),cms=$$('.cm',el);
+$('.lead',el).innerHTML=$('.lead',el).textContent.split(' ').map(w=>`<span class="lw">${w}</span>`).join(' ');
+for(let k=0;k<14;k++){const p=document.createElement('i');p.className='pt';p.style.left=Math.random()*100+'%';p.style.top=Math.random()*100+'%';el.appendChild(p);gsap.to(p,{y:-40-Math.random()*60,x:(Math.random()-.5)*40,opacity:0,duration:6+Math.random()*6,repeat:-1,delay:Math.random()*6,ease:'sine.inOut'})}
+const kb=()=>{const ims=$$('.pc.b img',el),im=ims[ims.length-1];im&&gsap.fromTo(im,{scale:1.1},{scale:1,duration:D+1.5,ease:'none',delay:1.1})};
+const rx=gsap.quickTo(pb,'rotationY',{duration:.8,ease:'power3'}),ry=gsap.quickTo(pb,'rotationX',{duration:.8,ease:'power3'});stk.style.perspective='1000px';
+stk.addEventListener('pointermove',e=>{const r=pb.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;rx((x-.5)*10);ry((y-.5)*-10);gl.style.setProperty('--gx',x*100+'%');gl.style.setProperty('--gy',y*100+'%')});
+stk.addEventListener('pointerleave',()=>{rx(0);ry(0)});
+el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--sx',(e.clientX-r.left)+'px');el.style.setProperty('--sy',(e.clientY-r.top)+'px')});
+$$('.btn',el).forEach(b=>{const qx=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),qy=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();qx((e.clientX-r.left-r.width/2)*.25);qy((e.clientY-r.top-r.height/2)*.35)});b.addEventListener('pointerleave',()=>{qx(0);qy(0)})});
+const fx=()=>{gsap.fromTo(shn,{xPercent:-200},{xPercent:500,duration:1.2,ease:'power2.inOut',delay:.5});gsap.fromTo(cms,{scale:1.6,opacity:0},{scale:1,opacity:1,duration:.7,ease:'expo.out',stagger:.08,delay:.4});gsap.fromTo(ul,{boxShadow:'0 0 28px rgba(68,224,226,1)'},{boxShadow:'0 0 14px rgba(68,224,226,.6)',duration:1.2,delay:.6});kb()};
+const _t=timer;timer=()=>{_t();gsap.killTweensOf(pl);gsap.set(pl,{scaleX:0});if(!paused&&!hold)gsap.to(pl,{scaleX:1,duration:D,ease:'none'})};
+const _g=go;go=i=>{if(i===cur)return;_g(i);fx()};
+const onPause=()=>gsap.getTweensOf(pl).forEach(t=>t.pause()),onRes=()=>gsap.getTweensOf(pl).forEach(t=>t.resume());
+stk.addEventListener('pointerenter',onPause);stk.addEventListener('pointerleave',()=>{if(!paused)onRes()});pz.addEventListener('click',()=>paused?onPause():onRes());
+let inView=false;ScrollTrigger.create({trigger:el,start:'top 60%',end:'bottom 40%',onToggle:s=>inView=s.isActive});
+addEventListener('keydown',e=>{if(!inView)return;if(e.key==='ArrowRight')go((cur+1)%N);if(e.key==='ArrowLeft')go((cur-1+N)%N)});
+let sx0=null;stk.addEventListener('touchstart',e=>sx0=e.touches[0].clientX,{passive:true});stk.addEventListener('touchend',e=>{if(sx0==null)return;const d=e.changedTouches[0].clientX-sx0;if(Math.abs(d)>40)go(d<0?(cur+1)%N:(cur-1+N)%N);sx0=null});const start=()=>{if(started)return;started=true;fitUl(false);
+ if(RM){timer();return}
+ const tl=gsap.timeline();reveal(el,tl);tl.from($$('.rot .w>span',el),{yPercent:110,duration:.8,stagger:.02,ease:'expo.out'},.35).from(ul,{scaleX:0,duration:.9,ease:'expo.inOut'},.8)
+ .from(frm,{opacity:0,scale:.9,duration:1.2,ease:'expo.out'},.3).from(pa,{clipPath:'inset(100% 0 0 0)',duration:1.2,ease:'expo.inOut'},.3).from(pb,{clipPath:'inset(0 0 0 100%)',duration:1.2,ease:'expo.inOut'},.5)
+ .from($('.card',el),{opacity:0,y:16,duration:.7,ease:'power3.out'},1).from($('.meta',el),{opacity:0,duration:.6},1.1).from(bgn,{opacity:0,x:40,duration:1.4,ease:'expo.out'},.4).from($$('.lead .lw',el),{opacity:0,y:8,filter:'blur(4px)',duration:.6,stagger:.015,ease:'power2.out'},.5).add(fx,.9).add(()=>timer(),1.2)};
+ScrollTrigger.create({trigger:el,start:'top 75%',once:true,onEnter:start});
+ScrollTrigger.create({trigger:el,start:'top bottom',end:'bottom top',onToggle:s=>{if(!started)return;if(s.isActive){if(!paused&&!hold)bar&&bar.resume()}else bar&&bar.pause()}});
+})();
+addEventListener('load',()=>ScrollTrigger.refresh());
+document.querySelectorAll('.bar a[href^="#p"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.querySelector(a.getAttribute('href'));window.scrollTo({top:t.offsetTop-60,behavior:'smooth'})}));
+</script>
+</body></html>

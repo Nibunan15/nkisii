@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Services page · GSAP scroll iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+body{margin:0;background:#0A1213;color:var(--fg-1);font-family:var(--font-sans)}a{color:var(--teal-400)}a:hover{color:var(--teal-300)}
+.top{position:fixed;left:0;right:0;top:0;height:56px;box-sizing:border-box;z-index:50;display:flex;gap:8px;align-items:center;padding:0 12px;background:#141C1D;border-bottom:1px solid #3A4A4C;overflow-x:auto}
+.btn{white-space:nowrap;height:36px;display:inline-flex;align-items:center;padding:0 14px;font:700 14px var(--font-sans);text-decoration:none;border:1px solid #3A4A4C;background:#24302F;color:#E6EEEE}.btn.p{background:#44E0E2;border-color:#44E0E2;color:#070E0F}
+.prog{position:fixed;left:0;top:56px;height:3px;width:100%;background:#44E0E2;transform-origin:left;transform:scaleX(0);z-index:51}
+main{padding-top:56px}
+.vh{max-width:1280px;margin:0 auto;padding:120px 24px 40px;display:flex;flex-direction:column;gap:14px;border-top:1px solid #23302F}
+.vh .row{display:flex;gap:14px;align-items:center}.bdg{padding:8px 12px;background:#44E0E2;color:#070E0F;font:700 20px/1 var(--font-mono)}.ttl{font:600 26px/1.2 var(--font-sans);white-space:nowrap}
+.dsc{font-size:16px;line-height:1.5;color:var(--ink-300);max-width:880px;text-wrap:pretty}
+.eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
+.n{font:700 15px/1 var(--font-mono);color:var(--fg-accent)}.k{padding:5px 10px;border:1px solid var(--border-1);font:700 11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--fg-2)}
+.t{margin:0;font:var(--text-h1);font-size:clamp(30px,3.4vw,50px);line-height:1.05;color:var(--fg-1);text-wrap:balance}
+.d{margin:0;font:var(--text-body-lg);font-size:18px;color:var(--fg-2);max-width:480px;text-wrap:pretty}
+.cta{align-self:flex-start;height:46px;padding:0 20px;display:inline-flex;align-items:center;gap:10px;font:700 15px var(--font-sans);text-decoration:none;border:1px solid var(--border-2);color:var(--fg-1)}.cta:hover{border-color:#44E0E2;color:var(--fg-1)}
+.im{position:relative;overflow:hidden;background:#13201f}.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vp{height:calc(100vh - 56px);min-height:560px}
+/* 1a */
+.hz{position:relative;overflow:hidden;background:var(--ink-950)}.hz .trk{display:flex;height:100%;will-change:transform}
+.hz .pn{flex:none;width:min(84vw,1200px);height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center;padding:80px 56px 56px 48px;box-sizing:border-box;border-right:1px solid var(--border-1);position:relative}
+.hz .big{position:absolute;left:36px;bottom:-24px;font:700 clamp(160px,20vw,280px)/1 var(--font-display,serif);color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.16);pointer-events:none}
+.hz .tx{display:flex;flex-direction:column;gap:18px;position:relative}.hz .im{aspect-ratio:4/3;clip-path:var(--clip-chamfer-lg,var(--clip-chamfer-sm))}.hz .im img{left:-10%;width:120%}
+.hz .bar .eb{white-space:nowrap;flex:none}.hz .bar{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;gap:18px;align-items:center;padding:22px 48px}.hz .ln{flex:1;height:1px;background:var(--border-1);position:relative}.hz .ln i{position:absolute;inset:0;background:#44E0E2;transform-origin:left;transform:scaleX(0)}.hz .ct{font:700 14px var(--font-mono);white-space:nowrap}
+/* 1b */
+.stk{max-width:1200px;margin:0 auto;padding:40px 24px 120px}
+.card{position:sticky;height:calc(100vh - 140px);min-height:480px;margin-bottom:40px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:#0F1C1E;border:1px solid var(--border-1);overflow:hidden;transform-origin:50% 0;box-shadow:0 -30px 60px rgba(0,0,0,.45)}
+.card .im img{top:-10%;height:120%}.card .tx{display:flex;flex-direction:column;justify-content:center;gap:18px;padding:48px}.card .meta{display:flex;gap:14px;align-items:center}
+/* 1c */
+.spl{max-width:1280px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:72px}
+.spl .stick{position:sticky;top:56px;height:calc(100vh - 56px);display:flex;align-items:center}
+.spl .fr{position:relative;width:100%;aspect-ratio:4/5;max-height:78vh;clip-path:var(--clip-chamfer-lg,var(--clip-chamfer-sm))}.spl .fr .im{position:absolute;inset:0}
+.spl .ov{position:absolute;left:24px;bottom:20px;z-index:9;font:700 96px/1 var(--font-display,serif);color:#EAFCFC;text-shadow:0 10px 40px rgba(0,0,0,.6);pointer-events:none}
+.spl .lst{padding:22vh 0 30vh}.spl .it{min-height:72vh;display:flex;flex-direction:column;justify-content:center;gap:16px;opacity:.22;transition:opacity .5s}.spl .it.on{opacity:1}.spl .it .meta{display:flex;gap:14px;align-items:center}
+/* 1d */
+.zm{position:relative;overflow:hidden;background:var(--ink-950)}.zm .ly{position:absolute;inset:0}.zm .ly .im{position:absolute;inset:0}
+.zm .ly .im:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,14,15,.15),rgba(7,14,15,.85))}
+.zm .cap{position:absolute;left:48px;right:48px;bottom:56px;display:flex;flex-direction:column;gap:16px;z-index:2}.zm .cap .t{font-size:clamp(40px,6vw,92px)}.zm .cap .d{color:#D6E4E4}
+.zm .cap .ln{overflow:hidden}.zm .cap .ln>*{display:block}
+.zm .hud{position:absolute;right:48px;top:32px;z-index:5;font:700 14px var(--font-mono);color:var(--fg-1)}
+/* 1e */
+.rows{max-width:1280px;margin:0 auto;padding:40px 24px 120px}
+.rw{position:relative;display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,380px);gap:32px;align-items:center;padding:40px 0;border-top:1px solid var(--border-1)}
+.rw:last-child{border-bottom:1px solid var(--border-1)}
+.rw .nn{font:700 16px var(--font-mono);color:var(--fg-accent)}
+.rw .nm{position:relative;font:700 clamp(36px,6vw,92px)/1 var(--font-display,serif);letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.45)}
+.rw .nm span{position:absolute;left:0;top:0;color:var(--fg-1);-webkit-text-stroke:0;clip-path:inset(0 100% 0 0)}
+.rw .det{display:flex;flex-direction:column;gap:14px}.rw .im{aspect-ratio:16/10;clip-path:inset(0 0 100% 0)}.rw .d{font-size:15.5px}
+@media(max-width:900px){.hz .pn{width:100%;height:auto;grid-template-columns:minmax(0,1fr);padding:56px 24px}.hz.vp{height:auto}.hz .trk{flex-direction:column;height:auto}.hz .bar{display:none}.card{grid-template-columns:minmax(0,1fr);grid-template-rows:40% 1fr}.card .tx{padding:28px}.spl{grid-template-columns:minmax(0,1fr)}.spl .stick{height:46vh;top:56px;z-index:2;background:#0A1213}.spl .lst{padding:10vh 0}.rw{grid-template-columns:minmax(0,1fr);gap:16px}.zm .cap{left:24px;right:24px}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script></head><body>
+<div class="top"><a class="btn p" href="Website.html" target="_self">← Back to website</a><a class="btn" href="ui_kits/website/services.html">Live services page</a><span style="width:1px;height:20px;background:#3A4A4C;margin:0 6px;flex:none"></span><a class="btn" href="#1a">1a · Horizontal track</a><a class="btn" href="#1b">1b · Card stack</a><a class="btn" href="#1c">1c · Sticky split</a><a class="btn" href="#1d">1d · Zoom-through</a><a class="btn" href="#1e">1e · Type rows</a></div>
+<div class="prog"></div>
+<main>
+<div class="vh" id="1a"><div class="row"><span class="bdg">1a</span><span class="ttl">Horizontal track</span></div><span class="dsc">Current live version. The section pins and the six services slide sideways as you scroll; each photo wipes open with parallax inside, a giant outlined number drifts past, text rises in, and a progress line counts 01 → 06.</span></div>
+<section class="hz vp"><div class="bar"><span class="eb">What we do</span><span class="ln"><i></i></span><span class="ct"><b>01</b> / 06</span></div><div class="trk"></div></section>
+<div class="vh" id="1b"><div class="row"><span class="bdg">1b</span><span class="ttl">Card stack</span></div><span class="dsc">Each service is a full card that sticks to the top; the next card slides up over it while the one underneath scales back and dims, building a physical deck. Photos parallax inside each card.</span></div>
+<section class="stk"></section>
+<div class="vh" id="1c"><div class="row"><span class="bdg">1c</span><span class="ttl">Sticky split</span></div><span class="dsc">A tall framed photo stays fixed on the left while the service descriptions scroll on the right. As each one reaches the middle, its photo wipes up over the previous one and the big counter ticks; inactive text dims.</span></div>
+<section class="spl"><div class="stick"><div class="fr"><span class="ov">01</span></div></div><div class="lst"></div></section>
+<div class="vh" id="1d"><div class="row"><span class="bdg">1d</span><span class="ttl">Zoom-through</span></div><span class="dsc">Cinematic: the section pins and each service photo opens from a small window in the centre to full-bleed as you scroll, with the title and description rising in on top. The next service opens over it — six full-screen chapters.</span></div>
+<section class="zm vp"><span class="hud"><b>01</b> / 06</span></section>
+<div class="vh" id="1e"><div class="row"><span class="bdg">1e</span><span class="ttl">Type rows</span></div><span class="dsc">Editorial index: each service is a giant outlined name. Scrolling fills the letters left to right with solid colour and wipes in its photo and description beside it — bold typography doing the work.</span></div>
+<section class="rows"></section>
+<div style="height:40vh"></div>
+</main>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const S=[['HR Consulting','Consulting','Supporting organizations in talent development, employee engagement, behavioral alignment, and performance enhancement strategies.','https://nkisi.in/wp-content/uploads/elementor/thumbs/pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg'],['Business Consulting','Consulting','Helping businesses improve operational efficiency, strategic direction, growth planning, and organizational effectiveness.','https://nkisi.in/wp-content/uploads/elementor/thumbs/people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg'],['Brand Strategy','Consulting','Building impactful brand positioning, communication strategy, perception management, and audience engagement.','https://nkisi.in/wp-content/uploads/elementor/thumbs/g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'],['Corporate Outbound Training','Training','High-impact activity-based learning programs focused on leadership, collaboration, adaptability, and execution.','https://nkisi.in/wp-content/uploads/elementor/thumbs/pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg'],['Leadership and Development','Training','Enhancing leadership capability, communication, execution excellence, team collaboration, and workplace performance.','https://nkisi.in/wp-content/uploads/elementor/thumbs/0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp'],['Organizational Transformation','Training','Industry-oriented workshops and capability-building initiatives for students, faculty, and future professionals.','https://nkisi.in/wp-content/uploads/elementor/thumbs/a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg']];
+const N=S.length,nn=i=>'0'+(i+1),$=s=>document.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],TOP='top 56px';
+const meta=(i,k)=>`<div class="meta" style="display:flex;gap:14px;align-items:center"><span class="n">${nn(i)} / 0${N}</span><span class="k">${k}</span></div>`;
+const cta='<a class="cta" href="ui_kits/website/contact.html">Enquire about this service →</a>';
+$('.hz .trk').innerHTML=S.map(([t,k,d,img],i)=>`<article class="pn"><span class="big">${nn(i)}</span><div class="tx">${meta(i,k)}<h2 class="t">${t}</h2><p class="d">${d}</p>${cta}</div><div class="im"><img src="${img}" alt="${t}"></div></article>`).join('');
+$('.stk').innerHTML=S.map(([t,k,d,img],i)=>`<article class="card" style="top:${80+i*14}px"><div class="im"><img src="${img}" alt="${t}"></div><div class="tx">${meta(i,k)}<h2 class="t">${t}</h2><p class="d">${d}</p>${cta}</div></article>`).join('');
+$('.spl .fr').insertAdjacentHTML('afterbegin',S.map(([t,,,img],i)=>`<div class="im" style="z-index:${i+1}"><img src="${img}" alt="${t}"></div>`).join(''));
+$('.spl .lst').innerHTML=S.map(([t,k,d],i)=>`<div class="it">${meta(i,k)}<h2 class="t">${t}</h2><p class="d">${d}</p>${cta}</div>`).join('');
+$('.zm').insertAdjacentHTML('afterbegin',S.map(([t,k,d,img],i)=>`<div class="ly" style="z-index:${i+1}"><div class="im"><img src="${img}" alt="${t}"></div><div class="cap"><div class="ln">${meta(i,k)}</div><div class="ln"><h2 class="t">${t}</h2></div><div class="ln"><p class="d">${d}</p></div></div></div>`).join(''));
+$('.rows').innerHTML=S.map(([t,k,d,img],i)=>`<div class="rw"><span class="nn">${nn(i)}</span><div class="nm">${t}<span>${t}</span></div><div class="det"><div class="im"><img src="${img}" alt="${t}"></div><span class="k" style="align-self:flex-start">${k}</span><p class="d">${d}</p></div></div>`).join('');
+
+gsap.to('.prog',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+const mm=gsap.matchMedia();
+mm.add('(min-width:901px) and (prefers-reduced-motion: no-preference)',()=>{
+/* 1a */
+const trk=$('.hz .trk'),dist=()=>trk.scrollWidth-innerWidth;
+const hz=gsap.to(trk,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.hz',start:TOP,end:()=>'+='+dist(),scrub:1,pin:true,invalidateOnRefresh:true,onUpdate:s=>{gsap.set('.hz .ln i',{scaleX:s.progress});$('.hz .ct b').textContent=nn(Math.min(N-1,Math.floor(s.progress*N*.999)))}}});
+$$('.hz .pn').forEach(p=>{const ca={trigger:p,containerAnimation:hz};
+gsap.fromTo(p.querySelector('.im'),{clipPath:'inset(0% 100% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',ease:'none',scrollTrigger:{...ca,start:'left 92%',end:'left 30%',scrub:true}});
+gsap.fromTo(p.querySelector('.im img'),{xPercent:-8,scale:1.15},{xPercent:8,scale:1,ease:'none',scrollTrigger:{...ca,start:'left right',end:'right left',scrub:true}});
+gsap.fromTo(p.querySelector('.big'),{xPercent:40},{xPercent:-40,ease:'none',scrollTrigger:{...ca,start:'left right',end:'right left',scrub:true}});
+gsap.fromTo(p.querySelectorAll('.tx>*'),{opacity:0,y:40},{opacity:1,y:0,duration:.8,stagger:.08,ease:'expo.out',scrollTrigger:{...ca,start:'left 70%',toggleActions:'play none none reverse'}})});
+/* 1c */
+const its=$$('.spl .it'),ims=$$('.spl .fr .im');
+ims.forEach((im,i)=>{if(i)gsap.fromTo(im,{clipPath:'inset(100% 0% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',ease:'none',scrollTrigger:{trigger:its[i],start:'top 85%',end:'top 45%',scrub:true}});gsap.fromTo(im.querySelector('img'),{scale:1.25},{scale:1,ease:'none',scrollTrigger:{trigger:its[i],start:'top bottom',end:'bottom top',scrub:true}})});
+its.forEach((it,i)=>ScrollTrigger.create({trigger:it,start:'top 55%',end:'bottom 55%',onToggle:s=>{it.classList.toggle('on',s.isActive);if(s.isActive){const o=$('.spl .ov');gsap.fromTo(o,{yPercent:40,opacity:0},{yPercent:0,opacity:1,duration:.5,ease:'expo.out'});o.textContent=nn(i)}}}));
+/* 1d */
+const lys=$$('.zm .ly'),ztl=gsap.timeline({scrollTrigger:{trigger:'.zm',start:TOP,end:'+='+N*100+'%',scrub:1,pin:true,onUpdate:s=>$('.zm .hud b').textContent=nn(Math.min(N-1,Math.floor(s.progress*N*.999)))}});
+lys.forEach((ly,i)=>{const im=ly.querySelector('.im'),cap=ly.querySelectorAll('.cap .ln>*');
+if(i)gsap.set(im,{clipPath:'inset(50% 50% 50% 50%)'});
+ztl.fromTo(im,{clipPath:i?'inset(34% 38% 34% 38%)':'inset(30% 34% 30% 34%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1,ease:'power2.inOut',immediateRender:!i},i?'>-.15':0)
+.fromTo(im.querySelector('img'),{scale:1.5},{scale:1,duration:1.2,ease:'power2.out'},'<')
+.fromTo(cap,{yPercent:110,opacity:0},{yPercent:0,opacity:1,duration:.4,stagger:.08,ease:'power3.out'},'<.55')
+.to({},{duration:.5});if(i<N-1)ztl.to(cap,{yPercent:-60,opacity:0,duration:.3,stagger:.04,ease:'power2.in'})});
+});
+mm.add('(max-width:900px), (prefers-reduced-motion: reduce)',()=>{
+$$('.hz .pn').forEach(p=>gsap.fromTo(p.querySelectorAll('.im,.tx>*'),{opacity:0,y:30},{opacity:1,y:0,duration:.8,stagger:.08,ease:'expo.out',scrollTrigger:{trigger:p,start:'top 80%'}}));
+$$('.spl .it').forEach(it=>it.classList.add('on'));
+$$('.zm .ly').forEach(ly=>{ly.style.position='relative';ly.style.height='70vh'});$('.zm').style.height='auto';
+});
+/* 1b — works at all sizes (CSS sticky + scrubbed depth) */
+const cards=$$('.card');cards.forEach((c,i)=>{gsap.fromTo(c.querySelector('img'),{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'bottom top',scrub:true}});
+if(i<cards.length-1)gsap.to(c,{scale:.9+i*.012,filter:'brightness(.45)',ease:'none',scrollTrigger:{trigger:cards[i+1],start:'top bottom',end:'top '+(80+(i+1)*14)+'px',scrub:true}});
+gsap.fromTo(c.querySelectorAll('.tx>*'),{opacity:0,y:30},{opacity:1,y:0,duration:.7,stagger:.07,ease:'expo.out',scrollTrigger:{trigger:c,start:'top 70%'}})});
+/* 1e */
+$$('.rw').forEach(r=>{gsap.fromTo(r.querySelector('.nm span'),{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',ease:'none',scrollTrigger:{trigger:r,start:'top 85%',end:'top 35%',scrub:true}});
+gsap.fromTo(r.querySelector('.im'),{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',ease:'none',scrollTrigger:{trigger:r,start:'top 75%',end:'top 40%',scrub:true}});
+gsap.fromTo(r.querySelector('.im img'),{scale:1.3},{scale:1,ease:'none',scrollTrigger:{trigger:r,start:'top bottom',end:'bottom top',scrub:true}});
+gsap.fromTo(r.querySelectorAll('.det>:not(.im),.nn'),{opacity:0,x:30},{opacity:1,x:0,duration:.7,stagger:.08,ease:'expo.out',scrollTrigger:{trigger:r,start:'top 55%',toggleActions:'play none none reverse'}})});
+/* section headers */
+$$('.vh').forEach(v=>gsap.fromTo(v.children,{opacity:0,y:30},{opacity:1,y:0,duration:.8,stagger:.1,ease:'expo.out',scrollTrigger:{trigger:v,start:'top 85%'}}));
+$$('img').forEach(i=>i.complete||i.addEventListener('load',()=>ScrollTrigger.refresh(),{once:true}));
+document.querySelectorAll('.top a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));scrollTo({top:t.getBoundingClientRect().top+scrollY-56})}));
+</script></body></html>

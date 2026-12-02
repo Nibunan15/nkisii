@@ -1,0 +1,50 @@
+/* Work page — "Our work" hero iterations I–K (premium). Needs gsap + ScrollTrigger. */
+(()=>{
+const U='https://nkisi.in/wp-content/uploads/elementor/thumbs/';
+const IMG=[U+'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg',U+'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg',U+'0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp',U+'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg',U+'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg',U+'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
+const P=[['Confederation of Indian Industry','Team Building','Corporate','Tamil Nadu'],['Christ University','Branding Workshop','Academic','Bengaluru'],['Milton Roy India','Team Building','Corporate','Chennai'],['New Horizon College','Outbound Training','Academic','Bengaluru'],['Knowledge Institute of Technology','Induction Program','Academic','Salem'],['SRM University','Branding Workshop','Academic','Chennai']];
+const N=P.length,im=i=>IMG[i%IMG.length],nn=i=>String(i+1).padStart(2,'0'),$=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+const LEAD='Workshops, outbound training, induction programs and team-building activities with institutions and organizations across India.';
+const ctas='<div class="ctas"><a class="btn p" href="#">View all projects ↓</a><a class="btn s" href="#">Work with us</a></div>';
+const m=t=>`<span class="m"><span>${t}</span></span>`;
+
+/* I — Editorial index: giant serif list, cursor-following image reveal */
+function I(el){el.innerHTML=`<div class="wrap"><div class="tp"><div class="hl"><span class="eb">Our work · Index</span><h1 class="h1">${m('Selected')}${m('<em>programmes</em>')}</h1></div><p class="lead">${LEAD}</p></div><div class="ls">${P.map((p,i)=>`<a class="r" href="#" data-i="${i}"><i class="hr"></i><span class="n mono">${nn(i)}</span><span class="t">${m(`<b>${p[0]}</b>`)}</span><span class="k mono">${p[1]}</span><span class="c">${p[3]}</span></a>`).join('')}</div><div class="bt">${ctas}<span class="mono">${String(N).padStart(2,'0')} programmes · hover to preview</span></div></div><div class="pv"><div class="pvi">${P.map((p,i)=>`<img src="${im(i)}" alt="">`).join('')}</div></div>`;
+const pv=$('.pv',el),imgs=$$('.pvi img',el),rows=$$('.r',el);let z=1,on=false,lx=0;gsap.set(imgs,{clipPath:'inset(100% 0 0 0)'});
+const qx=gsap.quickTo(pv,'x',{duration:.6,ease:'power3'}),qy=gsap.quickTo(pv,'y',{duration:.6,ease:'power3'}),qr=gsap.quickTo(pv,'rotation',{duration:.8,ease:'power3'});
+el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();qx(e.clientX-r.left-160);qy(e.clientY-r.top-110);qr(gsap.utils.clamp(-12,12,(e.clientX-lx)*.6));lx=e.clientX});
+rows.forEach((r,i)=>{r.addEventListener('pointerenter',()=>{const g=imgs[i];g.style.zIndex=++z;gsap.fromTo(g,{clipPath:'inset(100% 0 0 0)',scale:1.3},{clipPath:'inset(0% 0 0 0)',scale:1,duration:.7,ease:'expo.out',overwrite:true});if(!on){on=true;gsap.to(pv,{opacity:1,scale:1,duration:.5,ease:'expo.out'})}});r.addEventListener('click',e=>e.preventDefault())});
+$('.ls',el).addEventListener('pointerleave',()=>{on=false;gsap.to(pv,{opacity:0,scale:.6,duration:.4,ease:'power3.in'})});
+gsap.timeline({scrollTrigger:{trigger:el,start:'top 70%'}}).from($('.eb',el),{opacity:0,y:10,duration:.5}).from($$('.h1 .m>span',el),{yPercent:110,duration:1,stagger:.1,ease:'expo.out'},.05).from($('.lead',el),{opacity:0,y:14,duration:.6},.4).from($$('.hr',el),{scaleX:0,duration:1.2,stagger:.07,ease:'expo.inOut'},.3).from($$('.r .t .m>span',el),{yPercent:110,duration:.9,stagger:.07,ease:'expo.out'},.5).from($$('.r .n,.r .k,.r .c',el),{opacity:0,y:10,duration:.5,stagger:.02},.7).from($('.bt',el),{opacity:0,y:12,duration:.5},1.1);
+const ts=$$('.r .t',el);ScrollTrigger.create({trigger:el,start:'top bottom',end:'bottom top',onUpdate:s=>{const v=gsap.utils.clamp(-7,7,s.getVelocity()/-300);gsap.to(ts,{skewY:v,duration:.3,overwrite:true});gsap.to(ts,{skewY:0,duration:.8,delay:.3})}})}
+
+/* J — Cinematic showreel: letterbox opens, chapters wipe across, timecode runs */
+function J(el){el.innerHTML=`<div class="stg">${P.map((p,i)=>`<div class="sl"><img src="${im(i)}" alt=""></div>`).join('')}<i class="edge"></i><i class="vg"></i></div><i class="bar t"></i><i class="bar b"></i><div class="wrap"><span class="eb">Our work · Showreel</span><h1 class="h1">${m('Stories from')}${m('<span class="o">the field</span>')}</h1><p class="lead">${LEAD}</p>${ctas}</div><div class="hud"><div class="np"><span class="mono">Now playing · <span class="k">${P[0][2]}</span></span><b class="nm">${P[0][0]}</b></div><div class="ch">${P.map((p,i)=>`<button type="button" aria-label="${p[0]}"><i><b></b></i><span class="mono">${nn(i)}</span></button>`).join('')}</div><span class="tc mono">00:00:00:00</span></div>`;
+const sls=$$('.sl',el),edge=$('.edge',el),bs=$$('.ch button',el),bb=$$('.ch b',el),nm=$('.nm',el),k=$('.np .k',el),tc=$('.tc',el),bars=$$('.bar',el);let cur=-1,z=1,live=false,tw;const t0=performance.now();
+gsap.set(sls,{clipPath:'inset(0 100% 0 0)'});
+const go=(i,first)=>{if(i===cur)return;cur=i;const s=sls[i];sls.forEach(x=>x.style.zIndex=x===s?2:(x.style.zIndex==2?1:0));gsap.fromTo($('img',s),{scale:1.18,xPercent:-2},{scale:1.04,xPercent:2,duration:7,ease:'none'});
+ if(first)gsap.set(s,{clipPath:'inset(0 0% 0 0)'});else{gsap.fromTo(s,{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',duration:1.2,ease:'expo.inOut'});gsap.fromTo(edge,{left:'0%',opacity:1},{left:'100%',duration:1.2,ease:'expo.inOut',onComplete:()=>gsap.to(edge,{opacity:0,duration:.3})});gsap.timeline().to([k,nm],{opacity:0,y:-6,duration:.2}).add(()=>{k.textContent=P[i][2];nm.textContent=P[i][0]}).to([k,nm],{opacity:1,y:0,duration:.4,stagger:.05})}
+ bs.forEach((b,j)=>b.classList.toggle('on',j===i));bb.forEach((b,j)=>{gsap.killTweensOf(b);gsap.set(b,{scaleX:j<i?1:0})});tw=gsap.fromTo(bb[i],{scaleX:0},{scaleX:1,duration:5,ease:'none',onComplete:()=>go((cur+1)%N)});if(!live)tw.pause()};
+go(0,true);bs.forEach((b,j)=>b.addEventListener('click',()=>go(j)));
+ScrollTrigger.create({trigger:el,start:'top 80%',end:'bottom top',onToggle:s=>{live=s.isActive;tw&&(live?tw.resume():tw.pause())}});
+gsap.ticker.add(()=>{if(!live)return;const f=Math.floor((performance.now()-t0)/40);tc.textContent=[f/90000|0,(f/1500|0)%60,(f/25|0)%60,f%25].map(x=>String(x).padStart(2,'0')).join(':')});
+const BH=()=>Math.max(88,innerHeight*.11);
+gsap.timeline({scrollTrigger:{trigger:el,start:'top 60%'}}).fromTo(bars,{height:'50%'},{height:()=>BH(),duration:1.6,ease:'expo.inOut'}).from($('.eb',el),{opacity:0,y:10,duration:.5},.8).from($$('.h1 .m>span',el),{yPercent:110,duration:1.1,stagger:.12,ease:'expo.out'},.85).from($$('.lead,.ctas',el),{opacity:0,y:14,duration:.6,stagger:.1},1.2).from($('.hud',el),{opacity:0,y:12,duration:.6},1.3);
+gsap.set(bars[0],{transformOrigin:'50% 0'});gsap.set(bars[1],{transformOrigin:'50% 100%'});
+gsap.timeline({scrollTrigger:{trigger:el,start:'top top',end:'bottom top',scrub:.6}}).fromTo($('.wrap',el),{y:0,opacity:1},{y:-80,opacity:0,ease:'none',immediateRender:false},0).to($('.stg',el),{scale:1.1,ease:'none'},0).to(bars,{scaleY:()=>el.offsetHeight/2/BH(),ease:'none'},0).fromTo($('.hud',el),{opacity:1},{opacity:0,ease:'none',duration:.3,immediateRender:false},0)}
+
+/* K — Spatial gallery: pinned; scrolling flies the camera through floating programme photos */
+function K(el){const M=14,D=650,rnd=(i,s)=>{const x=Math.sin(i*12.9898+s*78.233)*43758.5453;return x-Math.floor(x)};
+el.innerHTML=`<div class="pin"><div class="sp">${Array.from({length:M},(_,i)=>`<figure class="f3"><img src="${im(i)}" alt=""><figcaption class="mono">${P[i%N][0]}</figcaption></figure>`).join('')}</div><div class="hl"><span class="eb">Our work</span><h1 class="h1">${m('Step inside')}${m('<span class="o">the work</span>')}</h1><p class="lead">${LEAD}</p>${ctas}</div><div class="dp"><span class="mono">Depth</span><i><b></b></i><span class="mono dv">000 m</span></div><span class="mono cue">Scroll to travel ↓</span></div>`;
+const fs=$$('.f3',el),pin=$('.pin',el),hl=$('.hl',el),dv=$('.dv',el),db=$('.dp b',el),cue=$('.cue',el);
+let pos=[];const lay=()=>{pos=fs.map((f,i)=>({x:(i%2?1:-1)*innerWidth*(.16+rnd(i,1)*.2),y:(rnd(i,2)-.5)*innerHeight*.55,z:-(i+1)*D,r:(rnd(i,3)-.5)*10}))};lay();
+const cam={v:0},END=M*D+200;
+const draw=()=>{fs.forEach((f,i)=>{const p=pos[i],d=p.z+cam.v,o=d>250?0:d>-150?1-(d+150)/400:d<-5200?0:Math.min(1,(5200+d)/2600);gsap.set(f,{x:p.x,y:p.y,z:d,rotation:p.r,opacity:Math.max(0,o),visibility:o<=0?'hidden':'visible'})});gsap.set(hl,{opacity:Math.max(0,1-cam.v/500),scale:1+cam.v/2500,pointerEvents:cam.v>300?'none':'auto'});gsap.set(cue,{opacity:Math.max(0,1-cam.v/200)});gsap.set(db,{scaleY:cam.v/END});dv.textContent=String(Math.round(cam.v/10)).padStart(3,'0')+' m'};
+gsap.to(cam,{v:END,ease:'none',onUpdate:draw,scrollTrigger:{trigger:el,start:'top top',end:'+=320%',pin,scrub:1}});draw();addEventListener('resize',()=>{lay();draw()});
+const po={x:50,y:50};el.addEventListener('pointermove',e=>gsap.to(po,{x:50+(e.clientX/innerWidth-.5)*-30,y:50+(e.clientY/innerHeight-.5)*-30,duration:1,ease:'power3',overwrite:true,onUpdate:()=>pin.style.perspectiveOrigin=po.x+'% '+po.y+'%'}));
+gsap.timeline({scrollTrigger:{trigger:el,start:'top 70%'}}).from($('.sp',el),{opacity:0,scale:.85,duration:1.6,ease:'expo.out'}).from($('.eb',el),{opacity:0,y:10,duration:.5},.2).from($$('.h1 .m>span',el),{yPercent:110,duration:1.1,stagger:.12,ease:'expo.out'},.3).from($$('.hl .lead,.hl .ctas',el),{opacity:0,y:14,duration:.6,stagger:.1},.7).from($('.dp',el),{opacity:0,x:20,duration:.6},.9)}
+
+gsap.registerPlugin(ScrollTrigger);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)[['#wi',I],['#wm',J],['#wn',K]].forEach(([s,f])=>{const r=$(s);if(r)f(r)});
+ScrollTrigger.sort();ScrollTrigger.refresh();addEventListener('load',()=>ScrollTrigger.refresh());
+})();

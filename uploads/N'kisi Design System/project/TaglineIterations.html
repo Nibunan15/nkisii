@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>“Bringing the best version…” — cinematic 3D iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>body{margin:0;background:#1B2224}a{color:var(--teal-400)}a:hover{color:var(--teal-300)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="_ds_bundle.js"></script><script src="canvas-nav.js"></script></head><body><div id="root"></div>
+<script type="text/babel" src="ui_kits/website/TaglineVariants.jsx"></script>
+<script type="text/babel">
+const btn={whiteSpace:'nowrap',height:36,display:'flex',alignItems:'center',padding:'0 14px',font:'700 14px var(--font-sans)',textDecoration:'none',border:'1px solid #3A4A4C',background:'#24302F',color:'#E6EEEE'};
+function Page(){return <>
+<div data-canvas-topbar="1" style={{position:'fixed',top:0,left:0,right:0,zIndex:1000,display:'flex',gap:6,alignItems:'center',padding:'10px 12px',background:'#141C1D',borderBottom:'1px solid #3A4A4C',flexWrap:'wrap'}}>
+<a href="Website.html" target="_self" style={{...btn,background:'#44E0E2',borderColor:'#44E0E2',color:'#070E0F'}}>← Back to website</a>
+<span style={{width:1,height:20,background:'#3A4A4C',margin:'0 6px'}}></span>
+{TAGLINE_VARIANTS.map(([id,n])=><a key={id} href={'#'+id} onClick={e=>{e.preventDefault();window.canvasNav&&canvasNav.focus('#f'+id)}} style={{...btn,height:30,fontSize:12,fontWeight:600}}>{id} · {n}</a>)}<a href="#" onClick={e=>{e.preventDefault();window.canvasNav&&canvasNav.fit()}} style={{...btn,height:30,fontSize:12}}>Show all</a>
+</div>
+<div data-canvas="1" data-canvas-bg="1" style={{display:'grid',gridTemplateColumns:'1280px 1280px',gap:160,padding:'120px 160px',width:'max-content'}}>
+{TAGLINE_VARIANTS.map(([id,n,C,d])=><div key={id} id={id} style={{display:'flex',flexDirection:'column',gap:20}}>
+<div style={{display:'flex',gap:14,alignItems:'center'}}><span style={{padding:'8px 12px',background:'#44E0E2',color:'#070E0F',font:'700 20px/1 var(--font-mono)'}}>{id}</span><span style={{font:'600 26px var(--font-sans)',color:'var(--ink-100)'}}>{n}</span></div>
+<span style={{fontSize:18,color:'var(--ink-300)',maxWidth:1280}}>{d}</span>
+<div id={'f'+id} style={{border:'1px solid #3A4A4C',boxShadow:'0 30px 80px rgba(0,0,0,.45)'}}><C/></div></div>)}
+</div></>;}
+ReactDOM.createRoot(document.getElementById('root')).render(<Page/>);
+</script></body></html>

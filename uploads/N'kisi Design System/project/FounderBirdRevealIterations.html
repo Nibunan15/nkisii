@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Founder · Bird → portrait reveal</title>
+<link rel="stylesheet" href="styles.css">
+<style>body{margin:0;background:#0C1618;color:var(--fg-1);font-family:var(--font-sans)}a{color:var(--teal-400)}a:hover{color:var(--teal-300)}</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="_ds_bundle.js"></script><script src="image-slot.js"></script><script>window.NK_ASSET_BASE="./"</script></head><body><div id="root"></div>
+<script type="text/babel" src="ui_kits/website/FounderBirdReveal.jsx"></script>
+<script type="text/babel">
+const fbBtn={whiteSpace:'nowrap',height:36,display:'flex',alignItems:'center',padding:'0 14px',font:'700 14px var(--font-sans)',textDecoration:'none',border:'1px solid #3A4A4C',background:'#24302F',color:'#E6EEEE',cursor:'pointer'};
+const fbEb={font:'var(--text-eyebrow)',letterSpacing:'var(--ls-eyebrow)',textTransform:'uppercase',color:'var(--fg-accent)'};
+function Stage(){const sec=React.useRef(),tgt=React.useRef();const fr=window.useFounderReveal(sec,tgt,{always:true});const done=fr.state==='done';
+return <section ref={sec} style={{position:'relative',overflow:'hidden',background:'var(--ink-950)',border:'1px solid #3A4A4C'}}><div style={{maxWidth:1200,margin:'0 auto',padding:'96px 48px',display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,300px),1fr))',gap:48,position:'relative'}}>
+<div ref={tgt} style={{position:'relative',width:'100%',maxWidth:360,aspectRatio:'3 / 4',alignSelf:'start'}}>
+<div ref={fr.glowRef} style={{position:'absolute',inset:-28,background:'radial-gradient(closest-side,rgba(68,224,226,.38),transparent)',opacity:0,pointerEvents:'none'}}></div>
+<div ref={fr.portRef} style={{position:'absolute',inset:0,overflow:'hidden',background:'var(--surface-2, #1A2A2C)',border:'1px solid var(--border-1)',color:'var(--fg-3)',opacity:done?1:0,transform:done?'none':'scale(.94)'}}><image-slot id="founder-photo" shape="rect" fit="cover" placeholder="Drop Ajith's portrait" style={{position:'absolute',inset:0,width:'100%',height:'100%',display:'block'}}></image-slot></div></div>
+<div style={{display:'flex',flexDirection:'column',gap:16}}><span style={fbEb}>About the founder</span><h2 style={{margin:0,font:'var(--text-h1)',color:'var(--fg-1)'}}>Ajith Selvaraju</h2><span style={{font:'var(--text-label)',color:'var(--fg-3)',letterSpacing:'.08em'}}>FOUNDER &amp; CEO</span>
+<blockquote style={{margin:'16px 0 0',padding:'24px 0 0',borderTop:'1px solid var(--border-1)',font:'var(--text-h2)',color:'var(--fg-1)',textWrap:'balance'}}>“Clarity in thinking creates excellence in execution.”</blockquote></div>
+<div style={{display:'flex',flexDirection:'column',gap:16,color:'var(--fg-2)',font:'var(--text-body-lg)'}}><p style={{margin:0}}>Internationally certified professional trainer (IIPE, Canada), certified “GOAL” facilitator, MBA from Knowledge Business School and PSG College of Technology alumnus.</p><p style={{margin:0}}>Founded N’kisi in 2020 and has worked with 12,000+ individuals across India. Title Winner — Tamil Nadu Startup Award 2023.</p></div>
+</div>{!done&&<canvas ref={fr.cvRef} aria-hidden="true" style={{position:'absolute',inset:0,width:'100%',height:'100%',pointerEvents:'none',zIndex:5}}></canvas>}</section>;}
+function Page(){const [k,setK]=React.useState(0);return <>
+<div style={{position:'sticky',top:0,zIndex:50,display:'flex',gap:8,alignItems:'center',padding:'10px 12px',background:'#141C1D',borderBottom:'1px solid #3A4A4C',flexWrap:'wrap'}}>
+<a href="Website.html" target="_self" style={{...fbBtn,background:'#44E0E2',borderColor:'#44E0E2',color:'#070E0F'}}>← Back to website</a>
+<a href="AboutFounderIterations.html" style={fbBtn}>About founder 3D</a>
+<button onClick={()=>setK(x=>x+1)} style={fbBtn}>↻ Replay animation</button></div>
+<div style={{maxWidth:1300,margin:'0 auto',padding:'40px 24px 80px',display:'flex',flexDirection:'column',gap:20}}>
+<div style={{display:'flex',gap:14,alignItems:'center'}}><span style={{padding:'8px 12px',background:'#44E0E2',color:'#070E0F',font:'700 20px/1 var(--font-mono)'}}>1a</span><span style={{font:'600 26px/1.2 var(--font-sans)',whiteSpace:'nowrap'}}>Bird → founder reveal</span></div>
+<span style={{fontSize:16,color:'var(--ink-300)',maxWidth:900}}>3D parrot flies in, lands, turns to face you, waves and says “Hi!” then “Meet our founder”, then dissolves into the portrait.</span>
+<Stage key={k}/></div></>;}
+ReactDOM.createRoot(document.getElementById('root')).render(<Page/>);
+</script></body></html>

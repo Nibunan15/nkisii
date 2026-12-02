@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Projects hero · GSAP 3D iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+body{margin:0;background:#0A1213;color:var(--fg-1);font-family:var(--font-sans)}a{color:var(--teal-400)}a:hover{color:var(--teal-300)}
+.top{position:fixed;left:0;right:0;top:0;height:56px;box-sizing:border-box;z-index:50;display:flex;gap:8px;align-items:center;padding:0 12px;background:#141C1D;border-bottom:1px solid #3A4A4C;overflow-x:auto}
+.btn{white-space:nowrap;height:36px;display:inline-flex;align-items:center;padding:0 14px;font:700 14px var(--font-sans);text-decoration:none;border:1px solid #3A4A4C;background:#24302F;color:#E6EEEE;cursor:pointer;flex:none}.btn.p{background:#44E0E2;border-color:#44E0E2;color:#070E0F}
+main{padding-top:56px}
+.vh{max-width:1280px;margin:0 auto;padding:96px 24px 32px;display:flex;flex-direction:column;gap:14px}.vh .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.bdg{padding:8px 12px;background:#44E0E2;color:#070E0F;font:700 20px/1 var(--font-mono)}.ttl{font:600 26px/1.2 var(--font-sans);white-space:nowrap}.dsc{font-size:16px;line-height:1.5;color:var(--ink-300);max-width:880px;text-wrap:pretty}
+.hero{position:relative;height:calc(100vh - 56px);min-height:620px;overflow:hidden;background:var(--ink-950);border-top:1px solid #23302F;border-bottom:1px solid #23302F}
+.in{position:absolute;left:0;top:0;bottom:0;z-index:5;width:min(560px,92%);padding:0 0 0 clamp(24px,5vw,72px);display:flex;flex-direction:column;justify-content:center;gap:20px;box-sizing:border-box;pointer-events:none}
+.in a{pointer-events:auto}
+.eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
+.h1{margin:0;font:var(--text-display);font-size:clamp(56px,8.4vw,124px);line-height:.92;letter-spacing:var(--ls-display);color:var(--fg-1)}
+.wd{display:inline-block;white-space:nowrap}.ch{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.05em}.ch>span{display:inline-block}
+.lead{margin:0;font:var(--text-body-lg);font-size:18px;color:var(--fg-2);max-width:440px;text-wrap:pretty}
+.cta{align-self:flex-start;height:48px;padding:0 22px;display:inline-flex;align-items:center;gap:10px;font:700 15px var(--font-sans);text-decoration:none;background:#44E0E2;color:#04191A}.cta:hover{color:#04191A;background:var(--teal-300)}
+.shade{position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(90deg,rgba(7,14,15,.97) 0%,rgba(7,14,15,.94) 40%,rgba(7,14,15,0) 64%)}
+#pa .wld{left:70%}
+.card{position:absolute;overflow:hidden;background:#13201f;border:1px solid rgba(68,224,226,.28);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.card .lb{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 12px;background:linear-gradient(transparent,rgba(7,14,15,.94));display:flex;flex-direction:column;gap:4px}
+.card .lb b{font:700 14px/1.25 var(--font-sans);color:#fff}.card .lb span{font:700 10px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:#44E0E2}
+.stage{position:absolute;inset:0;perspective:1000px}
+.wld{position:absolute;left:62%;top:50%;width:0;height:0;transform-style:preserve-3d}
+/* 1b helix */
+#pb .nm{backface-visibility:hidden;-webkit-backface-visibility:hidden;position:absolute;left:0;top:0;white-space:nowrap;font:700 22px/1 var(--font-display,serif);color:var(--fg-1);transform-origin:0 50%}
+#pb .nm em{font:700 11px var(--font-mono);font-style:normal;color:#44E0E2;margin-right:10px;letter-spacing:.08em}
+#pb .core{position:absolute;left:62%;top:50%;width:200px;height:200px;margin:-100px;border-radius:50%;background:radial-gradient(closest-side,rgba(68,224,226,.25),transparent 70%)}
+/* 1c plane */
+#pc .plane{position:absolute;left:58%;top:50%;width:900px;margin-left:-450px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;transform-style:preserve-3d}
+#pc .plane .card{position:relative;aspect-ratio:4/5}
+#pc .glow{position:absolute;left:40%;top:30%;width:900px;height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(68,224,226,.14),transparent 70%);pointer-events:none}
+#pd .card .lb{padding:calc(40px*var(--k,1)) calc(12px*var(--k,1)) calc(10px*var(--k,1))}#pd .card .lb b{font-size:max(9px,calc(14px*var(--k,1)))}#pd .card .lb span{font-size:max(7px,calc(10px*var(--k,1)))}#pd .card{backface-visibility:hidden;-webkit-backface-visibility:hidden;left:0;top:0;cursor:pointer;will-change:transform;transition:border-color .3s,box-shadow .3s}#pd .card.on{border-color:#44E0E2;box-shadow:0 0 40px rgba(68,224,226,.55),0 30px 60px rgba(0,0,0,.5)}
+#pd .stage{cursor:grab}#pd .stage.drag{cursor:grabbing}
+#pd .wire{position:absolute;left:0;top:0;transform-style:preserve-3d;pointer-events:none}
+#pd .wire i{position:absolute;border:1px solid rgba(68,224,226,.16);border-radius:50%;box-sizing:border-box}
+#pd .core{position:absolute;left:72%;top:50%;width:460px;height:460px;margin:-230px;border-radius:50%;background:radial-gradient(closest-side,rgba(68,224,226,.2),rgba(68,224,226,.04) 60%,transparent 72%);pointer-events:none}
+#pd .wld{left:72%}#pd .shade{background:linear-gradient(90deg,rgba(7,14,15,.97) 0%,rgba(7,14,15,.92) 34%,rgba(7,14,15,0) 46%)}#pd .in{width:min(480px,40%)}#pd .h1{font-size:clamp(52px,7vw,112px)}
+#pd .dinfo{position:relative;margin-top:8px;width:min(400px,100%);box-sizing:border-box;padding:16px 18px;background:rgba(10,20,22,.85);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--border-1);display:flex;flex-direction:column;gap:6px;pointer-events:none}
+#pd .dinfo .k{font:700 11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:#44E0E2}#pd .dinfo b{font:700 17px/1.3 var(--font-sans);color:var(--fg-1)}#pd .dinfo span:last-child{font-size:14px;color:var(--fg-2)}
+#pd .cnt{position:absolute;right:clamp(24px,4vw,56px);top:28px;z-index:6;font:700 12px var(--font-mono);letter-spacing:.12em;color:var(--fg-3);white-space:nowrap}#pd .cnt b{font:700 40px/1 var(--font-display,serif);color:#44E0E2;letter-spacing:0;margin-right:8px;vertical-align:middle}
+@media(max-width:900px){#pd .core,#pd .wld{left:50%;top:36%}#pd .dinfo{display:none}}
+@media(max-width:900px){.in{width:100%;padding:0 24px;justify-content:flex-end;padding-bottom:56px}.shade{background:linear-gradient(0deg,rgba(7,14,15,.97) 30%,rgba(7,14,15,.3) 70%)}.wld,#pb .core{left:50%;top:36%}#pc .plane{left:50%}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script></head><body>
+<div class="top"><a class="btn p" href="Website.html" target="_self">← Back to website</a><a class="btn" href="ui_kits/website/projects.html">Live projects page</a><span style="width:1px;height:20px;background:#3A4A4C;margin:0 6px;flex:none"></span><a class="btn" href="#1a">1a · Tunnel</a><a class="btn" href="#1b">1b · Helix</a><a class="btn" href="#1c">1c · Tilted wall</a><a class="btn" href="#1d">1d · Sphere</a></div>
+<main>
+<div class="vh" id="1a"><div class="row"><span class="bdg">1a</span><span class="ttl">Tunnel</span><button class="btn" data-r="a">↻ Replay intro</button></div><span class="dsc">Project cards hang in 3D depth along a corridor. They rush in from the distance on load and drift with the cursor; scrolling flies the camera forward through every project, cards passing either side.</span></div>
+<section class="hero" id="pa"><div class="stage"><div class="wld"></div></div><div class="shade"></div><div class="in"></div></section>
+<div class="vh" id="1b"><div class="row"><span class="bdg">1b</span><span class="ttl">Helix</span><button class="btn" data-r="b">↻ Replay intro</button></div><span class="dsc">All 17 project names wind around a slowly spinning 3D helix — names facing you are bright, those behind fade. Scrolling spins the helix faster and stretches it upward; the cursor tilts it.</span></div>
+<section class="hero" id="pb"><div class="core"></div><div class="stage"><div class="wld"></div></div><div class="shade"></div><div class="in"></div></section>
+<div class="vh" id="1c"><div class="row"><span class="bdg">1c</span><span class="ttl">Tilted wall</span><button class="btn" data-r="c">↻ Replay intro</button></div><span class="dsc">A wall of project tiles lies tilted back in 3D and endlessly scrolls upward like a moving floor. Scrolling the page lifts the wall upright to face you, tiles separating in depth.</span></div>
+<section class="hero" id="pc"><div class="glow"></div><div class="stage" style="perspective:1400px"><div class="plane"></div></div><div class="shade"></div><div class="in"></div></section>
+<div class="vh" id="1d"><div class="row"><span class="bdg">1d</span><span class="ttl">Sphere</span><button class="btn" data-r="d">↻ Replay intro</button></div><span class="dsc">v2 — all 17 project cards burst out of one point and form a rotating 3D globe inside a teal wireframe. Drag to spin it with momentum, hover a card to stop the globe, pop it forward and read its details, click to bring it to the front. Scrolling expands the globe until the cards fly past.</span></div>
+<section class="hero" id="pd"><div class="core"></div><div class="stage" style="perspective:1200px"><div class="wld"></div></div><div class="shade"></div><div class="in"></div><span class="cnt"><b>17</b>PROJECTS</span></section>
+<div style="height:60vh"></div>
+</main>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const IMG=['https://nkisi.in/wp-content/uploads/elementor/thumbs/pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg','https://nkisi.in/wp-content/uploads/elementor/thumbs/people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg','https://nkisi.in/wp-content/uploads/elementor/thumbs/0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp','https://nkisi.in/wp-content/uploads/elementor/thumbs/pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg','https://nkisi.in/wp-content/uploads/elementor/thumbs/a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg','https://nkisi.in/wp-content/uploads/elementor/thumbs/g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
+const P=[['Confederation of Indian Industry (CII)','Team building · 12+ companies','Corporate'],['Christ University, Bengaluru','Branding workshop','Academic'],['Kongu Business School, Erode','Ad-strategies workshop','Academic'],['SRM University, Chennai','Branding workshop','Academic'],['One School of Business','Marketing workshop','Academic'],['Milton Roy India Pvt Ltd','Team building · 120 employees','Corporate'],['New Horizon College of Engineering','Outbound training · 180 students','Academic'],['Knowledge Institute of Technology','Freshers induction · 550+','Academic'],['Velalar College of Engineering','Branding workshop','Academic'],['Sri Krishna College of Engineering','Guest lecture','Academic'],['Shri Shanmugha College of Engineering','Freshers induction','Academic'],['Nandha College of Engineering','Guest lecture','Academic'],['Gnanamani College of Technology','Soft skill training','Academic'],['Muthayammal Engineering College','Workshop','Academic'],["Idhaya Women's College",'Guest lecture','Academic'],['St. Francis College, Bengaluru','Guest lecture','Academic'],['National College','Guest lecture','Academic']];
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],TOP='top 56px',RM=matchMedia('(prefers-reduced-motion: reduce)').matches,IR={immediateRender:false};
+const card=(i,w,h)=>`<div class="card" style="width:${w}px;height:${h}px;margin:${-h/2}px 0 0 ${-w/2}px"><img src="${IMG[i%IMG.length]}" alt=""><div class="lb"><span>${P[i][2]} · ${String(i+1).padStart(2,'0')}</span><b>${P[i][0]}</b></div></div>`;
+$$('.in').forEach(n=>n.innerHTML=`<span class="eb">Our projects</span><h1 class="h1"><span class="wd">${[...'Latest'].map(c=>`<span class="ch"><span>${c}</span></span>`).join('')}</span> <span class="wd">${[...'Works'].map(c=>`<span class="ch"><span>${c}</span></span>`).join('')}</span></h1><p class="lead">Workshops, outbound training, induction programs and team-building activities with institutions and organizations across India.</p><a class="cta" href="ui_kits/website/projects.html#projects">View all projects ↓</a>`);
+const txt=(sec,tl,at=0)=>tl.fromTo($$('.ch>span',sec),{yPercent:115},{yPercent:0,duration:1.1,stagger:.05,ease:'expo.out'},at).fromTo($$('.eb,.lead,.cta',sec),{opacity:0,y:20},{opacity:1,y:0,duration:.8,stagger:.1,ease:'expo.out'},at+.3);
+const txtOut=(sec,tl)=>tl.fromTo($('.in',sec),{opacity:1,y:0},{opacity:0,y:-60,ease:'power2.in',...IR},0);
+const tilt=(sec,el,ax=12,ay=8)=>{const rx=gsap.quickTo(el,'rotationX',{duration:1,ease:'power3'}),ry=gsap.quickTo(el,'rotationY',{duration:1,ease:'power3'});sec.addEventListener('pointermove',e=>{const r=sec.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*ax);rx(-((e.clientY-r.top)/r.height-.5)*ay)});sec.addEventListener('pointerleave',()=>{rx(0);ry(0)})};
+
+/* 1a Tunnel */
+const A=$('#pa'),AW=$('.wld',A),AN=10,GAP=520;AW.innerHTML=[...Array(AN)].map((_,i)=>card(i,300,220)).join('');const AC=$$('.card',A);
+const apos=AC.map((c,i)=>({x:(i%2?1:-1)*(150+(i%3)*50)+(i%2?0:60),y:((i*37)%3-1)*120,z:-i*GAP-200,r:(i%2?-1:1)*18}));
+const aCam={z:0};const aDraw=()=>AC.forEach((c,i)=>{const p=apos[i],z=p.z+aCam.z;const f=z>300?0:Math.max(0,Math.min(1,(z+AN*GAP)/(AN*GAP*.75)));gsap.set(c,{x:p.x,y:p.y,z,rotationY:p.r,opacity:z>250?Math.max(0,1-(z-250)/250):f})});
+const introA=()=>{const tl=gsap.timeline();tl.fromTo(aCam,{z:-2600},{z:0,duration:2.2,ease:'expo.out',onUpdate:aDraw},0);txt(A,tl,.3);return tl};
+tilt(A,AW,14,10);
+
+/* 1b Helix */
+const B=$('#pb'),BW=$('.wld',B);BW.innerHTML=P.map((p,i)=>`<span class="nm"><em>${String(i+1).padStart(2,'0')}</em>${p[0]}</span>`).join('');const BN=$$('.nm',B);
+const bS={rot:0,str:1,sp:1,r:300};const bDraw=()=>BN.forEach((n,i)=>{const a=i*38+bS.rot,rad=a*Math.PI/180,f=Math.cos(rad);gsap.set(n,{x:Math.sin(rad)*bS.r,z:Math.cos(rad)*bS.r,y:(i-(P.length-1)/2)*34*bS.str,rotationY:a,xPercent:-50,yPercent:-50,opacity:.12+.88*Math.max(0,f),color:f>.85?'#44E0E2':'#E6EEEE',scale:.8+.25*Math.max(0,f)})});
+gsap.ticker.add((t,dt)=>{bS.rot+=dt*.012*bS.sp;bDraw()});
+const introB=()=>{const tl=gsap.timeline();tl.fromTo(bS,{r:0,str:0},{r:300,str:1,duration:2,ease:'expo.out'},0).fromTo('#pb .core',{scale:0},{scale:1,duration:1.6,ease:'expo.out'},0);txt(B,tl,.3);return tl};
+tilt(B,BW,10,18);
+
+/* 1c Tilted wall */
+const C=$('#pc'),CP=$('.plane',C),CN=24;CP.innerHTML=[...Array(CN)].map((_,i)=>card(i%P.length,0,0).replace(/style="[^"]*"/,'')).join('');const CC=$$('.card',C);
+gsap.set(CP,{rotationX:58,rotationZ:-22,yPercent:-50,y:0});const cLoop=gsap.to(CP,{y:-560,duration:22,ease:'none',repeat:-1});
+const introC=()=>{const tl=gsap.timeline();tl.fromTo(CC,{z:-600,opacity:0},{z:0,opacity:1,duration:1.4,stagger:{each:.03,from:'random'},ease:'expo.out'},0);txt(C,tl,.3);return tl};
+
+/* 1d Sphere */
+const D=$('#pd'),DW=$('.wld',D),DN=P.length;DW.innerHTML=P.map((_,i)=>card(i,168,122)).join('');const DC=$$('.card',D);
+const dpts=(()=>{const rows=[[32,0],[0,30],[-32,0]],o=[];rows.forEach(([lat,off])=>{for(let k=0;k<6;k++)o.push({lat,lon:off+k*60})});return o.slice(0,DN)})();const dW=()=>D.clientWidth||innerWidth;const dRad=()=>{const w=dW(),h=D.clientHeight||700;return w<=900?Math.max(140,Math.min(240,w*.32)):Math.max(150,Math.min(310,(w*.54-170)/2,h*.36))};const dCenter=()=>{const w=dW();return w<=900?50:(1-(dRad()+95)/w)*100};const dPlace=()=>{const c=dCenter()+'%',R=dRad(),w=Math.round(Math.min(170,R*.56)),h=Math.round(w*.73);DW.style.left=c;$('.core',D).style.left=c;$('.core',D).style.transform='scale('+(R/330)+')';DC.forEach(x=>{x.style.width=w+'px';x.style.height=h+'px';x.style.margin=(-h/2)+'px 0 0 '+(-w/2)+'px';x.style.setProperty('--k',(w/168).toFixed(3))})};dPlace();addEventListener('resize',()=>{dPlace();if(cur.d&&cur.d.progress()===1&&(!tdST||tdST.progress===0))dS.r=dRad()});let tdST=null;
+const dS={r:0,rot:0,sp:1,tilt:0},pop=DC.map(()=>({z:0,s:1}));let hov=-1;
+const wire=document.createElement('div');wire.className='wire';wire.innerHTML=[0,30,60,90,120,150].map(a=>'<i data-t="rotateY('+a+'deg)"></i>').join('')+[-62,-32,0,32,62].map(l=>'<i data-l="'+l+'"></i>').join('');DW.appendChild(wire);const wi=$$('i',wire);
+const dInner=document.createElement('div');dInner.style.cssText='position:absolute;transform-style:preserve-3d';DC.forEach(c=>dInner.appendChild(c));DW.appendChild(dInner);
+const lbs=DC.map(c=>c.querySelector('.lb'));const dDraw=()=>{const R=dS.r;DC.forEach((c,i)=>{const p=dpts[i],q=pop[i],a=((p.lon+dS.rot)%360+360)%360,f=Math.cos(a*Math.PI/180)*Math.cos(p.lat*Math.PI/180);c.style.transform='rotateY('+(p.lon+dS.rot)+'deg) rotateX('+p.lat+'deg) translateZ('+(R+q.z)+'px) scale('+q.s+')';c.style.opacity=f<=0?'0':(.35+.65*f).toFixed(3);c.style.visibility=f<=0?'hidden':'visible';c.style.zIndex=Math.round(f*100+100);c.style.filter='brightness('+(.4+.6*Math.max(0,f)).toFixed(3)+')';c.style.pointerEvents=f>.3?'auto':'none';lbs[i].style.opacity=f>.35?Math.min(1,(f-.35)/.3).toFixed(2):'0'});const W=R*2;wi.forEach(e=>{if(e.dataset.t){e.style.cssText='width:'+W+'px;height:'+W+'px;left:'+(-W/2)+'px;top:'+(-W/2)+'px;transform:rotateY('+dS.rot+'deg) '+e.dataset.t}else{const l=+e.dataset.l,rr=W*Math.cos(l*Math.PI/180);e.style.cssText='width:'+rr+'px;height:'+rr+'px;left:'+(-rr/2)+'px;top:'+(-rr/2)+'px;transform:translateY('+(-Math.sin(l*Math.PI/180)*W/2)+'px) rotateX(90deg)'}})};
+$('.in',D).insertAdjacentHTML('beforeend','<div class="dinfo"><span class="k">Drag to spin · hover a card</span><b>Projects across India</b><span>Corporate and academic programs</span></div>');const inf=$('.dinfo',D);const setInfo=i=>{const [k,b,t]=i<0?['Drag to spin · hover a card','Projects across India','Corporate and academic programs']:[P[i][2]+' · '+String(i+1).padStart(2,'0'),P[i][0],P[i][1]];gsap.to(inf,{opacity:0,y:8,duration:.15,onComplete:()=>{inf.children[0].textContent=k;inf.children[1].textContent=b;inf.children[2].textContent=t;gsap.to(inf,{opacity:1,y:0,duration:.35,ease:'power3.out'})}})};
+DC.forEach((c,i)=>{c.addEventListener('pointerenter',()=>{if(drag.on)return;hov=i;c.classList.add('on');gsap.to(pop[i],{z:40,s:1.12,duration:.5,ease:'back.out(2)'});gsap.to(dS,{sp:0,duration:.6});setInfo(i)});
+c.addEventListener('pointerleave',()=>{c.classList.remove('on');gsap.to(pop[i],{z:0,s:1,duration:.5,ease:'power3.out'});if(hov===i){hov=-1;gsap.to(dS,{sp:1,duration:1});setInfo(-1)}});
+c.addEventListener('click',()=>{if(drag.moved)return;const p=dpts[i];let tgt=-p.lon;const d=((tgt-dS.rot)%360+540)%360-180;gsap.to(dS,{rot:dS.rot+d,duration:1.1,ease:'expo.inOut'})})});
+const drag={on:false,x:0,v:0,moved:false},stg=$('.stage',D);
+stg.addEventListener('pointerdown',e=>{drag.on=true;drag.moved=false;drag.x=e.clientX;drag.v=0;gsap.killTweensOf(dS,'rot');stg.classList.add('drag')});
+addEventListener('pointermove',e=>{if(!drag.on)return;const dx=e.clientX-drag.x;drag.x=e.clientX;if(Math.abs(dx)>2)drag.moved=true;dS.rot+=dx*.35;drag.v=dx*.35});
+addEventListener('pointerup',()=>{if(!drag.on)return;drag.on=false;stg.classList.remove('drag');gsap.to(dS,{rot:'+='+(drag.v*18),duration:1.4,ease:'power3.out'})});
+gsap.ticker.add((t,dt)=>{if(!drag.on)dS.rot+=dt*.008*dS.sp;dDraw()});
+const introD=()=>{dPlace();const tl=gsap.timeline();tl.fromTo(dS,{r:0},{r:()=>dRad(),duration:2.2,ease:'expo.out'},0).fromTo(DC,{opacity:0},{opacity:1,duration:.8,stagger:.03},0).fromTo('#pd .core',{scale:0,opacity:0},{scale:1,opacity:1,duration:1.8,ease:'expo.out'},0).fromTo(['#pd .cnt','#pd .dinfo'],{opacity:0,y:16},{opacity:1,y:0,duration:.8,stagger:.1,ease:'expo.out'},1);
+const cn=$('.cnt b',D),o={v:0};tl.to(o,{v:17,duration:1.6,ease:'power2.out',onUpdate:()=>cn.textContent=Math.round(o.v)},1);txt(D,tl,.4);return tl};
+tilt(D,DW,26,18);ScrollTrigger.addEventListener('refresh',dPlace);
+
+const I={a:introA,b:introB,c:introC,d:introD},cur={};const play=k=>{cur[k]&&cur[k].kill();cur[k]=I[k]();if(RM)cur[k].progress(1)};
+['a','b','c','d'].forEach(k=>{play(k);cur[k].pause(0);ScrollTrigger.create({trigger:'#p'+k,start:'top 75%',once:true,onEnter:()=>cur[k].play(0)})});
+aDraw();bDraw();dDraw();
+$$('[data-r]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.r;scrollTo({top:$('#p'+k).getBoundingClientRect().top+scrollY-56});play(k)}));
+if(!RM){
+const ta=gsap.timeline({scrollTrigger:{trigger:A,start:TOP,end:'+=180%',scrub:1,pin:true}});txtOut(A,ta);ta.fromTo(aCam,{z:0},{z:AN*GAP+200,ease:'none',onUpdate:aDraw,...IR},0);
+const tb=gsap.timeline({scrollTrigger:{trigger:B,start:TOP,end:'+=120%',scrub:1,pin:true}});txtOut(B,tb);tb.fromTo(bS,{sp:1,str:1},{sp:9,str:2.4,ease:'power1.in',...IR},0).fromTo(BW,{scale:1},{scale:1.6,ease:'power1.in',...IR},0);
+const tc=gsap.timeline({scrollTrigger:{trigger:C,start:TOP,end:'+=120%',scrub:1,pin:true}});txtOut(C,tc);tc.fromTo(CP,{rotationX:58,rotationZ:-22,scale:1},{rotationX:0,rotationZ:0,scale:.82,ease:'power2.inOut',...IR},0).fromTo(CC,{z:0},{z:i=>((i*53)%5)*40,ease:'power2.inOut',...IR},0).fromTo('#pc .shade',{opacity:1},{opacity:.2,...IR},0);
+const td=gsap.timeline({scrollTrigger:{trigger:D,start:TOP,end:'+=120%',scrub:1,pin:true,invalidateOnRefresh:true}});tdST=td.scrollTrigger;txtOut(D,td);td.fromTo(dS,{r:()=>dRad()},{r:1500,ease:'power2.in',...IR},0).fromTo(['#pd .cnt','#pd .dinfo','#pd .core'],{opacity:1},{opacity:0,ease:'power2.in',...IR},0);
+}
+$$('img').forEach(i=>i.complete||i.addEventListener('load',()=>ScrollTrigger.refresh(),{once:true}));
+$$('.top a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));scrollTo({top:t.getBoundingClientRect().top+scrollY-56})}));
+</script></body></html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About · Press &amp; media — GSAP scroll iterations</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+html,body{margin:0;background:#030809;color:var(--fg-1);font-family:var(--font-sans)}a{color:#44E0E2}a:hover{color:#7FF0F1}
+.bar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;gap:10px;align-items:center;padding:12px 20px;background:rgba(3,8,9,.92);border-bottom:1px solid rgba(255,255,255,.08)}
+.bar a{text-decoration:none;font:600 14px/1 var(--font-sans);padding:10px 14px;border:1px solid rgba(255,255,255,.14);color:var(--fg-1)}.bar a:hover{border-color:#44E0E2;color:#44E0E2}.bar a.back{background:#44E0E2;color:#04191A;border-color:#44E0E2}.bar .sep{width:1px;height:24px;background:rgba(255,255,255,.14)}
+.intro{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:120px 24px 40px}
+.lab{display:flex;flex-direction:column;gap:8px;padding:90px 6vw 28px;max-width:900px}.lab b{font:700 13px/1 var(--font-mono);color:#44E0E2;letter-spacing:.14em}.lab span{color:var(--fg-2);font-size:16px;line-height:1.55;text-wrap:pretty}
+.pin{position:relative;height:100vh;overflow:hidden;background:#030809}
+.eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent);white-space:nowrap}
+.h2{margin:0;font:var(--text-display);font-size:50px;line-height:1.04;color:var(--fg-1);white-space:nowrap;text-shadow:0 4px 30px rgba(0,0,0,.8)}
+.mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-accent);text-transform:uppercase}
+.big{font:var(--text-display);font-size:42px;line-height:1;color:var(--fg-1)}
+.lbl{font:var(--text-label);letter-spacing:.12em;text-transform:uppercase;color:var(--fg-2);white-space:nowrap;max-width:320px;overflow:hidden;text-overflow:ellipsis}
+.cue{font:700 12px/1 var(--font-mono);letter-spacing:.2em;color:var(--fg-3)}
+</style></head><body>
+<nav class="bar"><a class="back" href="Website.html">← Back to website</a><span class="sep"></span><a href="#s6a" data-jump="s6a">6a · Coverflow rail</a><a href="#s6b" data-jump="s6b">6b · Stacking deck</a><a href="#s6c" data-jump="s6c">6c · Index + clip reveal</a><a href="#s6d" data-jump="s6d">6d · Depth flight</a><a href="#s6e" data-jump="s6e">6e · Folding panels (premium)</a><a href="#s6f" data-jump="s6f">6f · Scatter to wall</a><a href="#s6g" data-jump="s6g">6g · Film strip</a></nav>
+<header class="intro"><span class="eb">GSAP · ScrollTrigger iterations</span><h1 class="h2" style="white-space:normal">Press &amp; media coverage, driven by scroll</h1><span class="cue">SCROLL ↓</span></header>
+<div class="lab"><b>6a · COVERFLOW RAIL</b><span>The section pins and scrolling slides the four award cards along a rail. The centre card faces you while the neighbours angle away and sink back.</span></div>
+<section class="pin" id="s6a"></section>
+<div class="lab"><b>6b · STACKING DECK</b><span>Text stays left. Each scroll step lifts the next award card up from below onto the stack, and the cards beneath shrink, tilt and dim.</span></div>
+<section class="pin" id="s6b"></section>
+<div class="lab"><b>6c · INDEX + CLIP REVEAL</b><span>A numbered list on the left tracks your scroll. The photo frame wipes up to reveal each award image with a slow zoom-settle, and a big outline number counts 01–04.</span></div>
+<section class="pin" id="s6c"></section>
+<div class="lab"><b>6d · DEPTH FLIGHT</b><span>Scroll flies the camera through a tunnel of chamfered frames. Award cards hang left and right and pass by, ending on the total count.</span></div>
+<section class="pin" id="s6d"></section>
+<div class="lab"><b>6e · FOLDING PANELS v3 · PREMIUM</b><span>Editorial split: a refined headline and a detail column on the left that cross-fades to each award as its panel unfolds. Matte panels with passe-partout photo mounts open one by one under soft light, with paced progress ticks, a grounded shadow, film grain and a final slow swing with a quiet sheen.</span></div>
+<section class="pin" id="s6e"></section>
+<div class="lab"><b>6f · SCATTER TO WALL</b><span>Award cards fly in from all directions, spinning through 3D space, then snap onto a 2×2 board at slight angles with glowing pins.</span></div>
+<section class="pin" id="s6f"></section>
+<div class="lab"><b>6g · FILM STRIP</b><span>A sprocketed film strip slides sideways with scroll. Photos drift inside their frames (parallax) while a giant outline title scrolls the opposite way behind.</span></div>
+<section class="pin" id="s6g"></section>
+<div class="intro" style="min-height:50vh"><span class="cue">END OF ITERATIONS</span><a href="Website.html">← Back to website</a></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="ui_kits/website/PressScroll.js"></script>
+</body></html>

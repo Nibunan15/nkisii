@@ -1,0 +1,2 @@
+- Design iterations / explorations go ONLY as root-level pages (e.g. `HeroIterationsPage.dc.html`) so they show in Pages. Never save them under `templates/` or tag them with @template / @dsCard / @startingPoint — the user does not want iterations inside the design system.
+- Every iteration page needs a visible "← Back to website" link to `Website.html` (root page that shows the site; it must stay in Pages).

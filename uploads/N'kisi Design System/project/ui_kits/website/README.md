@@ -1,0 +1,3 @@
+# N'kisi Global Consulting website (UI kit)
+Redesign of https://nkisi.in/ in the N'kisi design system. Content (hero, impact stats, services, logo story, founder, projects, socials) taken from the live site; template placeholder footer content on the live site (Urban Nest, Brooklyn address, example.com) was intentionally dropped.
+Sections in `Site.jsx`: Header, Hero (photo from `assets/photo-hero.png`), Impact, About + logo inspiration, Services (Tabs filter), Founder, Projects, Contact (form → Toast), Footer.
