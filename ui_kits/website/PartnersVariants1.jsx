@@ -2,7 +2,7 @@
 const {W,H,TEAL,sec,eo,useClock,usePtr,Logo,Seg,Stats,Head,eb}=window.NKP;
 const A=window.NK_ACAD,C=window.NK_CORP;
 
-/* 1a — Twin orbits: academic inner ring + corporate outer ring, counter-rotating in 3D */
+/* 1a - Twin orbits: academic inner ring + corporate outer ring, counter-rotating in 3D */
 function PTwinOrbit(){const [v,t,hold]=useClock();const [m,ph]=usePtr();const intro=eo(t/1800);const [f,setF]=React.useState('all');
 const ring=(L,R,dir,TW,TH,key,on)=>{const n=L.length;return <div key={key} style={{position:'absolute',transformStyle:'preserve-3d',transform:`rotateZ(${dir*v*.006}deg)`}}>
 <div aria-hidden="true" style={{position:'absolute',left:-R,top:-R,width:R*2,height:R*2,borderRadius:'50%',border:'1px solid rgba(68,224,226,'+(on?.35:.08)+')',transition:'border-color .6s'}}></div>
@@ -18,7 +18,7 @@ return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(fal
 <div style={{position:'absolute',left:96,right:96,bottom:44,display:'flex',justifyContent:'space-between',alignItems:'flex-end',zIndex:20}}><Stats a={A.length} c={C.length} row/><span style={{font:'var(--text-label)',color:'var(--fg-3)',letterSpacing:'.12em',textTransform:'uppercase'}}>Inner · Institutions &nbsp;/&nbsp; Outer · Industry</span></div>
 </section>;}
 
-/* 1b — Flip wall: every tile has an institution on the front and a company on the back; waves flip the wall */
+/* 1b - Flip wall: every tile has an institution on the front and a company on the back; waves flip the wall */
 function PFlipWall(){const [m,ph]=usePtr();const [side,setSide]=React.useState(0);const [hold,setHold]=React.useState(false);const [orig,setOrig]=React.useState([0,0]);
 const COLS=8,ROWS=4,N=COLS*ROWS;
 React.useEffect(()=>{if(hold)return;const id=setInterval(()=>{setOrig([Math.floor(Math.random()*COLS),Math.floor(Math.random()*ROWS)]);setSide(s=>s+1)},4200);return()=>clearInterval(id)},[hold]);

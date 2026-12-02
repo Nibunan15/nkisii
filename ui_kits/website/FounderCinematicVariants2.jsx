@@ -27,7 +27,7 @@ const Copy=({lt,s,o=1})=><div style={{position:'absolute',left:700,top:0,bottom:
 <div style={rise(lt,s+1100)}><Ctas/></div></div>;
 const PX=150,PY=120,PW=440,PH=560;
 
-/* 5a — Opening titles: the quote plays as a title card, shatters into depth, the camera dollies onto him */
+/* 5a - Opening titles: the quote plays as a title card, shatters into depth, the camera dollies onto him */
 function F5Titles(){const [lt,replay]=useIntro();const [m,ph]=usePtr();const qa=lt-400;const burst=eio((lt-3300)/1300);const dolly=eo((lt-3500)/2000);const bars=72*(1-eio((lt-5600)/900));
 return <section {...ph} style={{...sec,perspective:1000}}>
 <div style={{position:'absolute',inset:0,transformStyle:'preserve-3d'}}>
@@ -41,7 +41,7 @@ return <section {...ph} style={{...sec,perspective:1000}}>
 <Copy lt={lt} s={4600}/>
 <Film bars={bars}/><Replay on={replay}/></section>;}
 
-/* 5b — Hologram: the portrait is projected up from a light base in smooth scan bands, then solidifies */
+/* 5b - Hologram: the portrait is projected up from a light base in smooth scan bands, then solidifies */
 const RINGS=[0,1,2];
 function F5Holo(){const [lt,replay,t]=useIntro();const [m,ph]=usePtr();const base=eo((lt-200)/800);const scan=eio((lt-700)/2200);const solid=eo((lt-2900)/1100);const tags=['IIPE, Canada','GOAL facilitator','TN Startup Award 2023'];
 return <section {...ph} style={{...sec,perspective:1300}}>
@@ -58,7 +58,7 @@ return <section {...ph} style={{...sec,perspective:1300}}>
 <Copy lt={lt} s={3300}/>
 <Film/><Replay on={replay}/></section>;}
 
-/* 5c v3 — Depth stack (GSAP): letterbox → light draws the frame → ghost echoes fan in 3D → collapse burst → reveal; hover re-fans */
+/* 5c v3 - Depth stack (GSAP): letterbox → light draws the frame → ghost echoes fan in 3D → collapse burst → reveal; hover re-fans */
 const ECH=7;
 const SPARK=Array.from({length:28},(_,i)=>[Math.cos(i/28*6.283)*(180+rnd(i,1)*160),Math.sin(i/28*6.283)*(220+rnd(i,2)*180),2+rnd(i,3)*3]);
 function F5Stack({onMore,onWork,auto=true,home}={}){const root=React.useRef();const tl=React.useRef();
@@ -145,7 +145,7 @@ return <section ref={root} onPointerMove={e=>call('__move',e)} onPointerLeave={(
 <div data-bar="1" style={{position:'absolute',left:0,right:0,bottom:0,height:H/2,background:'#000',transformOrigin:'bottom',zIndex:76,pointerEvents:'none'}}></div>
 <Film/>{!home&&<Replay on={()=>call('__replay')}/>}</section>;}
 
-/* 5d — Award night: a spotlight drops, teal shards rain in 3D, the title card flips, then the portrait */
+/* 5d - Award night: a spotlight drops, teal shards rain in 3D, the title card flips, then the portrait */
 const CONF=Array.from({length:46},(_,i)=>[rnd(i,1)*1280,rnd(i,2)*900,6+rnd(i,3)*10,rnd(i,4)*360,.5+rnd(i,5),rnd(i,6)]);
 function F5Award(){const [lt,replay,t]=useIntro();const [m,ph]=usePtr();const spot=eo((lt-200)/700);const card=eback((lt-700)/900);const flip=eio((lt-2600)/1100);const fall=clamp((lt-900)/400);const copy=eo((lt-3400)/600);
 return <section {...ph} style={{...sec,perspective:1300}}>
@@ -160,9 +160,16 @@ return <section {...ph} style={{...sec,perspective:1300}}>
 <Copy lt={lt} s={3300} o={copy}/>
 <Film/><Replay on={replay}/></section>;}
 
-function FounderStackHome(props){const ref=React.useRef();const [w,setW]=React.useState(1280);React.useLayoutEffect(()=>{const el=ref.current;const ro=new ResizeObserver(()=>setW(el.clientWidth));ro.observe(el);setW(el.clientWidth);return()=>ro.disconnect()},[]);
-if(w<900&&window.HfFan)return <div ref={ref} style={{width:'100%'}}><window.HfFan fluid {...props}/></div>;
-const sc=Math.min(1.25,w/W);return <section id="founder" ref={ref} style={{position:'relative',width:'100%',height:H*sc,background:'#030809',overflow:'hidden'}}><div style={{position:'absolute',left:'50%',top:0,width:W,height:H,marginLeft:-W/2,transform:`scale(${sc})`,transformOrigin:'top center'}}><F5Stack home {...props}/></div></section>;}
+const mobStack=(w,W,H,bg,id,ref,el)=><section id={id} ref={ref} style={{position:'relative',width:'100%',background:bg,overflow:'hidden'}}>{[[56,540],[540,740]].map(([x,cw],k)=>{const s=w/cw;return <div key={k} style={{position:'relative',height:Math.round(H*s),overflow:'hidden'}}><div style={{position:'absolute',left:0,top:0,width:W,height:H,transform:'scale('+s+') translateX('+(-x)+'px)',transformOrigin:'0 0'}}>{el}</div></div>})}</section>;
+function FounderStackHome(props){const ref=React.useRef();const [w,setW]=React.useState(1280);React.useLayoutEffect(()=>{const el=ref.current;const upd=()=>setW(el.isConnected&&el.clientWidth?el.clientWidth:document.documentElement.clientWidth);const ro=new ResizeObserver(upd);ro.observe(document.documentElement);upd();return()=>ro.disconnect()},[]);
+
+if(w<900)return <FounderMobileCrop ref2={ref} w={w} props={props}/>;
+const sc=Math.min(1.25,w/W);return <FounderReplay ref2={ref} sc={sc} props={props}/>;}
+function useReenter(ref2){const [k,setK]=React.useState(-1);React.useEffect(()=>{const el=ref2.current;if(!el)return;let out=true;const io=new IntersectionObserver(es=>{const e=es[0];if(!e.isIntersecting)out=true;else if(out){out=false;setK(x=>x+1)}},{threshold:.2});io.observe(el);return()=>io.disconnect()},[]);return k;}
+function FounderMobileCrop({ref2,w,props}){const k=useReenter(ref2);const crops=[[110,560,50,760],[660,580,120,740]];
+return <section id="founder" ref={ref2} style={{position:'relative',width:'100%',background:'#030809',overflow:'hidden',padding:'16px 0 24px'}}>{crops.map(([x,cw,y0,y1],i)=>{const s=w/cw;return <div key={i} style={{position:'relative',height:Math.round((y1-y0)*s),overflow:'hidden'}}><div style={{position:'absolute',left:0,top:0,width:W,height:H,transform:'scale('+s+') translate('+(-x)+'px,'+(-y0)+'px)',transformOrigin:'0 0'}}>{k>=0?<F5Stack key={k+'-'+i} home {...props}/>:null}</div></div>})}</section>;}
+function FounderReplay({ref2,sc,props}){const [k,setK]=React.useState(-1);React.useEffect(()=>{const el=ref2.current;if(!el)return;let out=true;const io=new IntersectionObserver(es=>{const e=es[0];if(!e.isIntersecting){out=true;setK(x=>x<0?x:x)}else if(out){out=false;setK(x=>x+1)}},{threshold:.25});io.observe(el);return()=>io.disconnect()},[]);const ref=ref2;
+return <section id="founder" ref={ref} style={{position:'relative',width:'100%',height:H*sc,background:'#030809',overflow:'hidden'}}><div style={{position:'absolute',left:'50%',top:0,width:W,height:H,marginLeft:-W/2,transform:`scale(${sc})`,transformOrigin:'top center'}}>{k>=0?<F5Stack key={k} home {...props}/>:null}</div></section>;}
 window.FounderStackHome=FounderStackHome;
 window.FOUNDER_CINEMATIC_VARIANTS_R2=[['5a','Opening titles',F5Titles,'Film-style: the quote plays as a letterboxed title card, its words shatter into 3D depth, and the camera dollies through onto the portrait as the letterbox opens.'],['5b','Hologram',F5Holo,'The portrait is projected up from a glowing base in a smooth scan, then solidifies into full colour; credential tags snap on with leader lines.'],['5c','Depth stack · GSAP v5',F5Stack,'GSAP: clean image holder (no overlays on the photo); the portrait colour-grades from teal duotone to full colour. letterbox opens, a light line draws the frame, seven ghost echo portraits fan out in 3D with depth-of-field blur, the photo wipes up, echoes collapse with an anamorphic flare, shockwave frames and a camera punch-in. Name flips in with an underline draw; the quote lights up word by word. Ambient slow orbit with drifting light rays behind; hover re-fans the echoes.'],['5d','Award night',F5Award,'A spotlight drops, teal shards rain in 3D, the “TN Startup Award 2023 · Title Winner” card lands then flips over to reveal the portrait.']];
 })();

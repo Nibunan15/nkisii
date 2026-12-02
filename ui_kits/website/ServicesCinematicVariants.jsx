@@ -24,7 +24,7 @@ const Arrows=({prev,next})=><div style={{display:'flex',gap:8}}>{[['←',prev],[
 const Counter=({a})=><span style={{font:'600 14px var(--font-mono)',color:'var(--fg-3)',letterSpacing:'.08em'}}><span style={{color:'var(--fg-accent)'}}>{pad2(a)}</span> / {pad2(N-1)}</span>;
 const Img=({src,style})=><img src={src} alt="" draggable="false" style={{position:'absolute',inset:0,width:'100%',height:'100%',objectFit:'cover',...style}}/>;
 
-/* 2a — Cinema coverflow v2: staggered fly-in, depth-of-field, spotlight, glossy floor, drag + progress */
+/* 2a - Cinema coverflow v2: staggered fly-in, depth-of-field, spotlight, glossy floor, drag + progress */
 const DUSTF=Array.from({length:40},(_,i)=>{const r=k=>{const v=Math.sin(i*91.3+k*47.7)*43758.5;return v-Math.floor(v)};return [r(1)*1280,r(2)*800,1+r(3)*2,r(4)*6.28,.3+r(5)*.7]});
 function S2Flow({onEnquire,onAll}={}){const [hold,setHold]=React.useState(false);const HOLD=3600,TR=1200;const {t,pos,act,go,next,prev,since}=useStepper(hold,HOLD,TR);const [m,ph]=usePtr();const drag=React.useRef(null);
 const intro=t/1;const CWd=500,CHt=330;const moving=since<TR;const prog=hold?0:clamp((since-TR)/HOLD);const v=SV[act];const tIn=eo((since-TR*.55)/700);
@@ -54,7 +54,7 @@ return <div key={sv.t} onClick={()=>{if(!on)go(i)}} style={{position:'absolute',
 <div style={{display:'flex',gap:8}}>{SV.map((sv,i)=><button key={i} onClick={()=>go(i)} title={sv.t} style={{all:'unset',cursor:'pointer',padding:'6px 0'}}><span style={{display:'block',width:i===act?40:14,height:3,background:i===act?'var(--teal-400)':'var(--border-2)',transition:'width .5s,background .5s'}}></span></button>)}</div></div>
 </section>;}
 
-/* 2b — Zoom-through: full-bleed scenes stacked in depth; the camera flies through each */
+/* 2b - Zoom-through: full-bleed scenes stacked in depth; the camera flies through each */
 function S2Zoom(){const [hold,setHold]=React.useState(false);const {t,pos,act,go}=useStepper(hold,3400,1500);const [m,ph]=usePtr();const intro=eo(t/1400);
 return <section {...ph} onMouseEnter={()=>setHold(true)} onMouseLeave={()=>setHold(false)} style={{...sec,perspective:1000}}>
 <div style={{position:'absolute',inset:0,transformStyle:'preserve-3d',transform:`rotateY(${m.x*3}deg) rotateX(${m.y*-2}deg)`}}>
@@ -72,7 +72,7 @@ return <div key={v.t} style={{position:'absolute',inset:0,transform:`translate3d
 <div style={{position:'absolute',right:96,bottom:64,display:'flex',flexDirection:'column',gap:10,zIndex:20,alignItems:'flex-end'}}>{SV.map((v,i)=><button key={v.t} onClick={()=>go(i)} style={{all:'unset',cursor:'pointer',display:'flex',alignItems:'center',gap:12,whiteSpace:'nowrap',font:'600 14px var(--font-sans)',color:i===act?'var(--fg-1)':'var(--fg-3)'}}>{v.t}<span style={{width:i===act?44:16,height:2,background:i===act?'var(--teal-400)':'var(--border-2)',transition:'width .5s'}}></span></button>)}</div>
 </section>;}
 
-/* 2c — Venetian flip: the image panel turns over in 3D slats to reveal the next service */
+/* 2c - Venetian flip: the image panel turns over in 3D slats to reveal the next service */
 const SL=10,PW=640,PH=500;
 function S2Blinds(){const t=useT();const st=React.useRef({cur:0,nxt:1,start:-1e9,acc:0,last:0});const [hold,setHold]=React.useState(false);const [m,ph]=usePtr();const q=st.current;const dt=Math.min(80,t-q.last);q.last=t;
 const FL=800,STG=55,total=FL+STG*(SL-1);const prog=t-q.start;if(prog>total&&q.cur!==q.nxt){q.cur=q.nxt}
@@ -98,7 +98,7 @@ return <div key={i} style={{position:'absolute',top:0,left:i*(PW/SL),width:PW/SL
 <p style={{margin:0,font:'var(--text-body)',fontSize:17,lineHeight:1.5,color:'var(--fg-2)',maxWidth:560,opacity:txt}}>{SV[shown].d}</p></div>
 </div></div></section>;}
 
-/* 2d — Helix: services climb a 3D spiral that turns and descends */
+/* 2d - Helix: services climb a 3D spiral that turns and descends */
 function S2Helix(){const [hold,setHold]=React.useState(false);const {t,pos,act,go,next,prev}=useStepper(hold,3000,1200);const [m,ph]=usePtr();const intro=eo(t/2000);const R=430,STEPA=48,STEPY=140;
 return <section {...ph} style={{...sec}}>
 <div style={{position:'absolute',left:560,top:0,right:0,bottom:0,background:'radial-gradient(ellipse 45% 55% at 55% 50%,rgba(68,224,226,.10),transparent 70%)'}}></div>
@@ -115,8 +115,10 @@ return <div key={v.t} onClick={()=>go(i)} style={{position:'absolute',left:-150,
 <div style={{display:'flex',gap:16,alignItems:'center'}}><Button size="lg">Enquire now</Button><Arrows prev={prev} next={next}/></div></div>
 </section>;}
 
+const mobStack=(w,W,H,bg,id,ref,el)=><section id={id} ref={ref} style={{position:'relative',width:'100%',background:bg,overflow:'hidden'}}>{[[56,540],[540,740]].map(([x,cw],k)=>{const s=w/cw;return <div key={k} style={{position:'relative',height:Math.round(H*s),overflow:'hidden'}}><div style={{position:'absolute',left:0,top:0,width:W,height:H,transform:'scale('+s+') translateX('+(-x)+'px)',transformOrigin:'0 0'}}>{el}</div></div>})}</section>;
 function FlowHome(props){const ref=React.useRef();const [w,setW]=React.useState(1280);React.useLayoutEffect(()=>{const el=ref.current;const ro=new ResizeObserver(()=>setW(el.clientWidth));ro.observe(el);setW(el.clientWidth);return()=>ro.disconnect()},[]);
-if(w<900&&window.HsCube)return <div ref={ref} style={{width:'100%'}}><window.HsCube fluid {...props}/></div>;
+
+if(w<900&&window.FlowMobile)return <div ref={ref} id="services" style={{width:'100%'}}><window.FlowMobile {...props}/></div>;
 const sc=Math.min(1.25,w/W);return <section id="services" ref={ref} style={{position:'relative',width:'100%',height:H*sc,background:'var(--ink-950)',overflow:'hidden'}}><div style={{position:'absolute',left:'50%',top:0,width:W,height:H,marginLeft:-W/2,transform:`scale(${sc})`,transformOrigin:'top center'}}><S2Flow {...props}/></div></section>;}
-window.FlowHome=FlowHome;window.NK_SV=SV;window.SERVICES_CINEMATIC_VARIANTS=[['2a','Cinema coverflow v2',S2Flow,'Cards fly in from depth in a staggered wave onto a spotlit 3D stage with drifting dust, depth-of-field blur, glossy floor reflections and a light glint on the focused card. Drag/swipe, arrows or click to pick; hover pauses; progress bar on the active card.'],['2b','Zoom-through',S2Zoom,'Full-bleed service scenes stacked in depth — the camera flies through each one into the next, with giant outlined numerals. Click a service on the right to jump.'],['2c','Venetian flip',S2Blinds,'The image panel turns over in ten 3D slats with a teal light-bar sweeping across to reveal the next service; titles rise from masks.'],['2d','Helix',S2Helix,'Service cards spiral on a 3D helix that turns and descends to bring each one forward; details update alongside.']];
+window.FlowHome=FlowHome;window.NK_SV=SV;window.SERVICES_CINEMATIC_VARIANTS=[['2a','Cinema coverflow v2',S2Flow,'Cards fly in from depth in a staggered wave onto a spotlit 3D stage with drifting dust, depth-of-field blur, glossy floor reflections and a light glint on the focused card. Drag/swipe, arrows or click to pick; hover pauses; progress bar on the active card.'],['2b','Zoom-through',S2Zoom,'Full-bleed service scenes stacked in depth - the camera flies through each one into the next, with giant outlined numerals. Click a service on the right to jump.'],['2c','Venetian flip',S2Blinds,'The image panel turns over in ten 3D slats with a teal light-bar sweeping across to reveal the next service; titles rise from masks.'],['2d','Helix',S2Helix,'Service cards spiral on a 3D helix that turns and descends to bring each one forward; details update alongside.']];
 })();

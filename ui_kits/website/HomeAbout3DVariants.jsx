@@ -17,7 +17,7 @@ function usePtr(){const p=React.useRef({x:0,y:0,tx:0,ty:0});const on=e=>{const r
 function Ctas(){return <div style={{display:'flex',gap:12,flexWrap:'wrap'}}><Button size="lg">Read more about us</Button><Button size="lg" variant="secondary">Our services</Button></div>;}
 const replayBtn={all:'unset',cursor:'pointer',font:'var(--text-label)',color:'var(--fg-3)',display:'flex',gap:6,alignItems:'center',whiteSpace:'nowrap'};
 
-/* 2a — Camera fly-through: the camera dollies down a corridor of floating chapters */
+/* 2a - Camera fly-through: the camera dollies down a corridor of floating chapters */
 const PX=[380,300,420],PY=[-30,40,-50];
 const DUST=Array.from({length:60},(_,i)=>{const r=Math.sin(i*91.7)*43758.5;const f=r-Math.floor(r);const g=Math.sin(i*12.9)*9999;const h=g-Math.floor(g);return [(f-.5)*2000,(h-.5)*900,(i*70)%4200,1+((i*7)%3)]});
 function A3Fly(){const t=useT();const [m,ph]=usePtr();const lt=t%12000;const seg=Math.floor(lt/4000),p=lt%4000;const cam=seg*1400+eio((p-2700)/1300)*1400;const act=Math.round(cam/1400)%3;const intro=eo(t/1800);
@@ -37,7 +37,7 @@ return <article key={n} style={{position:'absolute',left:'50%',top:'50%',width:4
 <Ctas/></div>
 </section>;}
 
-/* 2b — Faceted crystal (WebGL): assembles from shards, three pillars orbit it */
+/* 2b - Faceted crystal (WebGL): assembles from shards, three pillars orbit it */
 function loadThree(){if(window.THREE)return Promise.resolve(true);if(window.__nkThreeP)return window.__nkThreeP;window.__nkThreeP=new Promise(ok=>{const s=document.createElement('script');s.src='https://unpkg.com/three@0.149.0/build/three.min.js';s.onload=()=>ok(true);s.onerror=()=>ok(false);document.head.appendChild(s)});return window.__nkThreeP;}
 const PILLARS=['Strategic thinking','Behavioral science','Business insight'];
 function A3Crystal(){const cv=React.useRef(),lbl=React.useRef([]),txt=React.useRef(),ptr=React.useRef({x:0,y:0});const [rk,setRk]=React.useState(0);const t0=React.useRef(performance.now());const [fail,setFail]=React.useState(false);
@@ -75,7 +75,7 @@ return <section onPointerMove={e=>{const r=e.currentTarget.getBoundingClientRect
 <button onClick={()=>{t0.current=performance.now();setRk(rk+1)}} style={{...replayBtn,position:'absolute',right:40,bottom:32}}>↻ Replay</button>
 </section>;}
 
-/* 2c — Rotating monolith: a lit cube turns through each chapter */
+/* 2c - Rotating monolith: a lit cube turns through each chapter */
 const CW=440,CH=360,AP=CW/2;
 function A3Cube(){const t=useT();const [m,ph]=usePtr();const LOOP=14000;const lt=t%LOOP;const seg=Math.floor(lt/3500),p=clamp(((lt%3500)-2600)/900);const rot=-(seg+eback(p))*90-22+m.x*10;const act=Math.round(-(rot+22-m.x*10)/90)%4;const intro=eo(t/1600);
 const faces=[...A_C.map(([n,l,ic,txt])=>({n,l,ic,txt})),{brand:true}];
@@ -97,7 +97,7 @@ return <div key={i} style={{position:'absolute',inset:0,visibility:c<-.02?'hidde
 <Ctas/></div>
 </section>;}
 
-/* 2d — Title sequence: letterbox opens, the extruded parrot turns into the light */
+/* 2d - Title sequence: letterbox opens, the extruded parrot turns into the light */
 const LAYERS=26,HL=['We are a leading','consulting firm in India','under startups.'];
 const SHARDS=Array.from({length:9},(_,i)=>[i*40,(i%3-1)*120,14+(i%4)*6,i*53]);
 function A3Title(){const t0=useT();const [rk,setRk]=React.useState(0);const [m,ph]=usePtr();const LOOP=13000;const lt=(t0+rk)%LOOP;
@@ -120,5 +120,5 @@ return <section {...ph} style={{...sec}}>
 <button onClick={()=>setRk(k=>k+LOOP-lt)} style={{...replayBtn,position:'absolute',right:40,bottom:16,zIndex:5,color:'var(--ink-300)'}}>↻ Replay</button>
 </section>;}
 
-window.HOME_ABOUT_3D_VARIANTS=[['2a','Camera fly-through',A3Fly,'The camera dollies down a gridded corridor; Who we are · Our approach · Our commitment float past one by one. Cursor steers the camera.'],['2b','Faceted crystal (WebGL)',A3Crystal,'A real 3D low-poly crystal — echoing the mark’s facets — assembles from shards; the three approach pillars orbit it as labelled satellites.'],['2c','Rotating monolith',A3Cube,'A lit 3D cube turns through each chapter with an overshoot snap, moving specular sheen and face shading. Fourth face is the brand.'],['2d','Title sequence',A3Title,'Film-style: letterbox opens, the extruded parrot spins in from depth with orbiting shards, headline lines rise from masks.']];
+window.HOME_ABOUT_3D_VARIANTS=[['2a','Camera fly-through',A3Fly,'The camera dollies down a gridded corridor; Who we are · Our approach · Our commitment float past one by one. Cursor steers the camera.'],['2b','Faceted crystal (WebGL)',A3Crystal,'A real 3D low-poly crystal - echoing the mark’s facets - assembles from shards; the three approach pillars orbit it as labelled satellites.'],['2c','Rotating monolith',A3Cube,'A lit 3D cube turns through each chapter with an overshoot snap, moving specular sheen and face shading. Fourth face is the brand.'],['2d','Title sequence',A3Title,'Film-style: letterbox opens, the extruded parrot spins in from depth with orbiting shards, headline lines rise from masks.']];
 })();

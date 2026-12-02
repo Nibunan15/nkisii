@@ -12,7 +12,7 @@ function AhCopy({max=540,title="We are a leading consulting firm in India under 
 <p style={{margin:0,font:'var(--text-body-lg)',fontSize:18,color:'var(--fg-2)',textWrap:'pretty'}}>N’kisi Global Consulting is a transformation-driven consulting firm focused on enhancing people, performance, and organizational excellence.</p>
 <div style={{display:'flex',gap:12,flexWrap:'wrap',marginTop:6}}><AhButton size="lg" onClick={onServices}>Our services</AhButton><AhButton size="lg" variant="secondary" onClick={onContact}>Work with us</AhButton></div></div>;}
 
-/* 1a — Gyroscope of practices orbiting the parrot */
+/* 1a - Gyroscope of practices orbiting the parrot */
 const AH_RINGS=[{tilt:'rotateX(74deg)',size:580,dur:46,labels:['Leadership','Strategy','HR consulting','Brand','Outbound training','Transformation']},{tilt:'rotateX(74deg) rotateY(60deg)',size:470,dur:30,rev:1,labels:['Vision','Mission','Excellence']},{tilt:'rotateY(76deg) rotateX(18deg)',size:370,dur:22,labels:['','','','']}];
 function AhGyro(){const root=React.useRef(),stage=React.useRef();const p=ahUsePointer(root);
 ahLoop(t=>{const q=p.current;ahEase(q);if(stage.current)stage.current.style.transform=`rotateX(${-q.y*14+Math.sin(t/2400)*4}deg) rotateY(${q.x*20+Math.sin(t/3100)*6}deg)`});
@@ -32,7 +32,7 @@ return <section ref={root} style={{position:'relative',width:AH_W,height:AH_H,ov
 <div style={{position:'absolute',left:'50%',bottom:40,width:360,height:40,marginLeft:-180,borderRadius:'50%',background:'radial-gradient(closest-side,rgba(0,0,0,.6),transparent)'}}></div>
 </div></section>;}
 
-/* 1b — Extruded 3D wordmark that follows the cursor */
+/* 1b - Extruded 3D wordmark that follows the cursor */
 const AH_LAYERS=26;
 const ahMix=(a,b,t)=>`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')})`;
 function AhExtrude(){const root=React.useRef(),stage=React.useRef();const p=ahUsePointer(root);
@@ -50,7 +50,7 @@ return <section ref={root} style={{position:'relative',width:AH_W,height:AH_H,ov
 <div style={{display:'flex',flexDirection:'column',gap:20}}><p style={{margin:0,font:'var(--text-body-lg)',fontSize:18,color:'var(--fg-2)',textWrap:'pretty'}}>N’kisi Global Consulting is a transformation-driven consulting firm focused on enhancing people, performance, and organizational excellence.</p><div style={{display:'flex',gap:12}}><AhButton size="lg">Our services</AhButton><AhButton size="lg" variant="secondary">Work with us</AhButton></div></div></div>
 </section>;}
 
-/* 1c — Isometric impact columns rising from a grid floor */
+/* 1c - Isometric impact columns rising from a grid floor */
 const AH_STATS=[['160+','Institutions served',150,60,60],['30,000+','Lives touched',260,300,60],['40+','Industry experts',110,60,300],['4.6/5','Client rating',200,300,300]];
 function AhCuboid({x,y,w,h,num,label,delay}){const tr=`transform 1.6s cubic-bezier(.2,.8,.2,1) ${delay}s, height 1.6s cubic-bezier(.2,.8,.2,1) ${delay}s, width 1.6s cubic-bezier(.2,.8,.2,1) ${delay}s`;const f={position:'absolute',transition:tr,boxSizing:'border-box',border:'1px solid rgba(68,224,226,.35)'};
 return <div style={{position:'absolute',left:x,top:y,width:w,height:w,transformStyle:'preserve-3d'}}>
@@ -72,8 +72,8 @@ return <section ref={root} onClick={()=>{setUp(false);setTimeout(()=>setUp(true)
 <span style={{position:'absolute',right:40,bottom:28,font:'var(--text-label)',color:'var(--fg-3)'}}>Click to replay</span>
 </section>;}
 
-/* 1d — Particle parrot v3: parrot → speech bubble → wave, hover links, click to burst */
-const AH_STAGES=[['Intelligence','N’kisi — the parrot that thinks'],['Communication','950 words, used in context'],['Adaptability','Flexing with an evolving world']];
+/* 1d - Particle parrot v3: parrot → speech bubble → wave, hover links, click to burst */
+const AH_STAGES=[['Intelligence','N’kisi - the parrot that thinks'],['Communication','950 words, used in context'],['Adaptability','Flexing with an evolving world']];
 const AH_HOLD=5200,AH_MORPH=1900,AH_CYCLE=AH_HOLD+AH_MORPH;
 function AhParticles({fluid,onServices,onContact,homeHref}){const padX=fluid?'max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter)))':'96px';const edge=fluid?'max(0px, calc((100% - var(--container)) / 2))':'0px';const root=React.useRef(),cv=React.useRef();const p=ahUsePointer(root);const pts=React.useRef([]),dust=React.useRef([]),off=React.useRef(0),burst=React.useRef(0),last=React.useRef(-1);const [st,setSt]=React.useState(0);const [pr,setPr]=React.useState(0);const CW=700,CH=700,N=7000;
 React.useEffect(()=>{const sample=(draw,w,h,k,keep)=>{const o=document.createElement('canvas');o.width=w;o.height=h;const c=o.getContext('2d');draw(c);const d=c.getImageData(0,0,w,h).data;const out=[];for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;if(d[i+3]<120)continue;out.push({x:(x-w/2)*k,y:(y-h/2)*k,r:d[i],g:d[i+1],b:d[i+2]})}for(let i=out.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[out[i],out[j]]=[out[j],out[i]]}return out};

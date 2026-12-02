@@ -1,10 +1,10 @@
-/* Contact page iterations A–D. Needs gsap + ScrollTrigger + lucide. */
+/* Contact page iterations A-D. Needs gsap + ScrollTrigger + lucide. */
 (()=>{
-const ADDR='61/62 A, Mettu Street, Idappadi, Salem – 637101, Tamil Nadu, India',PH='+91-8012308008',PHH='tel:+918012308008',EM='born2manifestskills@gmail.com';
+const ADDR='61/62 A, Mettu Street, Idappadi, Salem - 637101, Tamil Nadu, India',PH='+91-8012308008',PHH='tel:+918012308008',EM='born2manifestskills@gmail.com';
 const SOC=[['linkedin','LinkedIn','https://www.linkedin.com/company/n-kisi-institute-of-training/'],['instagram','Instagram','https://www.instagram.com/ajith_selvaraju'],['youtube','YouTube','https://youtube.com/@ajs_instinct2023'],['facebook','Facebook','https://www.facebook.com/p/Nkisi-Institute-of-Training-100071495686820/']];
 const SV=[['HR Consulting','users'],['Business Consulting','briefcase'],['Brand Strategy','megaphone'],['Corporate Outbound Training','mountain'],['Leadership and Development','trending-up'],['Organizational Transformation','refresh-cw']];
 const MAP='https://www.google.com/maps?q=Mettu+Street,+Idappadi,+Salem+637101&output=embed';
-const LEAD='Reach us directly or send an enquiry — our team will get back to you shortly.';
+const LEAD='Reach us directly or send an enquiry - our team will get back to you shortly.';
 const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)],RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const m=t=>`<span class="m"><span>${t}</span></span>`;
 const chars=t=>[...t].map((c,k)=>`<em style="--i:${k}"><u>${c===' '?'&nbsp;':c}</u></em>`).join('');
@@ -18,10 +18,10 @@ const segWire=root=>$$('.seg',root).forEach(s=>{const bs=$$('button',s),pl=$('.p
 const formWire=(f,done)=>{chipsWire(f);segWire(f);f.addEventListener('submit',e=>{e.preventDefault();const em=$('[name=email]',f),er=$('.err',f);if(!okEmail(em.value.trim())){er.textContent='Enter a valid email';em.focus();gsap.fromTo(em.closest('.f')||em,{x:-8},{x:0,duration:.5,ease:'elastic.out(1,.3)'});return}er.textContent='';done?done(f):success(f)})};
 const success=f=>{const ok=$('.ok',f);gsap.to($$('.fi',f),{opacity:0,y:-10,duration:.3,stagger:.03,onComplete:()=>{$$('.fi',f).forEach(x=>x.hidden=true);ok.hidden=false;gsap.from(ok.children,{opacity:0,y:16,duration:.6,stagger:.08,ease:'power3.out'})}})};
 const fld=(n,l,t='text',area)=>`<div class="f fi">${area?`<textarea name="${n}" placeholder=" " rows="3"></textarea>`:`<input name="${n}" type="${t}" placeholder=" " autocomplete="off">`}<label>${l}</label><i class="bar"></i></div>`;
-const OK=`<div class="ok" hidden><span class="mono">Enquiry sent</span><b>Thank you.</b><p>${LEAD.split(' — ')[1].replace(/^./,c=>c.toUpperCase())}</p></div>`;
+const OK=`<div class="ok" hidden><span class="mono">Enquiry sent</span><b>Thank you.</b><p>${LEAD.split(' - ')[1].replace(/^./,c=>c.toUpperCase())}</p></div>`;
 const intro=(el,tl)=>tl.from($$('.h1 .m>span',el),{yPercent:110,duration:1.1,stagger:.09,ease:'expo.out'},.1);
 
-/* A — Editorial split */
+/* A - Editorial split */
 function A(el){el.innerHTML=`<div class="wrap"><div class="rule"><span class="mono">N’kisi Global Consulting · Contact</span><span class="mono clk">Salem, India · <b>--:--</b> IST</span><i class="ln"></i></div>
 <div class="gd"><div class="l"><span class="eb">Contact us</span><h1 class="h1">${m('<span class="w1">Let’s build</span>')}${m('<span class="w2">something</span>')}${m('<span class="acc">together.<i class="ul"></i></span>')}</h1><p class="lead">${LEAD}</p>
 <ul class="dl">${[['Email',EM,'mailto:'+EM,1],['Phone',PH,PHH,1],['Studio',ADDR,null,0]].map(([k,v,h,c])=>`<li><i class="hl"></i><span class="mono">${k}</span>${h?`<a href="${h}">${v}</a>`:`<span class="val">${v}</span>`}${c?`<button type="button" class="cp mono" data-v="${v}" data-l="${k}">Copy</button>`:''}</li>`).join('')}</ul>${soc()}</div>
@@ -38,7 +38,7 @@ tl.fromTo($('.ul',el),{scaleX:0},{scaleX:1,duration:1,ease:'expo.inOut'},.9).fro
 gsap.fromTo($('.map',el),{clipPath:'inset(0 12% 0 12%)'},{clipPath:'inset(0 0% 0 0%)',ease:'none',scrollTrigger:{trigger:$('.map',el),start:'top 95%',end:'top 40%',scrub:1}});
 gsap.from($('.pin',el),{y:-60,opacity:0,duration:1,ease:'bounce.out',scrollTrigger:{trigger:$('.map',el),start:'top 60%'}})}
 
-/* B — Conversational form */
+/* B - Conversational form */
 function B(el){const S=[`<p class="q">Hi, I’m <span class="iw"><input name="name" placeholder="your name" size="9"></span> from <span class="iw"><input name="org" placeholder="your organisation" size="17"></span>.</p>`,
 `<p class="q">We’re a <span class="tg"><button type="button" class="chip on" aria-pressed="true">company</button><button type="button" class="chip" aria-pressed="false">college</button></span> looking for help with</p><div class="chips">${SV.map(([s,i])=>`<button type="button" class="chip" aria-pressed="false"><i data-lucide="${i}"></i>${s}</button>`).join('')}</div>`,
 `<p class="q">You can reach me at <span class="iw"><input name="email" type="email" placeholder="you@company.com" size="16"></span>.</p>`];
@@ -55,7 +55,7 @@ bk.style.visibility='hidden';bk.addEventListener('click',()=>k>0&&show(k-1,-1));
 f.addEventListener('submit',e=>{e.preventDefault();if(k===2){const v=$('[name=email]',f).value.trim();if(!okEmail(v)){er.textContent='Enter a valid email';gsap.fromTo($('.sp[data-s="2"] .iw',f),{x:-8},{x:0,duration:.5,ease:'elastic.out(1,.3)'});return}}er.textContent='';show(k+1,1)});
 gsap.set(bar,{scaleX:1/3});if(RM)return;const tl=gsap.timeline({scrollTrigger:{trigger:el,start:'top 75%'}});tl.from($$('.top>*',el),{opacity:0,y:10,duration:.6,stagger:.08}).from($$('.sp[data-s="0"] .q',el),{yPercent:30,opacity:0,duration:1.2,ease:'expo.out'},.2).from($$('.nv>*,.as>*',el),{opacity:0,y:12,duration:.6,stagger:.05},.6)}
 
-/* C — Map-first v2: cinematic map stage, pin with label, glass card with quick actions + tabs */
+/* C - Map-first v2: cinematic map stage, pin with label, glass card with quick actions + tabs */
 function C(el){const DIR='https://www.google.com/maps/dir/?api=1&destination=Mettu+Street,+Idappadi,+Salem+637101';
 el.innerHTML=`<div class="mp"><iframe title="N’kisi location" src="${MAP}" loading="lazy" tabindex="-1"></iframe></div><i class="sh"></i><i class="gr"></i><i class="scan"></i>
 <div class="pin"><span class="rg r1"></span><span class="rg r2"></span><span class="rg r3"></span><i class="dot"></i><div class="lbl"><span class="mono">You’ll find us here</span><b>N’kisi Institute</b><span class="ad">Mettu Street, Idappadi, Salem</span><a class="mono" href="${DIR}" target="_blank" rel="noopener">Directions ↗</a></div></div>
@@ -96,7 +96,7 @@ tl.fromTo(mp,{scale:1.25,filter:'blur(10px)'},{scale:1.04,filter:'blur(0px)',dur
 tl.fromTo($('.ul',el),{scaleX:0},{scaleX:1,duration:1,ease:'expo.inOut'},1.1).from($('.lead',el),{opacity:0,y:12,duration:.6},.9).from($$('.qa .q',el),{opacity:0,y:20,rotationX:-30,transformOrigin:'50% 0',duration:.8,stagger:.08,ease:'expo.out'},1)
  .from($$('.tabs,.pn[data-p="0"] .fi',el),{opacity:0,y:14,duration:.6,stagger:.05},1.1).from($$('.ft>*',el),{opacity:0,y:10,duration:.6,stagger:.08},1.3)}
 
-/* D — Big type */
+/* D - Big type */
 function D(el){el.innerHTML=`<div class="wrap"><div class="hd"><span class="eb">Contact us</span><h1 class="h1">${m('Pick a way')}${m('<span class="w2">to reach us.</span>')}</h1></div>
 <div class="bl">${[['01','Write',EM,'mailto:'+EM,'Copy email'],['02','Call','+91 80123 08008',PHH,'Copy number'],['03','Visit','Idappadi, Salem','https://www.google.com/maps/dir/?api=1&destination=Mettu+Street,+Idappadi,+Salem+637101','Directions ↗']].map(([n,k,v,h,c],i)=>`<div class="br"><i class="hl"></i><span class="mono n">${n} · ${k}</span><a class="val" href="${h}"${i===2?' target="_blank" rel="noopener"':''}>${chars(v)}</a><button type="button" class="cp mono" data-i="${i}">${c}</button></div>`).join('')}</div>
 <div class="sv"><div class="svh"><span class="mono">Or tell us what you need</span><span class="mono cnt">0 selected</span></div><div class="grid">${SV.map(([s,i],k)=>`<button type="button" class="chip card" aria-pressed="false"><span class="ic"><i data-lucide="${i}"></i></span><span class="mono">${String(k+1).padStart(2,'0')}</span><b>${s}</b><i class="ck"></i></button>`).join('')}</div>

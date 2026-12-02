@@ -1,6 +1,6 @@
 (()=>{
 gsap.registerPlugin(ScrollTrigger);
-const AW=[['Title Winner – Best Institute','Tamil Nadu Startup Award – 2023','https://nkisi.in/wp-content/uploads/2024/07/tn.png'],['The Grand Entrepreneur Award 2023','By Crayonz Entertainment Pvt Ltd','https://nkisi.in/wp-content/uploads/2024/07/cr-e1721898580738.png'],['Afternoon English Daily Magazine','Kongu Institutions, Erode','https://nkisi.in/wp-content/uploads/2024/07/BR.png'],['Inaugurated 15th Batch of MBA','At Selvam College of Technology','https://nkisi.in/wp-content/uploads/2024/07/SE.png']];
+const AW=[['Title Winner - Best Institute','Tamil Nadu Startup Award - 2023','https://nkisi.in/wp-content/uploads/2024/07/tn.png'],['The Grand Entrepreneur Award 2023','By Crayonz Entertainment Pvt Ltd','https://nkisi.in/wp-content/uploads/2024/07/cr-e1721898580738.png'],['Afternoon English Daily Magazine','Kongu Institutions, Erode','https://nkisi.in/wp-content/uploads/2024/07/BR.png'],['Inaugurated 15th Batch of MBA','At Selvam College of Technology','https://nkisi.in/wp-content/uploads/2024/07/SE.png']];
 const N=AW.length;
 const el=(css,html,tag='div')=>{const e=document.createElement(tag);if(css)e.style.cssText=css;if(html!=null)e.innerHTML=html;return e};
 const fits=[];const fit=()=>{const k=Math.min(innerWidth/1280,innerHeight/760);fits.forEach(f=>f.style.transform=`translate(-50%,-50%) scale(${k})`)};
@@ -10,7 +10,7 @@ const img=(src,alt,css='')=>`<img src="${src}" alt="${alt}" referrerpolicy="no-r
 const card=(i,w,h)=>{const [t,d,s]=AW[i];return el(`position:absolute;width:${w}px;height:${h}px;left:${-w/2}px;top:${-h/2}px;background:#071314;border:1px solid rgba(68,224,226,.35);clip-path:var(--clip-chamfer-md);display:flex;flex-direction:column;will-change:transform,opacity`,`<div style="flex:1;min-height:0;overflow:hidden">${img(s,t)}</div><div style="padding:18px 22px;display:flex;flex-direction:column;gap:6px;border-top:1px solid rgba(68,224,226,.25)"><span class="mono">0${i+1} / 0${N}</span><span style="font:var(--text-h3);font-size:20px;color:var(--fg-1)">${t}</span><span class="lbl" style="max-width:none">${d}</span></div>`)};
 const bg=F=>F.appendChild(el('position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 55%,#0B2628,transparent 72%);pointer-events:none'));
 
-/* 6a — Coverflow rail */
+/* 6a - Coverflow rail */
 (()=>{const s=document.getElementById('s6a'),F=frame(s);bg(F);
 F.appendChild(el('position:absolute;left:0;right:0;top:48px;display:flex;flex-direction:column;align-items:center;gap:12px;z-index:5',HEAD()));
 const vp=el('position:absolute;left:0;right:0;top:170px;bottom:60px;perspective:1200px');F.appendChild(vp);
@@ -20,7 +20,7 @@ const st={p:0};const draw=()=>{rail.style.transform=`translateX(${-st.p*GAP}px)`
 gsap.timeline({scrollTrigger:{trigger:s,start:'top top',end:'+=2400',scrub:1,pin:true}}).to(st,{p:N-1,ease:'none',onUpdate:draw}).from(rail,{opacity:0,duration:.08},0);
 })();
 
-/* 6b — Stacking deck */
+/* 6b - Stacking deck */
 (()=>{const s=document.getElementById('s6b'),F=frame(s);bg(F);
 F.appendChild(el('position:absolute;left:96px;top:0;bottom:0;width:380px;display:flex;flex-direction:column;justify-content:center;gap:14px;z-index:5',HEAD('left')+'<p style="margin:0;color:var(--fg-2);font-size:17px;line-height:1.6">Recognition for N’kisi’s work in leadership, entrepreneurship and education.</p><span class="cue" style="margin-top:12px">SCROLL TO STACK ↓</span>'));
 const vp=el('position:absolute;left:520px;right:60px;top:0;bottom:0;perspective:1400px');F.appendChild(vp);
@@ -31,7 +31,7 @@ gsap.set(cs.slice(1),{y:760,rotationX:-25});
 cs.forEach((c,i)=>{if(!i)return;tl.to(c,{y:i*-14,rotationX:0,duration:1,ease:'power2.out'},i-1);for(let k=0;k<i;k++)tl.to(cs[k],{scale:1-(i-k)*.06,y:(k*-14)-(i-k)*30,rotationX:8,filter:`brightness(${1-(i-k)*.25})`,duration:1,ease:'power2.out'},i-1)});
 })();
 
-/* 6c — Split index + clip reveal */
+/* 6c - Split index + clip reveal */
 (()=>{const s=document.getElementById('s6c'),F=frame(s);bg(F);
 const L=el('position:absolute;left:96px;top:0;bottom:0;width:460px;display:flex;flex-direction:column;justify-content:center;gap:28px;z-index:5',`<div style="display:flex;flex-direction:column;gap:12px">${HEAD('left')}</div>`);F.appendChild(L);
 const list=el('display:flex;flex-direction:column');L.appendChild(list);
@@ -47,7 +47,7 @@ for(let i=1;i<N;i++){tl.to(ims[i],{clipPath:'inset(0% 0 0 0)',duration:1,ease:'p
 tl.to({},{duration:.4});
 })();
 
-/* 6d — Depth flight */
+/* 6d - Depth flight */
 (()=>{const s=document.getElementById('s6d'),F=frame(s);bg(F);
 const stage=el('position:absolute;inset:0;perspective:800px;perspective-origin:50% 52%;overflow:hidden');F.appendChild(stage);
 const world=el('position:absolute;left:50%;top:52%;width:0;height:0;transform-style:preserve-3d');stage.appendChild(world);
@@ -60,7 +60,7 @@ const end=el('position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);
 gsap.timeline({scrollTrigger:{trigger:s,start:'top top',end:'+=3000',scrub:1,pin:true}}).to(world,{z:(N+.6)*D,ease:'none',duration:1}).to(end,{opacity:1,scale:1.05,duration:.08},.92);
 })();
 
-/* 6e — Folding panels v3 (premium): editorial split, passe-partout panels, soft light */
+/* 6e - Folding panels v3 (premium): editorial split, passe-partout panels, soft light */
 (()=>{const s=document.getElementById('s6e'),F=frame(s);
 F.appendChild(el('position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 70% 50%,#0C2224 0%,#050C0D 60%,#030607 100%)'));
 F.appendChild(el('position:absolute;inset:0;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 width=%27160%27 height=%27160%27><filter id=%27n%27><feTurbulence type=%27fractalNoise%27 baseFrequency=%27.9%27 numOctaves=%272%27/></filter><rect width=%27100%25%27 height=%27100%25%27 filter=%27url(%23n)%27/></svg>")'));
@@ -95,7 +95,7 @@ ps.forEach((p,i)=>{const at=.5+i*.75;tl.to(p,{rotationY:0,duration:1.1,ease:'pow
 tl.to(spread,{scale:1,rotationX:4,rotationY:-14,duration:1.4,ease:'power2.inOut'},3.6).to(ps,{rotationY:i=>i%2?-9:9,duration:1.3,ease:'power2.inOut'},3.7).to(sheen,{backgroundPosition:'-30% 0',duration:1.4,ease:'power1.inOut'},3.9).to({},{duration:.5});
 })();
 
-/* 6f — Scatter to wall: cards fly in spinning and pin onto a board */
+/* 6f - Scatter to wall: cards fly in spinning and pin onto a board */
 (()=>{const s=document.getElementById('s6f'),F=frame(s);bg(F);
 F.appendChild(el('position:absolute;left:96px;top:0;bottom:0;width:360px;display:flex;flex-direction:column;justify-content:center;gap:14px;z-index:5',HEAD('left')+'<span class="cue" style="margin-top:12px">SCROLL TO PIN ↓</span>'));
 const vp=el('position:absolute;left:480px;right:40px;top:0;bottom:0;perspective:1300px');F.appendChild(vp);
@@ -110,7 +110,7 @@ tl.from(cs,{x:()=>R(-700,700),y:()=>R(-500,500),z:()=>R(-1500,300),rotationX:()=
 .to(hub,{rotationX:14,rotationY:-14,duration:.8,ease:'power2.inOut'},'>');
 })();
 
-/* 6g — Film strip: horizontal strip with inner image parallax and a giant counter-scrolling title */
+/* 6g - Film strip: horizontal strip with inner image parallax and a giant counter-scrolling title */
 (()=>{const s=document.getElementById('s6g'),F=frame(s);bg(F);
 const big=el('position:absolute;left:0;top:90px;white-space:nowrap;font:var(--text-display);font-size:170px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.28);z-index:1','AWARDS &amp; RECOGNITION · PRESS &amp; MEDIA · ');F.appendChild(big);
 F.appendChild(el('position:absolute;left:96px;top:56px;z-index:5;display:flex;flex-direction:column;gap:10px','<span class="eb">Press &amp; media coverage</span>'));

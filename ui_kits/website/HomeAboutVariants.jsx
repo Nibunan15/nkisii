@@ -11,7 +11,7 @@ function Ctas({onRead,onServices}){return <div style={{display:'flex',gap:12,fle
 const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 const ease=x=>1-Math.pow(1-clamp(x),3);
 
-/* 1a — Words light up one by one, key phrases fill with teal */
+/* 1a - Words light up one by one, key phrases fill with teal */
 const HA_KEYS=['people,','performance,','organizational','excellence.','strategic','thinking,','behavioral','science,','sustainable','growth','measurable','impact.'];
 function HaReveal(){const [rk,setRk]=React.useState(0);const t=useT();const words=(HA_P[0]+' '+HA_P[1]).split(' ');const LOOP=11000;const lt=(t+rk)%LOOP;const p=clamp((lt-600)/7600);const n=p*words.length;const img=ease((lt-200)/1400);
 return <section style={{...sec,display:'grid',gridTemplateColumns:'360px minmax(0,1fr)',gap:72,padding:'88px 96px',alignItems:'center'}}>
@@ -24,7 +24,7 @@ return <section style={{...sec,display:'grid',gridTemplateColumns:'360px minmax(
 <div style={{height:2,background:'var(--border-1)'}}><div style={{height:'100%',width:p*100+'%',background:'var(--teal-400)'}}></div></div></div>
 </section>;}
 
-/* 1b — 3D card deck: Who we are · Our approach · Our commitment */
+/* 1b - 3D card deck: Who we are · Our approach · Our commitment */
 const HA_CARDS=[['01','Who we are','users',HA_P[0]],['02','Our approach','compass',HA_P[1]],['03','Our commitment','target',HA_P[2]]];
 function HaDeck({fluid,onRead,onServices}){const fx=fluid?'max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter)))':'96px';const [front,setFront]=React.useState(0);const [leaving,setLeaving]=React.useState(-1);const [hover,setHover]=React.useState(false);
 const next=React.useCallback(()=>{setLeaving(l=>{if(l>=0)return l;setTimeout(()=>{setFront(f=>(f+1)%3);setLeaving(-1)},520);return front})},[front]);
@@ -43,7 +43,7 @@ return <article key={n} style={{position:'absolute',inset:0,transformStyle:'pres
 <span style={{marginTop:'auto',font:'var(--text-label)',color:'var(--fg-3)'}}>{r===0?'Click for next →':''}</span></article>})}
 </div></section>;}
 
-/* 1c — Cursor spotlight reveals the lit layer */
+/* 1c - Cursor spotlight reveals the lit layer */
 function HaLayer({lit}){const key=lit?{color:'#04191A',background:'var(--teal-400)',padding:'0 .14em'}:{};
 return <div style={{position:'absolute',inset:0,padding:'96px 96px',display:'grid',gridTemplateColumns:'minmax(0,1fr) 380px',gap:48,alignItems:'center',boxSizing:'border-box'}}>
 <div style={{display:'flex',flexDirection:'column',gap:28}}><span style={{...eb,color:lit?'var(--fg-accent)':'var(--fg-3)'}}>About us</span>
@@ -60,7 +60,7 @@ return <section ref={root} onPointerMove={e=>{const r=root.current.getBoundingCl
 <div style={{position:'absolute',left:96,bottom:56,display:'flex',gap:24,alignItems:'center',zIndex:2}}><Ctas/><span style={{font:'var(--text-label)',color:'var(--fg-3)'}}>Move your cursor to light up the story</span></div>
 </section>;}
 
-/* 1d — Our approach as an equation: three inputs converge into impact */
+/* 1d - Our approach as an equation: three inputs converge into impact */
 const HA_IN=[['brain','Strategic thinking'],['activity','Behavioral science'],['briefcase','Practical business insights']];
 function HaFormula(){const [rk,setRk]=React.useState(0);const t=useT();const LOOP=10000;const lt=(t+rk)%LOOP;
 const nodeY=[250,365,480],RX=860,RY=365;
@@ -79,5 +79,5 @@ return <section style={{...sec,padding:'72px 96px'}}>
 <div style={{position:'absolute',left:96,right:96,bottom:56,display:'flex',justifyContent:'space-between',alignItems:'flex-end',gap:40}}><p style={{margin:0,maxWidth:600,font:'var(--text-body-lg)',fontSize:17,color:'var(--fg-2)',opacity:ease((lt-4000)/800)*fadeOut}}>{HA_P[1]}</p><Ctas/></div>
 </section>;}
 
-window.HaDeck=HaDeck;window.HOME_ABOUT_VARIANTS=[['1a','Word-by-word reveal',HaReveal,'The about copy lights up word by word; key phrases fill with teal highlights while the parrot card wipes in.'],['1b','3D card deck',HaDeck,'Who we are · Our approach · Our commitment as a 3D deck that auto-flips; click to advance, hover to pause.'],['1c','Cursor spotlight',HaSpot,'A dark, dim layer — your cursor is a spotlight that reveals the lit story and parrot. Drifts on its own when idle.'],['1d','Approach equation',HaFormula,'Strategic thinking + behavioral science + business insights draw lines that converge into “Sustainable growth & measurable impact”.']];
+window.HaDeck=HaDeck;window.HOME_ABOUT_VARIANTS=[['1a','Word-by-word reveal',HaReveal,'The about copy lights up word by word; key phrases fill with teal highlights while the parrot card wipes in.'],['1b','3D card deck',HaDeck,'Who we are · Our approach · Our commitment as a 3D deck that auto-flips; click to advance, hover to pause.'],['1c','Cursor spotlight',HaSpot,'A dark, dim layer - your cursor is a spotlight that reveals the lit story and parrot. Drifts on its own when idle.'],['1d','Approach equation',HaFormula,'Strategic thinking + behavioral science + business insights draw lines that converge into “Sustainable growth & measurable impact”.']];
 })();

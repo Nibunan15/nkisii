@@ -10,11 +10,11 @@ function useT(){const [t,setT]=React.useState(0);React.useEffect(()=>{let id,to,
 function usePtr(){const ref=React.useRef();const [p,setP]=React.useState({x:0,y:0,on:false});const on={onPointerMove:e=>{const r=ref.current.getBoundingClientRect();setP({x:((e.clientX-r.left)/r.width-.5)*2,y:((e.clientY-r.top)/r.height-.5)*2,on:true})},onPointerLeave:()=>setP({x:0,y:0,on:false})};return [ref,p,on];}
 const Photo=({style})=><div style={{position:'relative',background:'var(--surface-2, #1A2A2C)',overflow:'hidden',...style}}><image-slot id="founder-photo" placeholder="Drop Ajith's photo here"></image-slot></div>;
 const QUOTE='“Clarity in thinking creates excellence in execution.”';
-const CREDS=[['award','IIPE, Canada','Design & Facilitation of Experiential Learning'],['badge-check','Life Academy','Certified “GOAL” facilitator'],['graduation-cap','Knowledge Business School','MBA — Finance & Marketing'],['school','PSG College of Technology','Proud alumnus'],['trophy','Tamil Nadu Startup Award 2023','Title Winner']];
+const CREDS=[['award','IIPE, Canada','Design & Facilitation of Experiential Learning'],['badge-check','Life Academy','Certified “GOAL” facilitator'],['graduation-cap','Knowledge Business School','MBA - Finance & Marketing'],['school','PSG College of Technology','Proud alumnus'],['trophy','Tamil Nadu Startup Award 2023','Title Winner']];
 const NameBlock=({size=56})=><div style={{display:'flex',flexDirection:'column',gap:12}}><span style={eb}>About the founder</span><h2 style={{margin:0,font:'var(--text-display)',fontSize:size,lineHeight:1.02,letterSpacing:'var(--ls-display)',color:'var(--fg-1)'}}>Ajith Selvaraju</h2><span style={{font:'var(--text-label)',color:'var(--fg-3)',letterSpacing:'.1em'}}>FOUNDER &amp; CEO</span></div>;
 const Ctas=({onMore,onWork})=><div style={{display:'flex',gap:12,flexWrap:'wrap'}}><Button onClick={onMore}>Read founder's profile</Button><Button variant="secondary" onClick={onWork}>Work with Ajith</Button></div>;
 
-/* 1a — Credentials orbit the portrait in 3D */
+/* 1a - Credentials orbit the portrait in 3D */
 function HfOrbit(){const t=useT();const [ref,p,on]=usePtr();
 return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColumns:'640px minmax(0,1fr)',gap:40,padding:'72px 96px',alignItems:'center'}}>
 <div style={{position:'relative',height:640,perspective:1400}}>
@@ -28,11 +28,11 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 </div></div>
 <div style={{display:'flex',flexDirection:'column',gap:24}}><NameBlock/>
 <blockquote style={{margin:0,padding:'20px 0 0',borderTop:'1px solid var(--border-1)',font:'var(--text-h2)',color:'var(--fg-1)',textWrap:'balance'}}>{QUOTE}</blockquote>
-<p style={{margin:0,font:'var(--text-body-lg)',color:'var(--fg-2)'}}>In 2020 he founded the N’kisi Institute of Training — now N’kisi Global Consulting — and has worked with over 12,000+ individuals through workshops, consulting and capability-building programs across India.</p><Ctas onMore={onMore} onWork={onWork}/></div>
+<p style={{margin:0,font:'var(--text-body-lg)',color:'var(--fg-2)'}}>In 2020 he founded the N’kisi Institute of Training - now N’kisi Global Consulting - and has worked with over 12,000+ individuals through workshops, consulting and capability-building programs across India.</p><Ctas onMore={onMore} onWork={onWork}/></div>
 </section>;}
 
-/* 1b — Journey as rising 3D steps */
-const STEPS=[['school','Alumnus','PSG College of Technology'],['graduation-cap','MBA, Finance & Marketing','Knowledge Business School'],['briefcase','Industry experience','NLC India, Ninjacart, JSW Steels, Innovalus, CII, City Union Bank, Amazon India'],['flag','2020 · Founded','N’kisi Institute of Training'],['trophy','2023 · Title Winner','Tamil Nadu Startup Award'],['sparkles','Today','N’kisi Global Consulting — 12,000+ individuals reached']];
+/* 1b - Journey as rising 3D steps */
+const STEPS=[['school','Alumnus','PSG College of Technology'],['graduation-cap','MBA, Finance & Marketing','Knowledge Business School'],['briefcase','Industry experience','NLC India, Ninjacart, JSW Steels, Innovalus, CII, City Union Bank, Amazon India'],['flag','2020 · Founded','N’kisi Institute of Training'],['trophy','2023 · Title Winner','Tamil Nadu Startup Award'],['sparkles','Today','N’kisi Global Consulting - 12,000+ individuals reached']];
 function HfCube({x,y,w,h,on,n}){const f={position:'absolute',boxSizing:'border-box',border:'1px solid rgba(68,224,226,'+(on?.8:.3)+')',transition:'all .9s cubic-bezier(.2,.8,.2,1)'};
 return <div style={{position:'absolute',left:x,top:y,width:w,height:w,transformStyle:'preserve-3d'}}>
 <div style={{...f,left:0,top:w,width:w,height:h,transformOrigin:'top',transform:'rotateX(90deg)',background:on?'#1E6E70':'#163F41'}}></div>
@@ -60,7 +60,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 <span style={{position:'absolute',right:0,bottom:24,font:'var(--text-label)',color:'var(--fg-3)'}}>Hover a step · each level is a milestone</span></div>
 </section>;}
 
-/* 1c — Layered 3D portrait card + depth quote */
+/* 1c - Layered 3D portrait card + depth quote */
 function HfDepth(){const [ref,p,on]=usePtr();const [k,setK]=React.useState(0);const words=QUOTE.split(' ');
 return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColumns:'420px minmax(0,1fr)',gap:80,padding:'80px 96px',alignItems:'center'}}>
 <div style={{perspective:1200}}>
@@ -77,7 +77,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 <p style={{margin:0,font:'var(--text-body-lg)',color:'var(--fg-2)',maxWidth:620}}>An internationally certified trainer in Design &amp; Facilitation of Experiential Learning (IIPE, Canada) and a certified GOAL facilitator. He founded N’kisi in 2020 to help people and organizations perform at their highest potential.</p>
 <Ctas/></div></section>;}
 
-/* 1d v2 — Credential hand: cards deal out in a 3D arc over the portrait */
+/* 1d v2 - Credential hand: cards deal out in a 3D arc over the portrait */
 const FAN_A=[-34,-17,0,17,34];
 function HfFan({fluid,onMore,onWork}){const fx=fluid?'max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter)))':'96px';const [ref,p,on]=usePtr();const t=useT();const [dealt,setDealt]=React.useState(false);const [a,setA]=React.useState(0);const [hold,setHold]=React.useState(false);const [g,setG]=React.useState({x:50,y:50});
 React.useEffect(()=>{setDealt(false);const id=setTimeout(()=>setDealt(true),350);return()=>clearTimeout(id)},[]);
@@ -113,5 +113,5 @@ style={{position:'absolute',left:245,top:120,width:190,height:250,boxSizing:'bor
 <Ctas/></div>
 </section>;}
 
-window.HfFan=HfFan;window.HOME_FOUNDER_VARIANTS=[['1a','Credential orbit',HfOrbit,'Five credentials orbit the portrait on a tilted 3D ellipse, passing in front of and behind it; the scene tilts with the cursor.'],['1b','Journey steps',HfSteps,'His journey — PSG → MBA → industry → founded 2020 → award 2023 → today — as rising 3D steps. Auto-advances; hover a step.'],['1c','Depth portrait',HfDepth,'A layered 3D portrait card (name plate, award, reach badges at different depths) tilts with the cursor beside a depth-staggered quote.'],['1d','Credential hand',HfFan,'Five credential cards deal out of the portrait into a 3D arc like a hand of cards. The active one lifts with glow and glare and drives the spotlight panel; auto-cycles, hover a card to pick, scene tilts with the cursor.']];
+window.HfFan=HfFan;window.HOME_FOUNDER_VARIANTS=[['1a','Credential orbit',HfOrbit,'Five credentials orbit the portrait on a tilted 3D ellipse, passing in front of and behind it; the scene tilts with the cursor.'],['1b','Journey steps',HfSteps,'His journey - PSG → MBA → industry → founded 2020 → award 2023 → today - as rising 3D steps. Auto-advances; hover a step.'],['1c','Depth portrait',HfDepth,'A layered 3D portrait card (name plate, award, reach badges at different depths) tilts with the cursor beside a depth-staggered quote.'],['1d','Credential hand',HfFan,'Five credential cards deal out of the portrait into a 3D arc like a hand of cards. The active one lifts with glow and glare and drives the spotlight panel; auto-cycles, hover a card to pick, scene tilts with the cursor.']];
 })();

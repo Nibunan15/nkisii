@@ -9,7 +9,7 @@ const eio=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const eback=x=>{x=clamp(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const rnd=(i,k)=>{const v=Math.sin(i*127.1+k*311.7)*43758.5;return v-Math.floor(v)};
 const QUOTE='“Clarity in thinking creates excellence in execution.”';
-const BIO='Internationally certified trainer in Design & Facilitation of Experiential Learning (IIPE, Canada), certified “GOAL” facilitator and Tamil Nadu Startup Award 2023 title winner — he has trained 12,000+ individuals.';
+const BIO='Internationally certified trainer in Design & Facilitation of Experiential Learning (IIPE, Canada), certified “GOAL” facilitator and Tamil Nadu Startup Award 2023 title winner - he has trained 12,000+ individuals.';
 const CRED=['IIPE, Canada','GOAL facilitator','MBA · KBS','PSG Tech alumnus','TN Startup Award 2023'];
 const NAME='Ajith Selvaraju';
 function useT(){const [t,setT]=React.useState(0);React.useEffect(()=>{let id,to,dead=false;const t0=performance.now();const step=()=>{if(dead)return;setT(performance.now()-t0);let done=false;id=requestAnimationFrame(()=>{done=true;clearTimeout(to);step()});to=setTimeout(()=>{if(!done){cancelAnimationFrame(id);step()}},60)};step();return()=>{dead=true;cancelAnimationFrame(id);clearTimeout(to)}},[]);return t;}
@@ -31,7 +31,7 @@ function Copy({lt,s,nameFx}){return <div style={{position:'absolute',left:690,to
 const NameLetters=({lt,s,fx})=><h2 aria-label={NAME} style={{margin:0,font:'var(--text-display)',fontSize:64,lineHeight:1,letterSpacing:'var(--ls-display)',color:'var(--fg-1)',display:'flex',flexWrap:'wrap',perspective:600}}>{NAME.split('').map((c,i)=><span key={i} aria-hidden="true" style={{display:'inline-block',whiteSpace:'pre',...fx(eo((lt-s-i*45)/700),i)}}>{c}</span>)}</h2>;
 const PX=150,PY=120,PW=440,PH=560;
 
-/* 4a — Spotlight: dark stage, a beam searches, finds him, the frame turns to face you */
+/* 4a - Spotlight: dark stage, a beam searches, finds him, the frame turns to face you */
 function F4Spot(){const [lt,replay]=useIntro();const [m,ph]=usePtr();const find=eio((lt-300)/1700);const bx=-260+find*(PX+PW/2+260)+Math.sin(lt/700)*40*(1-find);const lit=eo((lt-1700)/900);const turn=eo((lt-1500)/1600);
 return <section {...ph} style={{...sec,background:'#040909'}}>
 <div style={{position:'absolute',left:bx-360,top:-120,width:720,height:980,background:'conic-gradient(from 168deg at 50% 0%,transparent 0deg,rgba(186,244,244,.10) 10deg,rgba(186,244,244,.16) 12deg,rgba(186,244,244,.10) 14deg,transparent 24deg)',pointerEvents:'none',zIndex:5}}></div>
@@ -46,7 +46,7 @@ return <section {...ph} style={{...sec,background:'#040909'}}>
 <Copy lt={lt} s={1900} nameFx={<NameLetters lt={lt} s={2000} fx={(e)=>({opacity:e,transform:`translateY(${(1-e)*40}px)`,filter:`blur(${(1-e)*6}px)`,textShadow:`0 0 ${(1-e)*30}px rgba(186,244,244,.8)`})}/>}/>
 <Replay on={replay}/></section>;}
 
-/* 4b — Aperture: a 3D camera iris opens on the portrait; name letters drop in on X */
+/* 4b - Aperture: a 3D camera iris opens on the portrait; name letters drop in on X */
 const BL=8;
 function F4Iris(){const [lt,replay]=useIntro();const [m,ph]=usePtr();const op=eio((lt-500)/1500);const push=eo((lt-300)/2600);const ring=eo(lt/700);
 const R=Math.hypot(PW,PH)*.75;
@@ -61,7 +61,7 @@ return <section {...ph} style={{...sec,perspective:1300}}>
 <Copy lt={lt} s={1500} nameFx={<NameLetters lt={lt} s={1600} fx={(e,i)=>({opacity:clamp(e*1.5),transformOrigin:'50% 0',transform:`rotateX(${(1-e)*-100}deg) translateZ(${(1-e)*40}px)`,color:i<5?'var(--teal-400)':undefined})}/>}/>
 <Replay on={replay}/></section>;}
 
-/* 4c — Shard assembly: the portrait is rebuilt from 3D shards, then a light sweep seals it */
+/* 4c - Shard assembly: the portrait is rebuilt from 3D shards, then a light sweep seals it */
 const SC=5,SR=6;
 const SHARDS=Array.from({length:SC*SR},(_,i)=>({c:i%SC,r:Math.floor(i/SC),x:(rnd(i,1)-.5)*1100,y:(rnd(i,2)-.5)*800,z:400+rnd(i,3)*900,rx:(rnd(i,4)-.5)*360,ry:(rnd(i,5)-.5)*360,d:rnd(i,6)*700}));
 function F4Shards(){const [lt,replay]=useIntro();const [m,ph]=usePtr();const sw=clamp((lt-2500)/1100);const done=eo((lt-2300)/600);const cw=PW/SC,ch=PH/SR;
@@ -76,7 +76,7 @@ return <section {...ph} style={{...sec,background:'radial-gradient(ellipse 40% 6
 <Copy lt={lt} s={2200} nameFx={<h2 style={{margin:0,font:'var(--text-display)',fontSize:64,lineHeight:1,letterSpacing:'var(--ls-display)',display:'flex',flexDirection:'column'}}>{NAME.split(' ').map((w,i)=>{const e=eo((lt-2300-i*200)/900);return <span key={w} style={{overflow:'hidden',display:'block',paddingBottom:'.05em'}}><span style={{display:'block',color:i?'var(--fg-1)':'var(--teal-400)',transform:`translateY(${(1-e)*105}%)`}}>{w}</span></span>})}</h2>}/>
 <Replay on={replay}/></section>;}
 
-/* 4d — Film reel: a 3D film strip rolls past his credentials and stops on the portrait */
+/* 4d - Film reel: a 3D film strip rolls past his credentials and stops on the portrait */
 const FR=['Experiential Learning','GOAL facilitator','MBA · Finance & Marketing','PSG Tech alumnus','TN Startup Award 2023'];
 function F4Reel(){const [lt,replay]=useIntro();const [m,ph]=usePtr();const FW=300,FH=380,GAP=36,STEP=FW+GAP;const roll=eio((lt-200)/2600);const n=FR.length;const x=-(1-roll)*n*STEP;const grow=eo((lt-2700)/900);const flick=lt<2800?(Math.sin(lt/23)>.6?.12:0):0;
 return <section {...ph} style={{...sec,perspective:1200}}>
@@ -90,5 +90,5 @@ return <section {...ph} style={{...sec,perspective:1200}}>
 <Copy lt={lt} s={2700} nameFx={<NameLetters lt={lt} s={2800} fx={(e)=>({opacity:e,transform:`translateX(${(1-e)*-30}px) skewX(${(1-e)*-20}deg)`})}/>}/>
 <Replay on={replay}/></section>;}
 
-window.FOUNDER_CINEMATIC_VARIANTS=[['4a','Spotlight',F4Spot,'Dark stage — a spotlight beam searches and finds him; the portrait turns in 3D to face you as colour floods in, credentials pop forward and the name glows into focus.'],['4b','Aperture',F4Iris,'A 3D camera iris opens on the portrait with a push-in and REC viewfinder; name letters flip down into place.'],['4c','Shard assembly',F4Shards,'The portrait rebuilds from 30 shards flying in from 3D space, a light sweep seals it, and “12,000+ trained” slides out in depth.'],['4d','Film reel',F4Reel,'A 35mm film strip rolls past his credentials and stops on the portrait frame, which expands into the final layout.']];
+window.FOUNDER_CINEMATIC_VARIANTS=[['4a','Spotlight',F4Spot,'Dark stage - a spotlight beam searches and finds him; the portrait turns in 3D to face you as colour floods in, credentials pop forward and the name glows into focus.'],['4b','Aperture',F4Iris,'A 3D camera iris opens on the portrait with a push-in and REC viewfinder; name letters flip down into place.'],['4c','Shard assembly',F4Shards,'The portrait rebuilds from 30 shards flying in from 3D space, a light sweep seals it, and “12,000+ trained” slides out in depth.'],['4d','Film reel',F4Reel,'A 35mm film strip rolls past his credentials and stops on the portrait frame, which expands into the final layout.']];
 })();

@@ -1,4 +1,4 @@
-/* Work page — "Our work" hero iterations E–H. Needs gsap + ScrollTrigger. */
+/* Work page - "Our work" hero iterations E-H. Needs gsap + ScrollTrigger. */
 (()=>{
 const U='https://nkisi.in/wp-content/uploads/elementor/thumbs/';
 const IMG=[U+'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg',U+'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg',U+'0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp',U+'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg',U+'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg',U+'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
@@ -9,7 +9,7 @@ const ctas='<div class="ctas"><a class="btn p" href="#">View all projects ↓</a
 const chars=t=>t.split(' ').map(w=>`<span class="wd">${[...w].map(c=>`<span class="ch">${c}</span>`).join('')}</span>`).join(' ');
 const swapCap=(els,vals)=>gsap.timeline().to(els,{opacity:0,y:-8,duration:.18,stagger:.03}).add(()=>els.forEach((e,j)=>e.textContent=vals[j])).to(els,{opacity:1,y:0,duration:.4,stagger:.05,ease:'power3.out'});
 
-/* E — Aperture: pinned; a lens opens on scroll, then programme photos cycle inside it */
+/* E - Aperture: pinned; a lens opens on scroll, then programme photos cycle inside it */
 function E(el){el.innerHTML=`<div class="pin"><div class="ap">${P.map((p,i)=>`<img src="${im(i)}" alt="" data-i="${i}">`).join('')}<i class="sh"></i></div><i class="ring"></i><div class="hl"><span class="eb">Our work</span><h1 class="h1"><span class="t1">${chars('Every project,')}</span><span class="t2">${chars('seen up close')}</span></h1></div><div class="cap"><span class="mono k">${P[0][2]} · ${P[0][3]}</span><b class="nm">${P[0][0]}</b><span class="ds">${P[0][1]}</span></div><div class="ix"><b class="n">01</b><span>/ ${nn(N-1)}</span></div><div class="ft"><p class="lead">${LEAD}</p>${ctas}</div><span class="mono cue">Scroll to open ↓</span></div>`;
 const imgs=$$('.ap img',el),k=$('.cap .k',el),nm=$('.cap .nm',el),ds=$('.cap .ds',el),n=$('.ix .n',el);let cur=0;
 gsap.set(imgs,{opacity:i=>i?0:1,scale:1.25});gsap.set($('.ap',el),{clipPath:'circle(7% at 50% 50%)'});gsap.set($$('.cap,.ix,.ft',el),{opacity:0,y:20});
@@ -20,7 +20,7 @@ tl.to($('.ap',el),{clipPath:'circle(75% at 50% 50%)',duration:1.2,ease:'power2.i
 imgs.forEach((m,i)=>{if(!i)return;tl.to(m,{opacity:1,duration:.5},1.3+i-.2).fromTo(m,{scale:1.25},{scale:1,duration:1.2},1.3+i-.2)});
 tl.to({},{duration:.4})}
 
-/* F — 3D ring: pinned; programme photos ride a rotating cylinder, front card is featured */
+/* F - 3D ring: pinned; programme photos ride a rotating cylinder, front card is featured */
 function F(el){const M=8;el.innerHTML=`<div class="pin"><div class="l"><span class="eb">Our work</span><h1 class="h1">${chars('Around the')}<br><span class="acc">${chars('room')}</span></h1><p class="lead">${LEAD}</p>${ctas}<div class="cap"><span class="mono k">${P[0][2]}</span><b class="nm">${P[0][0]}</b><span class="ds">${P[0][1]}</span></div></div><div class="sc"><div class="cyl">${Array.from({length:M},(_,i)=>`<div class="cd" data-i="${i%N}"><img src="${im(i)}" alt=""><span class="mono">${nn(i%N)} · ${P[i%N][2]}</span></div>`).join('')}</div><i class="flr"></i></div></div>`;
 const cyl=$('.cyl',el),cds=$$('.cd',el),k=$('.cap .k',el),nm=$('.cap .nm',el),ds=$('.cap .ds',el);let R=0,cur=-1,rot={v:0};
 const lay=()=>{R=Math.round(cds[0].offsetWidth/2/Math.tan(Math.PI/M))+40;cds.forEach((c,i)=>gsap.set(c,{rotationY:i*360/M,z:R,transformOrigin:`50% 50% ${-R}px`,x:0}));gsap.set(cyl,{z:-R})};lay();addEventListener('resize',lay);
@@ -29,7 +29,7 @@ gsap.to(rot,{v:-360*(M-1)/M,ease:'none',onUpdate:upd,scrollTrigger:{trigger:el,s
 const it=gsap.timeline({scrollTrigger:{trigger:el,start:'top 70%'}});it.from($$('.h1 .ch',el),{yPercent:115,duration:.9,stagger:.03,ease:'expo.out'}).from($$('.lead,.ctas,.cap',el),{opacity:0,y:16,stagger:.1,duration:.6},.4).from(cds,{opacity:0,y:120,rotationX:-60,stagger:.06,duration:1,ease:'expo.out'},.2);
 const sc=$('.sc',el),tx=gsap.quickTo(sc,'rotationX',{duration:.9,ease:'power3'}),tz=gsap.quickTo(sc,'rotationZ',{duration:.9,ease:'power3'});el.addEventListener('pointermove',e=>{tx(-(e.clientY/innerHeight-.5)*14);tz((e.clientX/innerWidth-.5)*-4)})}
 
-/* G — Split-flap board: a departures-style board flips through programmes */
+/* G - Split-flap board: a departures-style board flips through programmes */
 function G(el){const W1=28,W2=30,W3=12,pad=(s,w)=>(s.toUpperCase()+' '.repeat(w)).slice(0,w);
 const row=(lab,w,c)=>`<div class="br"><span class="mono">${lab}</span><div class="cells${c?' '+c:''}">${Array.from({length:w},()=>'<span class="cl"><b> </b></span>').join('')}</div></div>`;
 el.innerHTML=`<div class="wrap"><div class="l"><span class="eb">Our work</span><h1 class="h1">${chars('Now arriving:')}<br><span class="acc">${chars('our programmes')}</span></h1><p class="lead">${LEAD}</p>${ctas}</div><div class="board"><div class="bt"><span class="mono">N’KISI · PROGRAMME BOARD</span><span class="mono clk">01 / ${nn(N-1)}</span></div>${row('Client',W1)}${row('Programme',W2,'sm')}<div class="b2">${row('Sector',W3,'acc')}${row('City',W3)}</div><div class="bp">${P.map(()=>'<i><b></b></i>').join('')}</div></div></div>`;
@@ -41,7 +41,7 @@ $('.board',el).addEventListener('click',()=>{clearInterval(timer);show((i+1)%N);
 const it=gsap.timeline({scrollTrigger:{trigger:el,start:'top 70%'}});it.from($$('.h1 .ch',el),{yPercent:115,duration:.9,stagger:.025,ease:'expo.out'}).from($$('.lead,.ctas',el),{opacity:0,y:16,stagger:.1,duration:.6},.4).from($('.board',el),{rotationX:-70,transformOrigin:'50% 0',opacity:0,duration:1.2,ease:'expo.out'},.1).from($$('.br',el),{opacity:0,x:-20,stagger:.08,duration:.5},.5);
 const bd=$('.board',el),rx=gsap.quickTo(bd,'rotationX',{duration:.8,ease:'power3'}),ry=gsap.quickTo(bd,'rotationY',{duration:.8,ease:'power3'});bd.addEventListener('pointermove',e=>{const r=bd.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*10);rx(-((e.clientY-r.top)/r.height-.5)*8)});bd.addEventListener('pointerleave',()=>{rx(0);ry(0)})}
 
-/* H — Zoom-out grid: starts on one full-bleed photo, scroll pulls back to reveal the whole body of work */
+/* H - Zoom-out grid: starts on one full-bleed photo, scroll pulls back to reveal the whole body of work */
 function H(el){const T=15,C=7;el.innerHTML=`<div class="pin"><div class="gr">${Array.from({length:T},(_,i)=>`<div class="tl${i===C?' c':''}"><img src="${im(i)}" alt=""><span class="mono">${P[i%N][0]}</span></div>`).join('')}</div><i class="scr"></i><div class="hl"><span class="eb">Our work</span><h1 class="h1">${chars('One moment.')}<br><span class="acc">${chars('Hundreds more.')}</span></h1></div><div class="ft"><p class="lead">${LEAD}</p>${ctas}</div><span class="mono cue">Scroll to pull back ↓</span></div>`;
 const gr=$('.gr',el),c=$('.tl.c',el),others=$$('.tl:not(.c)',el);
 const sc=()=>{const r=c.getBoundingClientRect(),g=gr.getBoundingClientRect();return Math.max(innerWidth/c.offsetWidth,innerHeight/c.offsetHeight)*1.02};

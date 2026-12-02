@@ -2,8 +2,8 @@ const {Button}=window.NKisiDesignSystem_ca5d07;
 const E='cubic-bezier(.2,.8,.2,1)';
 const LOGO='https://nkisi.in/wp-content/uploads/2024/07/NKISI_Trans-WhiteText-1024x1024.png';
 const T={lead:'Inspired by intelligence, adaptability, and communication excellence, N’kisi represents the power of transformation through thinking, strategy, and human potential.',
-p1:<>N’kisi is a grey parrot believed to exhibit advanced English-speaking abilities and other cognitive skills. He reportedly had a vocabulary of around 950 words, which he used in context—often forming complete sentences. He also approximated verb forms to maintain correct tense (such as saying <em style={{color:'var(--teal-300)'}}>flied</em> when unaware of the past tense <em style={{color:'var(--teal-300)'}}>flew</em>) and did not rely solely on memorized phrases to express his thoughts.</>,
-p2:'N’kisi was also said to recognize photographic images, name objects (within his vocabulary) depicted in photos, and invent new terms for unfamiliar items by combining known words. However, there is ongoing debate over whether parrots are truly capable of using language meaningfully or merely mimic human speech. Some scientific studies—most notably those conducted over a 30-year period by Irene Pepperberg with a grey parrot named Alex—have suggested that parrots can use words purposefully in linguistic tasks. These findings have been featured in numerous media reports and continue to fuel interest in avian intelligence.'};
+p1:<>N’kisi is a grey parrot believed to exhibit advanced English-speaking abilities and other cognitive skills. He reportedly had a vocabulary of around 950 words, which he used in context-often forming complete sentences. He also approximated verb forms to maintain correct tense (such as saying <em style={{color:'var(--teal-300)'}}>flied</em> when unaware of the past tense <em style={{color:'var(--teal-300)'}}>flew</em>) and did not rely solely on memorized phrases to express his thoughts.</>,
+p2:'N’kisi was also said to recognize photographic images, name objects (within his vocabulary) depicted in photos, and invent new terms for unfamiliar items by combining known words. However, there is ongoing debate over whether parrots are truly capable of using language meaningfully or merely mimic human speech. Some scientific studies-most notably those conducted over a 30-year period by Irene Pepperberg with a grey parrot named Alex-have suggested that parrots can use words purposefully in linguistic tasks. These findings have been featured in numerous media reports and continue to fuel interest in avian intelligence.'};
 const FACTS=[['950','Words used in context'],['“Flied”','Grammar of his own'],['Photos','Named what he saw'],['30 yrs','Of parrot research']];
 const wrapA={maxWidth:1200,margin:'0 auto',padding:'120px 24px',boxSizing:'border-box',position:'relative'};
 const eb={font:'var(--text-eyebrow)',letterSpacing:'var(--ls-eyebrow)',textTransform:'uppercase',color:'var(--fg-accent)'};
@@ -23,7 +23,7 @@ const Intro=({on,center})=><div style={{display:'flex',flexDirection:'column',ga
 const Grid=()=><div style={{position:'absolute',inset:0,backgroundImage:'linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px)',backgroundSize:'64px 64px',maskImage:'radial-gradient(ellipse at 50% 50%,#000,transparent 70%)',WebkitMaskImage:'radial-gradient(ellipse at 50% 50%,#000,transparent 70%)',pointerEvents:'none'}}></div>;
 const Sec=({children,bg})=><section style={{position:'relative',overflow:'hidden',background:bg||'var(--ink-950)'}}>{children}</section>;
 
-/* A — Orbit: logo floats in 3D with facet shards orbiting on a tilted ring */
+/* A - Orbit: logo floats in 3D with facet shards orbiting on a tilted ring */
 function AboutOrbit(){const [ref,on]=useInView();const [sref,t,h]=useTilt();const [more,setMore]=React.useState(false);
 const shards=[0,45,90,135,180,225,270,315].map((a,i)=>({a,s:[26,16,34,14,22,30,18,12][i],cp:['polygon(50% 0,100% 100%,0 80%)','polygon(0 0,100% 30%,40% 100%)','polygon(20% 0,100% 60%,0 100%)','polygon(50% 0,100% 100%,0 100%)'][i%4],o:[.9,.55,.75,.45,.8,.6,.5,.7][i]}));
 return <Sec><Grid/><div ref={ref} style={{...wrapA,display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,440px),1fr))',gap:64,alignItems:'center'}}>
@@ -47,7 +47,7 @@ return <Sec><Grid/><div ref={ref} style={{...wrapA,display:'grid',gridTemplateCo
 <div style={{display:'flex',gap:20,alignItems:'center',flexWrap:'wrap',paddingTop:16,borderTop:'1px solid var(--border-1)'}}><button onClick={()=>setMore(!more)} style={{background:'none',border:0,padding:0,cursor:'pointer',display:'inline-flex',alignItems:'center',gap:8,color:'var(--fg-1)',font:'var(--text-label)'}}><span style={{width:22,height:22,display:'inline-flex',alignItems:'center',justifyContent:'center',background:'var(--accent-subtle)',color:'var(--teal-400)',fontSize:16,transition:'transform .3s',transform:more?'rotate(45deg)':'none'}}>+</span>{more?'Show less':'Read the full story'}</button><More/></div>
 </div></div></div></Sec>;}
 
-/* B — Flip: a large 3D card; logo on the front, the story on the back */
+/* B - Flip: a large 3D card; logo on the front, the story on the back */
 function AboutFlip(){const [ref,on]=useInView();const [flip,setFlip]=React.useState(false);const [sref,t,h]=useTilt();
 return <Sec><Grid/><div ref={ref} style={{...wrapA,display:'flex',flexDirection:'column',alignItems:'center',gap:56}}>
 <Intro on={on} center/>
@@ -55,13 +55,13 @@ return <Sec><Grid/><div ref={ref} style={{...wrapA,display:'flex',flexDirection:
 <div data-anim="1" style={{position:'relative',width:'100%',height:'100%',transformStyle:'preserve-3d',transform:`rotateY(${flip?180:0}deg) rotateX(${(-t.y*8).toFixed(2)}deg) rotateY(${(t.x*10).toFixed(2)}deg)`,transition:'transform 1.1s '+E,animation:an(on,'abFlipIn',1.4,.4)}}>
 <div style={{position:'absolute',inset:0,backfaceVisibility:'hidden',WebkitBackfaceVisibility:'hidden',background:'radial-gradient(circle at 30% 40%,rgba(68,224,226,.18),rgba(68,224,226,0) 55%),var(--ink-800)',border:'1px solid rgba(68,224,226,.35)',clipPath:'var(--clip-chamfer-lg)',display:'grid',gridTemplateColumns:'1fr 1fr',alignItems:'center',padding:48,gap:40,boxSizing:'border-box'}}>
 <div style={{transform:'translateZ(60px)',display:'flex',justifyContent:'center'}}><img data-anim="1" src={LOGO} alt="N'kisi" style={{width:'100%',maxWidth:300,animation:'abBob 6s ease-in-out infinite',filter:'drop-shadow(0 20px 30px rgba(0,0,0,.5))'}}/></div>
-<div style={{display:'flex',flexDirection:'column',gap:16}}><span style={eb}>Inspiration behind our logo</span><div style={{font:'var(--text-h1)',fontSize:40,color:'var(--fg-1)'}}>African grey parrot</div><p style={{margin:0,color:'var(--fg-3)'}}>A parrot with a vocabulary of around 950 words — and the reason our mark looks the way it does.</p><div><Button onClick={()=>setFlip(true)}>Turn the card ⟳</Button></div></div></div>
+<div style={{display:'flex',flexDirection:'column',gap:16}}><span style={eb}>Inspiration behind our logo</span><div style={{font:'var(--text-h1)',fontSize:40,color:'var(--fg-1)'}}>African grey parrot</div><p style={{margin:0,color:'var(--fg-3)'}}>A parrot with a vocabulary of around 950 words - and the reason our mark looks the way it does.</p><div><Button onClick={()=>setFlip(true)}>Turn the card ⟳</Button></div></div></div>
 <div style={{position:'absolute',inset:0,transform:'rotateY(180deg)',backfaceVisibility:'hidden',WebkitBackfaceVisibility:'hidden',background:'var(--ink-900)',border:'1px solid var(--border-2)',clipPath:'var(--clip-chamfer-lg)',padding:'40px 48px',boxSizing:'border-box',display:'flex',flexDirection:'column',gap:14,overflow:'auto'}}>
 <span style={eb}>The story</span><p style={{margin:0,color:'var(--fg-2)',lineHeight:1.65}}>{T.p1}</p><p style={{margin:0,color:'var(--fg-3)',lineHeight:1.6,fontSize:14}}>{T.p2}</p>
 <div style={{display:'flex',gap:20,alignItems:'center',marginTop:'auto'}}><Button variant="secondary" size="sm" onClick={()=>setFlip(false)}>← Back to logo</Button><More/></div></div>
 </div></div></div></Sec>;}
 
-/* C — Exploded layers: logo split into stacked glass planes that separate in depth on hover/scroll */
+/* C - Exploded layers: logo split into stacked glass planes that separate in depth on hover/scroll */
 function AboutLayers(){const [ref,on]=useInView();const [sref,t,h]=useTilt();const [hov,setHov]=React.useState(false);
 const L=[{z:-120,o:.25,c:'rgba(68,224,226,.12)'},{z:-60,o:.45,c:'rgba(68,224,226,.08)'},{z:0,o:1,c:'transparent'}];
 return <Sec bg="linear-gradient(180deg,var(--ink-950),var(--ink-900))"><div ref={ref} style={{...wrapA,display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,440px),1fr))',gap:64,alignItems:'center'}}>
@@ -76,9 +76,9 @@ return <Sec bg="linear-gradient(180deg,var(--ink-950),var(--ink-900))"><div ref=
 <div style={{display:'grid',gridTemplateColumns:'repeat(2,minmax(0,1fr))',gap:12,perspective:900}}>{FACTS.map(([n,l],i)=><div key={n} data-anim="1" style={{background:'var(--ink-800)',border:'1px solid var(--border-1)',padding:'18px 18px',animation:an(on,'abTile',.9,.6+i*.12),transformOrigin:'top'}}><div style={{font:'600 28px/1 var(--font-display)',color:i===0?'var(--teal-400)':'var(--fg-1)'}}>{n}</div><div style={{fontSize:13,color:'var(--fg-3)',marginTop:6}}>{l}</div></div>)}</div>
 <More/></div></div></Sec>;}
 
-/* D — Carousel: fact panels revolve around the logo on a 3D ring */
+/* D - Carousel: fact panels revolve around the logo on a 3D ring */
 function AboutCarousel(){const [ref,on]=useInView();const [i,setI]=React.useState(0);const [pause,setPause]=React.useState(false);
-const P=[['950','words','He used his vocabulary in context — often forming complete sentences.'],['“Flied”','grammar','He approximated verb forms when he didn’t know the past tense “flew”.'],['Photos','recognition','He named objects within his vocabulary that he saw in photographs.'],['New','words','He invented terms for unfamiliar things by combining words he knew.'],['30 yrs','research','Irene Pepperberg’s studies with a parrot named Alex suggested purposeful word use.']];
+const P=[['950','words','He used his vocabulary in context - often forming complete sentences.'],['“Flied”','grammar','He approximated verb forms when he didn’t know the past tense “flew”.'],['Photos','recognition','He named objects within his vocabulary that he saw in photographs.'],['New','words','He invented terms for unfamiliar things by combining words he knew.'],['30 yrs','research','Irene Pepperberg’s studies with a parrot named Alex suggested purposeful word use.']];
 React.useEffect(()=>{if(pause)return;const t=setInterval(()=>setI(x=>x+1),3200);return()=>clearInterval(t)},[pause]);
 const n=P.length,step=360/n,cur=((i%n)+n)%n;
 return <Sec><Grid/><div ref={ref} style={{...wrapA,display:'flex',flexDirection:'column',alignItems:'center',gap:40}}>
@@ -92,7 +92,7 @@ return <Sec><Grid/><div ref={ref} style={{...wrapA,display:'flex',flexDirection:
 <div style={{maxWidth:760,textAlign:'center',display:'flex',flexDirection:'column',gap:14,alignItems:'center'}}><span style={eb}>Inspiration behind our logo · African grey parrot</span><p style={{margin:0,color:'var(--fg-3)',lineHeight:1.65}}>{T.p2}</p><More/></div>
 </div></Sec>;}
 
-/* E — Vocabulary sphere: a 3D globe of words revolves through the mark — a nod to N’kisi’s ~950-word vocabulary. */
+/* E - Vocabulary sphere: a 3D globe of words revolves through the mark - a nod to N’kisi’s ~950-word vocabulary. */
 const VOCAB=['Think','Adapt','Lead','Learn','Speak','Listen','Grow','Shape','Team','Trust','Clarity','Strategy','Purpose','Skill','Change','Excel','Focus','Vision','Courage','Voice','Connect','Execute','Curious','Manifest','People','Business','Insight','Behavior','Culture','Impact','Mindset','Craft','Discover','Inspire','Perform','Transform','Words','Meaning','Context','Potential'];
 function AboutSphere(){const [ref,on]=useInView();const box=React.useRef(null);const [,force]=React.useState(0);const [hot,setHot]=React.useState(-1);const [count,setCount]=React.useState(0);
 const S=React.useRef({rx:-.25,ry:0,vx:0,vy:.25,tx:0,ty:.25,drag:null,last:0});
@@ -119,10 +119,10 @@ return <Sec bg="radial-gradient(ellipse at 50% 46%,rgba(21,130,141,.25),transpar
 <div style={{position:'absolute',left:0,right:0,bottom:6,display:'flex',justifyContent:'center'}}><span style={{font:'var(--text-code)',fontSize:12,color:'var(--fg-3)'}}>Move to steer · drag to spin · hover a word</span></div>
 </div>
 <div style={{width:'100%',display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,300px),1fr))',gap:1,background:'var(--border-1)',border:'1px solid var(--border-1)'}}>
-<div style={{background:'var(--ink-900)',padding:'32px 28px',display:'flex',flexDirection:'column',gap:10}}><span style={eb}>Inspiration behind our logo</span><div style={{font:'600 72px/1 var(--font-display)',color:'var(--teal-400)',fontVariantNumeric:'tabular-nums'}}>{count}</div><div style={{color:'var(--fg-2)'}}>words in the vocabulary of N’kisi, an African grey parrot — used in context, often as full sentences.</div></div>
+<div style={{background:'var(--ink-900)',padding:'32px 28px',display:'flex',flexDirection:'column',gap:10}}><span style={eb}>Inspiration behind our logo</span><div style={{font:'600 72px/1 var(--font-display)',color:'var(--teal-400)',fontVariantNumeric:'tabular-nums'}}>{count}</div><div style={{color:'var(--fg-2)'}}>words in the vocabulary of N’kisi, an African grey parrot - used in context, often as full sentences.</div></div>
 <div style={{background:'var(--ink-900)',padding:'32px 28px',display:'flex',flexDirection:'column',gap:12}}><span style={eb}>African grey parrot</span><p style={{margin:0,color:'var(--fg-2)',lineHeight:1.65,fontSize:15}}>{T.p1}</p></div>
 <div style={{background:'var(--ink-900)',padding:'32px 28px',display:'flex',flexDirection:'column',gap:12}}><span style={eb}>Beyond mimicry</span><p style={{margin:0,color:'var(--fg-3)',lineHeight:1.6,fontSize:14}}>{T.p2}</p><More/></div>
 </div></div></Sec>;}
 
-const ABOUT_VARIANTS=[['1a','Orbit',AboutOrbit,'Logo floats in 3D; facet shards orbit on a tilted ring. Mouse tilts the stage.'],['1b','Flip card',AboutFlip,'Large 3D card — logo on the front, story on the back. Click “Turn the card”.'],['1c','Exploded layers',AboutLayers,'Logo split into glass depth planes that separate on hover.'],['1d','3D carousel',AboutCarousel,'Fact panels revolve around the logo. Auto-plays; hover pauses; click a panel.'],['1e','Vocabulary sphere',AboutSphere,'A 3D globe of words revolves through the mark. Move to steer, drag to spin, hover a word.']];
+const ABOUT_VARIANTS=[['1a','Orbit',AboutOrbit,'Logo floats in 3D; facet shards orbit on a tilted ring. Mouse tilts the stage.'],['1b','Flip card',AboutFlip,'Large 3D card - logo on the front, story on the back. Click “Turn the card”.'],['1c','Exploded layers',AboutLayers,'Logo split into glass depth planes that separate on hover.'],['1d','3D carousel',AboutCarousel,'Fact panels revolve around the logo. Auto-plays; hover pauses; click a panel.'],['1e','Vocabulary sphere',AboutSphere,'A 3D globe of words revolves through the mark. Move to steer, drag to spin, hover a word.']];
 Object.assign(window,{ABOUT_VARIANTS});

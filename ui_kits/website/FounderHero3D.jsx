@@ -38,7 +38,7 @@ return <section ref={r} style={{position:'relative',width:FH_W,height:FH_H,overf
 </section>;}
 const fhGlow=(x,y,s)=><div style={{position:'absolute',left:x,top:y,width:s,height:s,marginLeft:-s/2,marginTop:-s/2,borderRadius:'50%',background:'radial-gradient(closest-side,rgba(68,224,226,.18),transparent 72%)',pointerEvents:'none'}}></div>;
 
-/* 2a — Portrait monolith v2: extruded slab, cursor glare, orbit, 3D award coin, floating chips */
+/* 2a - Portrait monolith v2: extruded slab, cursor glare, orbit, 3D award coin, floating chips */
 const FH_CHIPS=[['01','IIPE, Canada','Experiential Learning',-262,-120,130,0],['02','Life Academy','Certified GOAL facilitator',236,-190,80,1.4],['03','Knowledge Business School','MBA · Finance & Marketing',250,110,160,2.6],['04','PSG Tech','Alumnus',-236,196,100,3.8]];
 function FhMonolith(){const root=React.useRef(),stage=React.useRef(),glare=React.useRef(),edge=React.useRef(),chips=React.useRef([]),coin=React.useRef(),orbit=React.useRef();const p=fhPointer(root);
 fhLoop(t=>{const q=p.current;fhEase(q);const ry=q.x*22+Math.sin(t/3400)*7-10,rx=-q.y*12+Math.sin(t/2600)*3;
@@ -76,7 +76,7 @@ return <FhSection r={root}>
 </div></div>
 </FhSection>;}
 
-/* 2b — Career helix: organisations & credentials spiral around a vertical axis */
+/* 2b - Career helix: organisations & credentials spiral around a vertical axis */
 const FH_HELIX=['NLC India Ltd.','IIPE, Canada','Ninjacart','JSW Steels','Life Academy','Innovalus Technologies','CII','MBA · KBS','City Union Bank','PSG Tech','Amazon India','TN Startup Award 2023'];
 function FhHelix(){const root=React.useRef(),stage=React.useRef(),items=React.useRef([]);const p=fhPointer(root);const R=250,STEP=44,A=50;
 fhLoop(t=>{const q=p.current;fhEase(q);const rot=t/90+q.x*40;if(stage.current)stage.current.style.transform=`rotateX(${-8-q.y*10}deg) rotateY(${rot}deg)`;
@@ -94,7 +94,7 @@ return <FhSection r={root}>
 <span style={{position:'absolute',right:96,bottom:32,font:'var(--text-label)',color:'var(--fg-3)'}}>Move the cursor to spin the helix</span>
 </FhSection>;}
 
-/* 2c — Depth tunnel: quote words and milestones fly toward the viewer */
+/* 2c - Depth tunnel: quote words and milestones fly toward the viewer */
 const FH_TUNNEL=['Clarity','in thinking','creates','excellence','in execution.','12,000+ individuals','Amazon India','JSW Steels','Experiential Learning','GOAL facilitator','TN Startup Award','Ninjacart','NLC India'];
 function FhTunnel(){const root=React.useRef(),view=React.useRef(),items=React.useRef([]);const p=fhPointer(root);const D=2200,GAP=D/FH_TUNNEL.length;
 fhLoop(t=>{const q=p.current;fhEase(q);if(view.current)view.current.style.perspectiveOrigin=`${50+q.x*18}% ${50+q.y*14}%`;
@@ -109,7 +109,7 @@ return <FhSection r={root} style={{alignItems:'flex-end',paddingBottom:72}}>
 <FhCopy max={480} quote={false} size={72}/>
 </FhSection>;}
 
-/* 2d — Profile cube: four faces turn — photo, quote, award, reach */
+/* 2d - Profile cube: four faces turn - photo, quote, award, reach */
 function FhCube(){const root=React.useRef(),tilt=React.useRef();const p=fhPointer(root);const [f,setF]=React.useState(0);const S=360,H=S/2;
 React.useEffect(()=>{const id=setInterval(()=>setF(v=>v+1),3600);return()=>clearInterval(id)},[]);
 fhLoop(t=>{const q=p.current;fhEase(q);if(tilt.current)tilt.current.style.transform=`rotateX(${-10-q.y*14}deg) rotateY(${q.x*18}deg)`});

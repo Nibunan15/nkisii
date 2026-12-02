@@ -1,4 +1,4 @@
-/* Projects grid — GSAP scroll reveals, column parallax, 3D hover tilt + spotlight, Flip on filter. */
+/* Projects grid - GSAP scroll reveals, column parallax, 3D hover tilt + spotlight, Flip on filter. */
 (()=>{
 const css=`#projects .pj-card{position:relative;overflow:hidden;transform-style:preserve-3d;will-change:transform;transition:border-color .3s}
 #projects .pj-card:hover{border-color:rgba(68,224,226,.55)!important}

@@ -23,7 +23,7 @@ const Nav=({st,dir='column'})=><div style={{display:'flex',flexDirection:dir,gap
 const Arrows=({st})=><div style={{display:'flex',gap:10}}><button aria-label="Previous" onClick={()=>{st.setHold(true);st.setS(st.s-1)}} style={arrow}>←</button><button aria-label="Next" onClick={()=>{st.setHold(true);st.setS(st.s+1)}} style={arrow}>→</button></div>;
 const Head=()=><><In><span style={eb}>About us · Our mission</span></In><In d={.12}><h2 style={h2}>Four commitments behind every engagement.</h2></In></>;
 
-/* 1a — Mission cube: four faces, quarter-turns per mission */
+/* 1a - Mission cube: four faces, quarter-turns per mission */
 function AmCube(){const st=useStep(4200);const [ref,p,on]=usePtr();const S=380;
 const face=(i,tf)=><div key={i} style={{position:'absolute',inset:0,transform:tf+` translateZ(${S/2}px)`,background:'linear-gradient(155deg,#132527,#0B1517 70%)',border:'1px solid '+(i===st.a?'rgba(68,224,226,.7)':'var(--border-1)'),boxSizing:'border-box',padding:40,display:'flex',flexDirection:'column',gap:18,backfaceVisibility:'hidden',transition:'border-color .6s',boxShadow:'inset 0 0 80px rgba(68,224,226,.06)'}}>
 <span style={{font:'700 64px/1 var(--font-mono)',color:TEAL,opacity:.9}}>0{i+1}</span><span style={{font:'var(--text-h3)',fontSize:26,color:'var(--fg-1)'}}>{T[i]}</span><span style={{color:'var(--fg-2)',fontSize:16,lineHeight:1.55}}>{M[i]}</span>
@@ -38,7 +38,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 <div style={{position:'absolute',inset:0,transform:`rotateX(-90deg) translateZ(${S/2}px)`,background:'#081112',boxShadow:'0 0 120px rgba(68,224,226,.25)'}}></div>
 </div></div></section>;}
 
-/* 1b — Depth deck: cards stacked in Z, the front card flies past the camera */
+/* 1b - Depth deck: cards stacked in Z, the front card flies past the camera */
 function AmDeck(){const st=useStep(4000);const [ref,p,on]=usePtr();const a=st.a;
 return <section ref={ref} {...on} style={{...sec,padding:'72px 96px',display:'flex',flexDirection:'column',gap:28}}><Amb/>
 <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-end',gap:40,zIndex:2}}><div style={{display:'flex',flexDirection:'column',gap:18,maxWidth:560}}><Head/></div><In d={.3}><Arrows st={st}/></In></div>
@@ -51,7 +51,7 @@ return <div key={i} onClick={()=>st.setS(st.s+(d||1))} style={{position:'absolut
 </div></div>
 <div style={{display:'flex',gap:24,alignItems:'center',zIndex:2}}><Nav st={st} dir="row"/><div style={{flex:1}}><Progress hold={st.hold} ms={4000} k={st.s}/></div></div></section>;}
 
-/* 1c — Rising pillars v2: staircase of 3D columns; active pillar surges with scan light, beam, floor ripple & sparks */
+/* 1c - Rising pillars v2: staircase of 3D columns; active pillar surges with scan light, beam, floor ripple & sparks */
 const PCSS='@keyframes pScan{from{transform:translateY(100%)}to{transform:translateY(-100%)}}@keyframes pRing{from{transform:scale(.3);opacity:.9}to{transform:scale(2.4);opacity:0}}@keyframes pSpark{from{transform:translateY(0);opacity:0}20%{opacity:1}to{transform:translateY(-220px);opacity:0}}@keyframes pSway{0%,100%{transform:rotateY(-5deg)}50%{transform:rotateY(5deg)}}@keyframes pBeam{0%,100%{opacity:.55}50%{opacity:1}}';
 function AmPillars(){const st=useStep(3800);const [ref,p,on]=usePtr();const [up,setUp]=React.useState(false);React.useEffect(()=>{const id=setTimeout(()=>setUp(true),250);return()=>clearTimeout(id)},[]);
 const Wd=104,D=104,GAP=168,BASE=[96,136,176,216];
@@ -97,7 +97,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 <div key={'lb'+st.s} data-am="1" style={{position:'absolute',left:'50%',top:40,transform:'translateX(-50%)',display:'flex',alignItems:'center',gap:10,padding:'10px 16px',background:'rgba(7,14,15,.75)',border:'1px solid rgba(68,224,226,.5)',font:'600 15px/1 var(--font-sans)',color:'var(--fg-1)',whiteSpace:'nowrap',animation:'amTxt .6s .3s cubic-bezier(.2,.8,.2,1) both'}}><span style={{width:8,height:8,background:TEAL,boxShadow:'0 0 10px '+TEAL}}></span>{T[act]}</div>
 </div></section>;}
 
-/* 1d — Depth tunnel: camera travels through chamfered rings to each mission */
+/* 1d - Depth tunnel: camera travels through chamfered rings to each mission */
 function AmTunnel(){const st=useStep(4600);const [ref,p,on]=usePtr();const GAP=1100;const cam=st.s*GAP;const N=Math.max(4,st.s+4);
 const rings=[];for(let k=Math.max(0,st.s*4-4);k<(st.s+4)*4;k++)rings.push(k);
 return <section ref={ref} {...on} style={{...sec,display:'flex',flexDirection:'column'}}><Amb/>
@@ -113,7 +113,7 @@ return <section ref={ref} {...on} style={{...sec,display:'flex',flexDirection:'c
 <div onMouseEnter={()=>st.setHold(true)} onMouseLeave={()=>st.setHold(false)} style={{position:'relative',zIndex:2,marginTop:'auto',padding:'0 72px 48px',display:'flex',gap:24,alignItems:'center'}}><Nav st={st} dir="row"/><div style={{flex:1}}><Progress hold={st.hold} ms={4600} k={st.s}/></div></div>
 </section>;}
 
-/* 2a — Helix: mission cards spiral around a vertical axis */
+/* 2a - Helix: mission cards spiral around a vertical axis */
 function AmHelix(){const st=useStep(4000);const [ref,p,on]=usePtr();const R=420,STEP=90,RISE=110;
 return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColumns:'400px minmax(0,1fr)',gap:20,padding:'80px 0 80px 96px',alignItems:'center'}}><Amb/>
 <div style={{display:'flex',flexDirection:'column',gap:24,zIndex:2}}><Head/><In d={.26}><Nav st={st}/></In><In d={.4} style={{display:'flex',gap:20,alignItems:'center'}}><Arrows st={st}/><div style={{flex:1}}><Progress hold={st.hold} ms={4000} k={st.s}/></div></In></div>
@@ -125,7 +125,7 @@ return <div key={j} onClick={()=>st.setS(j)} style={{position:'absolute',left:-1
 <span style={{...mono,fontSize:30}}>0{i+1}</span><span style={{font:'var(--text-h3)',fontSize:22,color:'var(--fg-1)'}}>{T[i]}</span><span style={{color:'var(--fg-2)',fontSize:14.5,lineHeight:1.5}}>{M[i]}</span></div>})}
 </div></div></section>;}
 
-/* 2b — Flip wall: a grid of tiles that flip in a diagonal wave to reveal each mission */
+/* 2b - Flip wall: a grid of tiles that flip in a diagonal wave to reveal each mission */
 function AmFlipWall(){const st=useStep(4400);const [ref,p,on]=usePtr();const C=8,R=5;
 return <section ref={ref} {...on} style={{...sec,padding:'72px 96px',display:'flex',flexDirection:'column',gap:28}}><Amb/>
 <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-end',gap:40,zIndex:2}}><div style={{display:'flex',flexDirection:'column',gap:18,maxWidth:560}}><Head/></div><In d={.3}><Arrows st={st}/></In></div>
@@ -141,7 +141,7 @@ return <section ref={ref} {...on} style={{...sec,padding:'72px 96px',display:'fl
 </div></div>
 <div style={{display:'flex',gap:24,alignItems:'center',zIndex:2}}><Nav st={st} dir="row"/><div style={{flex:1}}><Progress hold={st.hold} ms={4400} k={st.s}/></div></div></section>;}
 
-/* 2c — Folded accordion: four panels folded like paper; the active one opens flat */
+/* 2c - Folded accordion: four panels folded like paper; the active one opens flat */
 function AmFold(){const st=useStep(4000);const [ref,p,on]=usePtr();
 return <section ref={ref} {...on} style={{...sec,padding:'72px 96px',display:'flex',flexDirection:'column',gap:36}}><Amb/>
 <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-end',gap:40,zIndex:2}}><div style={{display:'flex',flexDirection:'column',gap:18,maxWidth:560}}><Head/></div><In d={.3} style={{display:'flex',gap:20,alignItems:'center',width:320}}><Arrows st={st}/><div style={{flex:1}}><Progress hold={st.hold} ms={4000} k={st.s}/></div></In></div>
@@ -153,7 +153,7 @@ return <section ref={ref} {...on} style={{...sec,padding:'72px 96px',display:'fl
 :<span style={{writingMode:'vertical-rl',transform:'rotate(180deg)',font:'600 18px/1 var(--font-sans)',color:'var(--fg-3)',whiteSpace:'nowrap'}}>{T[i]}</span>}
 </div>})}</div></div></section>;}
 
-/* 2d — Particle globe: a rotating sphere of points; missions orbit as glowing satellites */
+/* 2d - Particle globe: a rotating sphere of points; missions orbit as glowing satellites */
 const GN=220,GP=Array.from({length:GN},(_,k)=>{const y=1-(k/(GN-1))*2,r=Math.sqrt(1-y*y),th=k*2.39996;return [Math.cos(th)*r,y,Math.sin(th)*r]});
 function AmGlobe(){const st=useStep(4200);const [ref,p,on]=usePtr();const dots=React.useRef([]),sats=React.useRef([]),pr=React.useRef(p),sr=React.useRef(st.s);pr.current=p;sr.current=st.s;
 React.useEffect(()=>{let id,dead=false;let ang=0;const t0=performance.now();const loop=now=>{if(dead)return;const t=(now-t0)/1000;const target=-sr.current*Math.PI/2;ang+=(target-ang)*.06;const ry=t*.25+pr.current.x*.4,rx=-.3+pr.current.y*.25;const cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx);const RAD=230;
@@ -172,7 +172,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 {T.map((t,i)=>{const act=i===st.a;return <button key={t} ref={el=>sats.current[i]=el} onClick={()=>st.go(i)} style={{all:'unset',cursor:'pointer',position:'absolute',left:0,top:0,display:'flex',alignItems:'center',gap:10,padding:'10px 14px',whiteSpace:'nowrap',background:act?TEAL:'rgba(13,24,25,.9)',color:act?'#04191A':'var(--fg-1)',border:'1px solid '+(act?TEAL:'var(--border-2)'),boxShadow:act?'0 0 40px rgba(68,224,226,.6)':'none',font:'600 15px/1 var(--font-sans)',transition:'background .4s,color .4s,box-shadow .4s'}}><span style={{fontFamily:'var(--font-mono)',fontWeight:700}}>0{i+1}</span>{t}</button>})}
 </div></div></section>;}
 
-/* 3a — Sliced monolith: a solid block cut into four slabs; the active slab slides out */
+/* 3a - Sliced monolith: a solid block cut into four slabs; the active slab slides out */
 function AmSlices(){const st=useStep(4000);const [ref,p,on]=usePtr();const SW=480,SH=86,SD=200,G=8;
 const slab=(i)=>{const act=i===st.a;const d=i-st.a;const f={position:'absolute',boxSizing:'border-box',border:'1px solid '+(act?'rgba(68,224,226,.85)':'rgba(255,255,255,.08)'),transition:'background .6s,border-color .6s'};
 return <div key={i} onMouseEnter={()=>{st.setHold(true);st.go(i)}} onMouseLeave={()=>st.setHold(false)} style={{position:'absolute',left:-SW/2,top:(i-2)*(SH+G),width:SW,height:SH,transformStyle:'preserve-3d',cursor:'pointer',transform:act?'translate3d(70px,0,150px) rotateY(-8deg)':`translate3d(${-Math.abs(d)*6}px,0,0) rotateY(${d*3}deg)`,transition:'transform 1s cubic-bezier(.7,0,.2,1)'}}>
@@ -191,7 +191,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 <div style={{position:'absolute',left:'48%',top:'50%',transformStyle:'preserve-3d',transform:`rotateX(${-14+p.y*6}deg) rotateY(${-32+p.x*18}deg)`,transition:'transform .6s ease-out'}}>{[0,1,2,3].map(slab)}</div>
 </div></section>;}
 
-/* 3b — Extruded type: one giant 3D word per mission, swinging in with real depth */
+/* 3b - Extruded type: one giant 3D word per mission, swinging in with real depth */
 const WORDS=['GROW','LEAD','BRIDGE','IMPACT'];
 function AmType(){const st=useStep(4200);const [ref,p,on]=usePtr();const L=14;
 return <section ref={ref} {...on} style={{...sec,display:'flex',flexDirection:'column',padding:'64px 96px 56px'}}><Amb/><style>{'@keyframes tIn{from{opacity:0;transform:rotateY(-75deg) rotateX(20deg) translateZ(-400px)}to{opacity:1;transform:none}}'}</style>
@@ -207,7 +207,7 @@ return <section ref={ref} {...on} style={{...sec,display:'flex',flexDirection:'c
 <div onMouseLeave={()=>st.setHold(false)}><Nav st={st} dir="row"/></div></div>
 <div style={{marginTop:20,zIndex:2}}><Progress hold={st.hold} ms={4200} k={st.s}/></div></section>;}
 
-/* 3c — Isometric journey: four floating platforms linked by a path; a light orb travels between them */
+/* 3c - Isometric journey: four floating platforms linked by a path; a light orb travels between them */
 function AmIso(){const st=useStep(3800);const [ref,p,on]=usePtr();const S=150;const POS=[[0,0],[230,0],[230,230],[460,230]];const HT=[30,70,110,150];
 const plat=(i)=>{const act=i===st.a;const h=act?HT[i]+60:HT[i];const [x,y]=POS[i];
 return <div key={i} onMouseEnter={()=>{st.setHold(true);st.go(i)}} onMouseLeave={()=>st.setHold(false)} style={{position:'absolute',left:x,top:y,width:S,height:S,transformStyle:'preserve-3d',transform:`translateZ(${h}px)`,transition:'transform .9s cubic-bezier(.7,0,.2,1)',cursor:'pointer'}}>
@@ -232,7 +232,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 </div></div></section>;}
 
 window.ABOUT_MISSION_VARIANTS=[
-['1a','Mission cube',AmCube,'A solid 3D cube — one mission per face. Quarter-turns every 4s, tilts with the cursor; hover the list to jump.'],
+['1a','Mission cube',AmCube,'A solid 3D cube - one mission per face. Quarter-turns every 4s, tilts with the cursor; hover the list to jump.'],
 ['1b','Depth deck',AmDeck,'Cards stacked deep in Z-space. The front card flies past the camera and the next one slides forward. Click a card or use arrows.'],
 ['1c','Rising pillars v2',AmPillars,'Staircase of 3D columns that grow in on load. The active pillar surges up with a scan-light sweep, an energy beam and sparks, and floor ripples; the stage slowly sways. Hover or click any pillar.'],
 ['1d','Depth tunnel',AmTunnel,'Full-bleed fly-through: the camera travels through chamfered rings, arriving at each mission in turn.'],
@@ -241,6 +241,6 @@ window.ABOUT_MISSION_VARIANTS=[
 ['2c','Folded accordion',AmFold,'Four panels folded like paper. The active one opens flat in 3D; hover any fold to open it.'],
 ['2d','Particle globe',AmGlobe,'A rotating sphere of 220 points; the four missions orbit it as glowing satellites and the active one swings to the front.'],
 ['3a','Sliced monolith',AmSlices,'A solid block cut into four slabs. The active slab slides out toward you; the rest fan back. Hover any slab.'],
-['3b','Extruded type',AmType,'One giant 3D-extruded word per mission — GROW, LEAD, BRIDGE, IMPACT — swinging in with real depth. Tilts hard with the cursor.'],
+['3b','Extruded type',AmType,'One giant 3D-extruded word per mission - GROW, LEAD, BRIDGE, IMPACT - swinging in with real depth. Tilts hard with the cursor.'],
 ['3c','Isometric journey',AmIso,'Four floating platforms that climb like a growth path. A light orb travels between them and the path lights up as it goes.']];
 })();

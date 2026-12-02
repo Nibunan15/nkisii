@@ -2,7 +2,7 @@
 const {W,H,TEAL,sec,eo,useClock,usePtr,Logo,Stats,Head,eb}=window.NKP;
 const A=window.NK_ACAD,C=window.NK_CORP;
 
-/* 1c — Twin towers: two vertical 3D drums, institutions left, industry right, spinning opposite */
+/* 1c - Twin towers: two vertical 3D drums, institutions left, industry right, spinning opposite */
 function PTowers(){const [v,t,hold]=useClock();const [m,ph]=usePtr();const intro=eo(t/1600);const [hov,setHov]=React.useState(-1);
 const tower=(L,cx,dir,lbl,k)=>{const per=10,rows=Math.ceil(L.length/per),R=260,TW=150,TH=86;const on=hov===-1||hov===k;
 return <div key={k} onMouseEnter={()=>setHov(k)} onMouseLeave={()=>setHov(-1)} style={{position:'absolute',left:cx-300,top:170,width:600,height:520}}>
@@ -19,7 +19,7 @@ return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(fal
 {tower(A,330,1,'Academic institutions',0)}{tower(C,950,-1,'Corporate clients',1)}
 </section>;}
 
-/* 1d — Partner corridor v2: lit hyper-corridor with wall panels, light rails, speed streaks and a portal */
+/* 1d - Partner corridor v2: lit hyper-corridor with wall panels, light rails, speed streaks and a portal */
 const STREAKS=Array.from({length:40},(_,i)=>({x:((i*137)%1000)-500,y:((i*71)%440)-220,o:(i*397)%3600,l:120+(i*53)%260}));
 function PCorridor(){const [v,t,hold]=useClock();const [m,ph]=usePtr();const intro=eo(t/1600);const SP=320,LEN=SP*14,WX=560,WH=300,spd=.5;
 const zOf=(o)=>((o+v*spd)%LEN)-LEN+620;
@@ -58,5 +58,5 @@ return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(fal
 </section>;}
 
 window.PARTNERS_V2=[
-['1c','Twin towers',PTowers,'Two spinning 3D logo towers side by side — institutions left, industry right — with stacked rows rotating at offset angles. Hover a tower to spotlight it.']];
+['1c','Twin towers',PTowers,'Two spinning 3D logo towers side by side - institutions left, industry right - with stacked rows rotating at offset angles. Hover a tower to spotlight it.']];
 })();

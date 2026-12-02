@@ -3,7 +3,7 @@ const {W,TEAL,sec,Logo}=window.NKP;
 const {useLoop,ptr,Header,TopFade,Count,Tile,CSS}=window.NKP3;
 const A=window.NK_ACAD,C=window.NK_CORP;
 
-/* 3a — Split sphere: a globe of logos cut in two; each hemisphere rolls its own way, halves breathing apart */
+/* 3a - Split sphere: a globe of logos cut in two; each hemisphere rolls its own way, halves breathing apart */
 const hemi=(n,side)=>Array.from({length:n},(_,i)=>{const y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),ph=((i*137.508)%180-90)*Math.PI/180;return [side*Math.abs(Math.cos(ph))*r*.9+side*.1,y,Math.sin(ph)*r]});
 const PA=hemi(A.length,-1),PC=hemi(C.length,1);
 function PSphere(){const S=React.useRef({a:0,s:1,hold:false,mx:0,my:0,tx:0,ty:0,t:0}),TA=React.useRef([]),TB=React.useRef([]),rig=React.useRef(),fl=React.useRef(),fr=React.useRef();
@@ -25,7 +25,7 @@ return <section ref={root} {...ptr(S,root)} onMouseEnter={()=>{S.current.hold=tr
 <TopFade/><Header/><Count n={A.length} left/><Count n={C.length}/>
 </section>;}
 
-/* 3b — Isometric districts: two iso platforms of 3D blocks; a light wave lifts logo-topped blocks */
+/* 3b - Isometric districts: two iso platforms of 3D blocks; a light wave lifts logo-topped blocks */
 function PIso(){const S=React.useRef({t:0,s:1,hold:false,mx:0,my:0,tx:0,ty:0}),BA=React.useRef([]),BB=React.useRef([]),ra=React.useRef(),rb=React.useRef();
 const SZ=68,G=10,COLS=5;
 const wave=(els,n,t,cx,cy)=>{for(let i=0;i<n;i++){const el=els[i];if(!el)continue;const c=i%COLS,r=Math.floor(i/COLS);const d=Math.hypot(c-cx,r-cy);const k=(Math.sin(t*.0022-d*.9)+1)/2;el.style.transform=`translateZ(${14+k*46}px)`;if(!el._g)el._g=el.querySelector('[data-g]');if(el._g)el._g.style.opacity=Math.pow(k,3)}};
@@ -51,5 +51,5 @@ return <section ref={root} {...ptr(S,root)} onMouseEnter={()=>{S.current.hold=tr
 
 window.PARTNERS_V2.push(
 ['3a','Split sphere',PSphere,'A globe of logos cut in two: institutions form the left hemisphere, industry the right. Each half rolls its own way while the halves breathe apart around a light core. Cursor orbits the globe.'],
-['3b','Isometric districts',PIso,'Two isometric 3D districts — institutions and industry. Every logo sits on a solid block; a light wave rolls across each platform, lifting and outlining the blocks it passes.']);
+['3b','Isometric districts',PIso,'Two isometric 3D districts - institutions and industry. Every logo sits on a solid block; a light wave rolls across each platform, lifting and outlining the blocks it passes.']);
 })();

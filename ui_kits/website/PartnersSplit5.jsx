@@ -3,9 +3,9 @@ const {W,TEAL,sec,Logo,eb}=window.NKP;
 const {useLoop,ptr,Header,TopFade,Count,Tile,md,CSS}=window.NKP3;
 const A=window.NK_ACAD,C=window.NK_CORP;
 const fogBg=dir=>`linear-gradient(${dir},rgba(2,6,7,0) 0%,rgba(2,6,7,.35) 40%,#020607 85%)`;
-const Now=({r,left,label})=><div style={{display:'flex',alignItems:'center',gap:8,flexDirection:left?'row':'row-reverse'}}><span style={{width:7,height:7,flex:'none',background:TEAL,boxShadow:'0 0 8px '+TEAL}}></span><span style={{font:'700 11px/1 var(--font-mono)',letterSpacing:'.14em',color:'var(--fg-3)',whiteSpace:'nowrap'}}>{label}</span><span ref={r} style={{font:'600 15px/1.2 var(--font-sans)',color:'var(--fg-1)',whiteSpace:'nowrap',maxWidth:220,overflow:'hidden',textOverflow:'ellipsis'}}>—</span></div>;
+const Now=({r,left,label})=><div style={{display:'flex',alignItems:'center',gap:8,flexDirection:left?'row':'row-reverse'}}><span style={{width:7,height:7,flex:'none',background:TEAL,boxShadow:'0 0 8px '+TEAL}}></span><span style={{font:'700 11px/1 var(--font-mono)',letterSpacing:'.14em',color:'var(--fg-3)',whiteSpace:'nowrap'}}>{label}</span><span ref={r} style={{font:'600 15px/1.2 var(--font-sans)',color:'var(--fg-1)',whiteSpace:'nowrap',maxWidth:220,overflow:'hidden',textOverflow:'ellipsis'}}>-</span></div>;
 
-/* 4a — Night highway: open road to a glowing horizon; institutions approach on the left, industry recedes on the right */
+/* 4a - Night highway: open road to a glowing horizon; institutions approach on the left, industry recedes on the right */
 function PHighway(){const S=React.useRef({d:0,s:1,hold:false,mx:0,my:0,tx:0,ty:0,nl:'',nr:''}),BL=React.useRef([]),BR=React.useRef([]),road=React.useRef(),stage=React.useRef(),nl=React.useRef(),nr=React.useRef();
 const LEN=6000,NEAR=420,RY=170,BX=470,TW=230,TH=124;
 const fade=z=>Math.max(0,Math.min(1,(z+LEN-NEAR)/1400))*Math.max(0,Math.min(1,(NEAR-z)/260));
@@ -35,7 +35,7 @@ return <section ref={root} {...ptr(S,root)} onMouseEnter={()=>{S.current.hold=tr
 <Now r={r} left={left} label={left?'ONCOMING':'AHEAD'}/></div>)}
 </section>;}
 
-/* 4b — Slot reels: two vertical 3D reels tick past a lit payline; institutions roll up, industry rolls down */
+/* 4b - Slot reels: two vertical 3D reels tick past a lit payline; institutions roll up, industry rolls down */
 function PReels(){const S=React.useRef({t:0,s:1,hold:false,mx:0,my:0,tx:0,ty:0,nl:'',nr:''}),RA=React.useRef([]),RB=React.useRef([]),ga=React.useRef(),gb=React.useRef(),nl=React.useRef(),nr=React.useRef();
 const R=520,TW=300,TH=100,SP=(TH+22)/R*180/Math.PI,STEPMS=1700;
 const ease=x=>x<.55?0:(()=>{const u=(x-.55)/.45;return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2})();
@@ -60,7 +60,7 @@ return <section ref={root} {...ptr(S,root)} onMouseEnter={()=>{S.current.hold=tr
 <div style={{display:'flex',alignItems:'baseline',gap:10}}><span style={{font:'var(--text-display)',fontSize:34,lineHeight:1,color:'var(--fg-accent)'}}>{n}+</span><span style={{font:'var(--text-label)',letterSpacing:'.12em',textTransform:'uppercase',color:'var(--fg-2)',whiteSpace:'nowrap'}}>{left?'Academic institutions':'Corporate clients'}</span></div></div>)}
 </section>;}
 
-/* 4c — Inside panorama: the camera stands inside a 3D cylinder; institutions wrap the upper band, industry the lower, sweeping opposite ways */
+/* 4c - Inside panorama: the camera stands inside a 3D cylinder; institutions wrap the upper band, industry the lower, sweeping opposite ways */
 function PPanorama(){const S=React.useRef({a:0,s:1,hold:false,mx:0,my:0,tx:0,ty:0,nl:'',nr:''}),PA=React.useRef([]),PB=React.useRef([]),rig=React.useRef(),nl=React.useRef(),nr=React.useRef();
 const R=1000,TW=184,TH=100,Y=118,PZ=420;
 const place=(els,list,rot,y)=>{const sp=360/list.length;let best=null,bd=1e9;list.forEach((it,i)=>{const el=els[i];if(!el)return;let a=md(i*sp+rot+180,360)-180;const vis=Math.abs(a)<58;el.style.display=vis?'block':'none';if(!vis)return;el.style.transform=`translateY(${y}px) rotateY(${a}deg) translateZ(${-R}px)`;const near=Math.max(0,1-Math.abs(a)/sp);el.style.opacity=Math.min(1,(58-Math.abs(a))/12);if(!el._g)el._g=el.querySelector('[data-g]');if(el._g)el._g.style.opacity=near;if(Math.abs(a)<bd){bd=Math.abs(a);best=it[0]}});return best};

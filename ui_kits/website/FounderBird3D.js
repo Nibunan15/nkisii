@@ -1,4 +1,4 @@
-/* N'kisi 3D parrot — smooth-shaded three.js African Grey with textured, individually articulated feathers. window.NkBird3D(THREE,{T}) → {kind:'3d',el,w,h,update(t)} */
+/* N'kisi 3D parrot - smooth-shaded three.js African Grey with textured, individually articulated feathers. window.NkBird3D(THREE,{T}) → {kind:'3d',el,w,h,update(t)} */
 (function(){
 function cv(w,h,fn){const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);return c}
 function scallopTex(THREE,base,edge,hi,rep){const c=cv(256,256,(g,w,h)=>{g.fillStyle=base;g.fillRect(0,0,w,h);const s=10;for(let r=-1;r<h/s*1.6+1;r++){const y=r*s*.62;for(let x=(r%2?s/2:0)-s;x<w+s;x+=s){const gr=g.createRadialGradient(x,y,1,x,y,s*.62);gr.addColorStop(0,hi);gr.addColorStop(.8,base);gr.addColorStop(1,edge);g.fillStyle=gr;g.beginPath();g.arc(x,y,s*.62,0,Math.PI);g.fill()}}});const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(rep[0],rep[1]);return t}

@@ -13,7 +13,7 @@ const pad2=i=>String(i+1).padStart(2,'0');
 function useAuto(len,ms,paused){const [a,setA]=React.useState(0);React.useEffect(()=>{if(paused)return;const id=setInterval(()=>setA(x=>(x+1)%len),ms);return()=>clearInterval(id)},[paused,len,ms]);return [a,setA];}
 const Head=({right})=><div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-end',gap:24}}><div style={{display:'flex',flexDirection:'column',gap:12}}><span style={eb}>Bringing the best version of the organization &amp; individuals</span><h2 style={h2s}>Our Services</h2></div>{right}</div>;
 
-/* 1a — 3D cylinder carousel */
+/* 1a - 3D cylinder carousel */
 function HsCarousel(){const R=430,STEP=360/N;const [rot,setRot]=React.useState(0);const [hold,setHold]=React.useState(false);const drag=React.useRef(null);
 const idx=((Math.round(-rot/STEP)%N)+N)%N;const s=SV[idx];
 React.useEffect(()=>{if(hold)return;const id=setInterval(()=>setRot(r=>Math.round(r/STEP)*STEP-STEP),3600);return()=>clearInterval(id)},[hold]);
@@ -39,7 +39,7 @@ return <section style={{...sec,padding:'72px 96px',display:'grid',gridTemplateCo
 </div></div></section>;}
 const hsArrow={all:'unset',cursor:'pointer',width:44,height:44,display:'flex',alignItems:'center',justifyContent:'center',border:'1px solid var(--border-2)',color:'var(--fg-1)',font:'600 18px var(--font-sans)'};
 
-/* 1b — Folding 3D accordion panels */
+/* 1b - Folding 3D accordion panels */
 function HsPanels(){const [hov,setHov]=React.useState(false);const [a,setA]=useAuto(N,4200,hov);
 return <section style={{...sec,padding:'72px 96px',display:'flex',flexDirection:'column',gap:40}}>
 <Head right={<span style={{font:'var(--text-label)',color:'var(--fg-3)'}}>Hover a panel to open it</span>}/>
@@ -57,7 +57,7 @@ return <section style={{...sec,padding:'72px 96px',display:'flex',flexDirection:
 {on&&!hov&&<span key={'p'+a} style={{position:'absolute',left:0,top:0,height:3,background:'var(--teal-400)',animation:'hsBar 4.2s linear forwards'}}></span>}
 </div>})}</div></section>;}
 
-/* 1c — Depth tilt cards with glare; click to flip */
+/* 1c - Depth tilt cards with glare; click to flip */
 function HsTiltCard({v,i}){const ref=React.useRef();const [st,setSt]=React.useState({rx:0,ry:0,gx:50,gy:50,on:false});const [flip,setFlip]=React.useState(false);
 const mv=e=>{const r=ref.current.getBoundingClientRect();const x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;setSt({rx:(.5-y)*16,ry:(x-.5)*20,gx:x*100,gy:y*100,on:true})};
 const face={position:'absolute',inset:0,backfaceVisibility:'hidden',transformStyle:'preserve-3d',border:'1px solid var(--border-1)',background:'var(--surface-1)',overflow:'hidden'};
@@ -78,7 +78,7 @@ function HsTilt(){const [k,setK]=React.useState(0);return <section style={{...se
 <Head right={<button onClick={()=>setK(x=>x+1)} style={{all:'unset',cursor:'pointer',font:'var(--text-label)',color:'var(--fg-3)'}}>↻ Replay intro</button>}/>
 <div key={k} style={{display:'grid',gridTemplateColumns:'repeat(3,minmax(0,1fr))',gap:20}}>{SV.map((v,i)=><HsTiltCard key={v.t} v={v} i={i}/>)}</div></section>;}
 
-/* 1d — Six services, six faces of a 3D cube */
+/* 1d - Six services, six faces of a 3D cube */
 const CUBE=360,HALF=CUBE/2;
 const FACES=['rotateY(0deg)','rotateY(90deg)','rotateY(180deg)','rotateY(-90deg)','rotateX(90deg)','rotateX(-90deg)'];
 const VIEW=[[0,0],[0,-90],[0,-180],[0,90],[-90,0],[90,0]];
@@ -107,5 +107,5 @@ return <section ref={root} onPointerMove={e=>{const r=root.current.getBoundingCl
 <div style={{position:'absolute',right:0,bottom:24,display:'flex',gap:10,alignItems:'center'}}><Badge tone="neutral">{SV[a].k}</Badge><Button size="sm" onClick={onEnquire}>Enquire about {SV[a].t}</Button></div>
 </div></section>;}
 
-window.HsCube=HsCube;window.HOME_SERVICES_VARIANTS=[['1a','3D ring carousel',HsCarousel,'Six service cards on a rotating 3D cylinder. Auto-spins; drag, arrows or click a card. The front card drives the details on the left.'],['1b','Folding panels',HsPanels,'Six image panels fold in 3D like an accordion; the active one opens wide with its story. Auto-cycles, hover to take over.'],['1c','Depth tilt cards',HsTilt,'Cards rise in with a 3D flip, tilt with the cursor in layered depth with glare, and flip over on click to reveal details.'],['1d','Service cube',HsCube,'Six services on six faces of a 3D cube — it rolls to each face as the list advances. Hover the list to choose; the cube tilts with the cursor.']];
+window.HsCube=HsCube;window.HOME_SERVICES_VARIANTS=[['1a','3D ring carousel',HsCarousel,'Six service cards on a rotating 3D cylinder. Auto-spins; drag, arrows or click a card. The front card drives the details on the left.'],['1b','Folding panels',HsPanels,'Six image panels fold in 3D like an accordion; the active one opens wide with its story. Auto-cycles, hover to take over.'],['1c','Depth tilt cards',HsTilt,'Cards rise in with a 3D flip, tilt with the cursor in layered depth with glare, and flip over on click to reveal details.'],['1d','Service cube',HsCube,'Six services on six faces of a 3D cube - it rolls to each face as the list advances. Hover the list to choose; the cube tilts with the cursor.']];
 })();

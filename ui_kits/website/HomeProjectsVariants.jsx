@@ -11,7 +11,7 @@ function useT(){const [t,setT]=React.useState(0);React.useEffect(()=>{let id,to,
 const Head=({compact,onAll})=><div style={{display:'flex',flexDirection:'column',gap:14}}><span style={eb}>About projects</span><h2 style={{...h2s,fontSize:compact?44:52}}>Our Latest Works</h2>{!compact&&<span style={{font:'var(--text-label)',color:'var(--fg-3)'}}>17 projects · corporate &amp; academic partners across India</span>}<div style={{marginTop:6}}><Button onClick={onAll}>View all projects →</Button></div></div>;
 const Kind=({k})=><Badge tone={k==='Corporate'?'accent':'neutral'}>{k}</Badge>;
 
-/* 1a — Warp tunnel: projects fly toward you */
+/* 1a - Warp tunnel: projects fly toward you */
 const LANES=[[-400,-150],[400,-110],[-360,170],[380,180]];
 function HpWarp(){const t=useT();const acc=React.useRef({v:0,last:0,speed:1});const [hov,setHov]=React.useState(-1);const a=acc.current;const dt=Math.min(60,t-a.last);a.last=t;a.speed+=((hov>=0?0:1)-a.speed)*.08;a.v+=dt*.28*a.speed;
 const L=3000,gap=L/N;let front=0,best=1e9;
@@ -32,7 +32,7 @@ return <section style={{...sec,perspective:900}}>
 <span style={{position:'absolute',left:96,bottom:64,font:'var(--text-label)',color:'var(--fg-3)'}}>Hover a card to stop the stream</span>
 </section>;}
 
-/* 1b — Flip board: rows are 3D prisms that roll to the next project */
+/* 1b - Flip board: rows are 3D prisms that roll to the next project */
 const ROWS=6,RH=68;
 function HpBoard(){const [c,setC]=React.useState(0);const [hold,setHold]=React.useState(false);
 React.useEffect(()=>{if(hold)return;const id=setInterval(()=>setC(x=>x+1),3200);return()=>clearInterval(id)},[hold]);
@@ -51,7 +51,7 @@ return <section style={{...sec,padding:'72px 96px',display:'flex',flexDirection:
 </section>;}
 const hpArrow={all:'unset',cursor:'pointer',width:44,height:44,display:'flex',alignItems:'center',justifyContent:'center',border:'1px solid var(--border-2)',color:'var(--fg-1)',font:'600 18px var(--font-sans)'};
 
-/* 1c — Isometric slab stack: active project slides out */
+/* 1c - Isometric slab stack: active project slides out */
 const STACK=PJ.slice(0,6);
 function HpSlab({i,on,w,d,h,z}){const f={position:'absolute',boxSizing:'border-box',border:'1px solid rgba(68,224,226,'+(on?.9:.3)+')'};const p=STACK[i];
 return <div style={{position:'absolute',left:0,top:0,width:w,height:d,transformStyle:'preserve-3d',transform:`translate3d(${on?150:0}px,${on?-40:0}px,${z+(on?22:0)}px)`,transition:'transform .8s cubic-bezier(.2,.8,.2,1)'}}>
@@ -75,7 +75,7 @@ return <section ref={ref} onPointerMove={e=>{const r=ref.current.getBoundingClie
 <div style={{position:'absolute',right:0,bottom:20,display:'flex',gap:10,alignItems:'center'}}><Kind k={p[2]}/><span style={{font:'var(--text-label)',color:'var(--fg-3)'}}>{p[1]}</span></div></div>
 </section>;}
 
-/* 1d — Tilted infinite wall of projects */
+/* 1d - Tilted infinite wall of projects */
 function HpWall({fluid,onAll}){const fx=fluid?'max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter)))':'96px';const rows=[0,1,2,3].map(r=>PJ.filter((_,i)=>i%4===r).map((p,j)=>[p,PJ.indexOf(p)]));
 return <section id={fluid?'projects':undefined} className={fluid?'hp-sec':undefined} style={{...sec,...(fluid?{width:'100%',borderTop:'1px solid var(--border-1)',borderBottom:'1px solid var(--border-1)'}:{})}}>
 <div style={{position:'absolute',left:'50%',top:'50%',width:2000,marginLeft:-760,marginTop:-430,transform:'perspective(1600px) rotateX(26deg) rotateY(-14deg) rotateZ(-10deg)',transformStyle:'preserve-3d',display:'flex',flexDirection:'column',gap:18}}>
@@ -87,5 +87,5 @@ return <section id={fluid?'projects':undefined} className={fluid?'hp-sec':undefi
 <span className="hp-hint" style={{position:'absolute',right:fx,bottom:40,font:'var(--text-label)',color:'var(--fg-3)'}}>Hover a row to pause · tiles lift on hover</span>
 </section>;}
 
-window.HpWall=HpWall;window.HOME_PROJECTS_VARIANTS=[['1a','Warp tunnel',HpWarp,'All 17 projects stream toward you through a 3D tunnel in four lanes; the nearest one is captioned. Hover a card to slow the stream to a stop.'],['1b','Flip board',HpBoard,'A departure-board table whose rows are 3D prisms — every few seconds they roll in a cascade to the next set of projects.'],['1c','Slab stack',HpStack,'Six headline projects as an isometric stack of slabs; the active one slides out glowing teal. Hover the list to pick.'],['1d','Tilted wall',HpWall,'An endless, tilted 3D wall of project tiles drifting in alternating directions behind the heading; corporate work highlighted in teal.']];
+window.HpWall=HpWall;window.HOME_PROJECTS_VARIANTS=[['1a','Warp tunnel',HpWarp,'All 17 projects stream toward you through a 3D tunnel in four lanes; the nearest one is captioned. Hover a card to slow the stream to a stop.'],['1b','Flip board',HpBoard,'A departure-board table whose rows are 3D prisms - every few seconds they roll in a cascade to the next set of projects.'],['1c','Slab stack',HpStack,'Six headline projects as an isometric stack of slabs; the active one slides out glowing teal. Hover the list to pick.'],['1d','Tilted wall',HpWall,'An endless, tilted 3D wall of project tiles drifting in alternating directions behind the heading; corporate work highlighted in teal.']];
 })();

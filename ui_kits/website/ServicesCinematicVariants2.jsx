@@ -20,14 +20,14 @@ const Bars=({h=72})=><><div style={{position:'absolute',left:0,right:0,top:0,hei
 const Img=({src,style})=><img src={src} alt="" draggable="false" style={{position:'absolute',inset:0,width:'100%',height:'100%',objectFit:'cover',...style}}/>;
 const Dots=({idx,go})=><div style={{display:'flex',gap:8}}>{SV.map((v,i)=><button key={i} onClick={()=>go(i)} title={v.t} style={{all:'unset',cursor:'pointer',width:i===idx?40:14,height:3,background:i===idx?'var(--teal-400)':'rgba(255,255,255,.3)',transition:'width .5s'}}></button>)}</div>;
 
-/* 3a — Trailer: letterbox, push-in, flash cuts, expanding title cards, light leak, grain */
+/* 3a - Trailer: letterbox, push-in, flash cuts, expanding title cards, light leak, grain */
 function C3Trailer(){const SHOT=4200;const {t,idx,st,hold,go}=useShots(SHOT);const [m,ph]=usePtr();const v=SV[idx];const flash=st<160?1-st/160:0;const push=st/SHOT;const tIn=eo((st-250)/900),tOut=1-eio((st-SHOT+500)/400);const shake=st<300?(1-st/300)*4:0;
 return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(false)} style={sec}>
 <div style={{position:'absolute',inset:-30,transform:`translate(${Math.sin(t/37)*shake+m.x*-12}px,${Math.cos(t/41)*shake+m.y*-8}px) scale(${1.04+push*.12})`}}><Img src={v.img} style={{filter:'brightness(.5) contrast(1.15) saturate(.85)'}}/></div>
 <div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(0,0,0,.75),transparent 55%),linear-gradient(90deg,rgba(4,25,26,.6),transparent 60%)'}}></div>
 <div style={{position:'absolute',top:-200,bottom:-200,width:500,left:-500+push*1900,background:'linear-gradient(90deg,transparent,rgba(105,231,231,.16),rgba(255,220,170,.10),transparent)',transform:'rotate(18deg)',mixBlendMode:'screen'}}></div>
 <div style={{position:'absolute',left:0,right:0,top:250,display:'flex',flexDirection:'column',alignItems:'center',gap:22,textAlign:'center',opacity:tIn*tOut,zIndex:5}}>
-<span style={{font:'700 14px var(--font-mono)',letterSpacing:`${.2+tIn*.3}em`,color:'var(--teal-300)',whiteSpace:'nowrap'}}>{pad2(idx)} — {v.k.toUpperCase()}</span>
+<span style={{font:'700 14px var(--font-mono)',letterSpacing:`${.2+tIn*.3}em`,color:'var(--teal-300)',whiteSpace:'nowrap'}}>{pad2(idx)} - {v.k.toUpperCase()}</span>
 <span style={{font:`800 ${Math.min(84,Math.round(1700/v.t.length))}px/1 var(--font-display, serif)`,letterSpacing:`${-.02+(1-tIn)*.12+push*.02}em`,textTransform:'uppercase',color:'#fff',whiteSpace:'nowrap',filter:`blur(${(1-tIn)*8}px)`,textShadow:'0 0 40px rgba(0,0,0,.5)'}}>{v.t}</span>
 <p style={{margin:0,maxWidth:640,font:'var(--text-body-lg)',fontSize:19,lineHeight:1.55,color:'rgba(255,255,255,.82)',opacity:eo((st-900)/700)}}>{v.d}</p></div>
 <div style={{position:'absolute',inset:0,background:'#EAFCFC',opacity:flash*.85,zIndex:30}}></div>
@@ -36,7 +36,7 @@ return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(fal
 <div style={{position:'absolute',left:96,right:96,bottom:20,zIndex:42,display:'flex',justifyContent:'space-between',alignItems:'center'}}><Dots idx={idx} go={go}/><Button size="sm">Enquire now</Button></div>
 </section>;}
 
-/* 3b — Rack focus: focus pulls from the giant foreground title to the scene behind */
+/* 3b - Rack focus: focus pulls from the giant foreground title to the scene behind */
 function C3Rack(){const SHOT=4600;const {t,idx,st,hold,go}=useShots(SHOT);const [m,ph]=usePtr();const v=SV[idx];const pull=eio((st-1300)/900);const out=eio((st-SHOT+600)/600);const inn=eo(st/700);
 return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(false)} style={{...sec,perspective:1000}}>
 <div style={{position:'absolute',inset:-40,transform:`translate(${m.x*-10}px,${m.y*-6}px) scale(${1.06+st/SHOT*.06})`,opacity:inn*(1-out)}}><Img src={v.img} style={{filter:`blur(${(1-pull)*14+out*10}px) brightness(${.35+pull*.25})`}}/></div>
@@ -52,7 +52,7 @@ return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(fal
 <div style={{position:'absolute',left:96,bottom:64,zIndex:42}}><Dots idx={idx} go={go}/></div>
 </section>;}
 
-/* 3c — Anamorphic flare: a lens streak sweeps the dark stage and lights each card; RGB-split titles settle */
+/* 3c - Anamorphic flare: a lens streak sweeps the dark stage and lights each card; RGB-split titles settle */
 function C3Flare(){const SHOT=3800;const {t,idx,st,hold,go}=useShots(SHOT);const [m,ph]=usePtr();const v=SV[idx];const sw=eio((st-100)/1100);const fx=-300+sw*1900;const lit=eo((st-500)/800);const ca=(1-eo((st-500)/900))*14;const out=eio((st-SHOT+450)/450);
 return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(false)} style={{...sec,background:'#030809',perspective:1400}}>
 <div style={{position:'absolute',left:560,top:150,width:620,height:440,transformStyle:'preserve-3d',transform:`rotateY(${-14+m.x*8+(1-lit)*-20}deg) rotateX(${4+m.y*-5}deg) translateZ(${(1-lit)*-200}px)`,opacity:1-out}}>
@@ -70,7 +70,7 @@ return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(fal
 <Grain t={t} o={.06}/><Vignette/>
 </section>;}
 
-/* 3d — Credits crawl: services roll up a tilted 3D plane like film credits; backdrop crossfades */
+/* 3d - Credits crawl: services roll up a tilted 3D plane like film credits; backdrop crossfades */
 function C3Crawl(){const t=useT();const c=React.useRef({y:0,last:0,hold:false});const q=c.current;const dt=Math.min(80,t-q.last);q.last=t;if(!q.hold)q.y+=dt*.045;const ROW=190,LEN=ROW*N;const y=q.y%LEN;const [m,ph]=usePtr();
 const fpos=y/ROW;const idx=Math.round(fpos)%N;
 return <section {...ph} style={{...sec,perspective:900,perspectiveOrigin:'50% 30%'}}>
@@ -88,5 +88,5 @@ return <button key={j} onClick={()=>{q.y=i*ROW+LEN}} style={{all:'unset',cursor:
 <div style={{position:'absolute',left:96,right:96,bottom:40,zIndex:42,display:'flex',justifyContent:'space-between',alignItems:'center'}}><span style={{font:'500 13px var(--font-sans)',color:'rgba(255,255,255,.55)',whiteSpace:'nowrap'}}>Hover to pause · click a title</span><Button>Enquire now</Button></div>
 </section>;}
 
-window.SERVICES_CINEMATIC_VARIANTS_R2=[['3a','Trailer',C3Trailer,'Movie-trailer cut: letterbox bars, film grain, slow push-in, camera-shake flash cuts and title cards whose tracking tightens into focus, with a light leak sweeping each shot.'],['3b','Rack focus',C3Rack,'A camera focus pull: a giant outlined word sits sharp in the foreground, then focus racks to the scene behind as the service details resolve.'],['3c','Anamorphic flare',C3Flare,'A dark stage — a horizontal lens flare streaks across and lights each service card in 3D; the title lands with an RGB-split that settles.'],['3d','Credits crawl',C3Crawl,'Services roll up a tilted 3D plane like film credits while backdrops crossfade behind. Hover pauses; click a title.']];
+window.SERVICES_CINEMATIC_VARIANTS_R2=[['3a','Trailer',C3Trailer,'Movie-trailer cut: letterbox bars, film grain, slow push-in, camera-shake flash cuts and title cards whose tracking tightens into focus, with a light leak sweeping each shot.'],['3b','Rack focus',C3Rack,'A camera focus pull: a giant outlined word sits sharp in the foreground, then focus racks to the scene behind as the service details resolve.'],['3c','Anamorphic flare',C3Flare,'A dark stage - a horizontal lens flare streaks across and lights each service card in 3D; the title lands with an RGB-split that settles.'],['3d','Credits crawl',C3Crawl,'Services roll up a tilted 3D plane like film credits while backdrops crossfade behind. Hover pauses; click a title.']];
 })();

@@ -1,4 +1,4 @@
-/* Services page — full GSAP scroll experience: pinned hero scrub, horizontal pinned service track, reveal-on-scroll for the rest. */
+/* Services page - full GSAP scroll experience: pinned hero scrub, horizontal pinned service track, reveal-on-scroll for the rest. */
 (()=>{
 const SS_CSS=`
 .ss-prog{position:fixed;left:0;top:0;height:3px;width:100%;background:#44E0E2;transform-origin:left;transform:scaleX(0);z-index:60;box-shadow:0 0 12px rgba(68,224,226,.6)}

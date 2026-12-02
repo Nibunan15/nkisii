@@ -1,4 +1,4 @@
-/* Work page — "Our work" hero iterations L–M (professional / premium). Needs gsap + ScrollTrigger. */
+/* Work page - "Our work" hero iterations L-M (professional / premium). Needs gsap + ScrollTrigger. */
 (()=>{
 const U='https://nkisi.in/wp-content/uploads/elementor/thumbs/';
 const IMG=[U+'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg',U+'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg',U+'0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp',U+'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg',U+'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg',U+'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
@@ -11,7 +11,7 @@ const m=t=>`<span class="m"><span>${t}</span></span>`;
 const magnet=el=>$$('.ctas .btn',el).forEach(b=>{const mx=gsap.quickTo(b,'x',{duration:.5,ease:'power3'}),my=gsap.quickTo(b,'y',{duration:.5,ease:'power3'});b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();mx((e.clientX-r.left-r.width/2)*.18);my((e.clientY-r.top-r.height/2)*.25)});b.addEventListener('pointerleave',()=>{mx(0);my(0)})});
 const cycler=(el,ms,fn)=>{let t=null,live=false,paused=false;const start=()=>{stop();if(live&&!paused)t=setInterval(fn,ms)},stop=()=>{clearInterval(t);t=null};ScrollTrigger.create({trigger:el,start:'top 80%',end:'bottom top',onToggle:s=>{live=s.isActive;start()}});return{pause:()=>{paused=true;stop()},resume:()=>{paused=false;start()},restart:start}};
 
-/* L — Editorial split v5: 16:9 video holder, credits caption, kinetic client marquee */
+/* L - Editorial split v5: 16:9 video holder, credits caption, kinetic client marquee */
 function L(el){const CAP=[['Client','New Horizon College of Engineering'],['Programme','Outbound Training'],['Participants','180 students'],['Location','Bengaluru']];
 const row=(c,cls)=>`<div class="mq ${cls}"><div class="mt">${[...CL,...CL].map((n,j)=>`<span class="${j%2?'up':'it'}"><b>${[...n].map((c,k)=>`<em style="--i:${k}">${c===' '?'&nbsp;':c}</em>`).join('')}</b><sup class="mono">${String(j%CL.length+1).padStart(2,'0')}</sup><i></i></span>`).join('')}</div></div>`;
 el.innerHTML=`<div class="wrap"><div class="rule top"><span class="mono">N’kisi Global Consulting</span><span class="mono">Our work · Featured film</span><i class="ln"></i></div>
@@ -51,10 +51,10 @@ tl.from($$('.rule .ln',el),{scaleX:0,duration:1.4,ease:'expo.inOut'}).from($$('.
 gsap.timeline({scrollTrigger:{trigger:el,start:'top top',end:'bottom top',scrub:.8}}).fromTo(fw,{scale:1},{scale:1.05,yPercent:-4,ease:'none',immediateRender:false},0).to(sl,{yPercent:4,ease:'none'},0).fromTo($('.tx',el),{y:0,opacity:1},{y:-50,opacity:.2,ease:'none',immediateRender:false},0).fromTo($('.cap',el),{y:0},{y:-30,ease:'none',immediateRender:false},0);
 magnet(el)}
 
-/* M — Full-bleed, quiet luxury */
+/* M - Full-bleed, quiet luxury */
 function M(el){el.innerHTML=`<div class="bg">${P.map((p,i)=>`<img src="${im(i)}" alt="">`).join('')}<i class="gr"></i></div><div class="cols">${'<i></i>'.repeat(4)}</div>
 <div class="wrap"><div class="tr"><span class="eb">${m('Our work')}</span><nav class="idx">${['College','Content','Corporate'].map((c,i)=>`<a href="#"><span class="mono">${nn(i)}</span>${m(c)}</a>`).join('')}</nav></div>
-<div class="bt"><h1 class="h1">${m('The work speaks')}${m('<span class="acc">in rooms full</span>')}${m('<span class="acc">of people.</span>')}</h1><div class="side"><p class="lead">${LEAD}</p>${ctas}<div class="now"><div class="nh"><span class="mono">Now showing</span><span class="mono"><b class="ix">${nn(0)}</b> — ${nn(N-1)}</span></div><span class="m"><b class="nm">${P[0][0]}</b></span><span class="mono ds">${P[0][1]} · ${P[0][2]}</span><div class="dots">${P.map((_,i)=>`<button type="button" aria-label="${P[i][0]}"><i></i></button>`).join('')}</div></div></div></div></div>`;
+<div class="bt"><h1 class="h1">${m('The work speaks')}${m('<span class="acc">in rooms full</span>')}${m('<span class="acc">of people.</span>')}</h1><div class="side"><p class="lead">${LEAD}</p>${ctas}<div class="now"><div class="nh"><span class="mono">Now showing</span><span class="mono"><b class="ix">${nn(0)}</b> - ${nn(N-1)}</span></div><span class="m"><b class="nm">${P[0][0]}</b></span><span class="mono ds">${P[0][1]} · ${P[0][2]}</span><div class="dots">${P.map((_,i)=>`<button type="button" aria-label="${P[i][0]}"><i></i></button>`).join('')}</div></div></div></div></div>`;
 const bgs=$$('.bg img',el),nm=$('.nm',el),ds=$('.ds',el),ix=$('.ix',el),dots=$$('.dots button',el);let cur=0,kb;
 gsap.set(bgs,{opacity:0});gsap.set(bgs[0],{opacity:1});
 const ken=i=>{kb&&kb.kill();kb=gsap.fromTo(bgs[i],{scale:1.12},{scale:1.02,duration:7,ease:'none'})};

@@ -15,7 +15,7 @@ function usePtr(){const p=React.useRef({x:0,y:0,tx:0,ty:0});const on=e=>{const r
 const Tile=({n,id,w=150,h=96,style})=><div title={n} style={{width:w,height:h,boxSizing:'border-box',padding:'12px 16px',background:'#fff',display:'flex',alignItems:'center',justifyContent:'center',clipPath:'var(--clip-chamfer-sm)',...style}}><img src={src(id)} alt={n} decoding="async" referrerPolicy="no-referrer" draggable="false" style={{maxWidth:'100%',maxHeight:'100%',objectFit:'contain',display:'block'}}/></div>;
 const Count=({o=1})=><div style={{display:'flex',alignItems:'baseline',gap:12,opacity:o}}><span style={{font:'var(--text-display)',fontSize:60,lineHeight:1,color:'var(--fg-accent)'}}>{N}+</span><span style={{font:'var(--text-label)',color:'var(--fg-3)',letterSpacing:'.12em',textTransform:'uppercase'}}>Academic partners</span></div>;
 
-/* 7a — Orbit: logos ride three tilted 3D rings around the 24+ core */
+/* 7a - Orbit: logos ride three tilted 3D rings around the 24+ core */
 const RINGS=[[0,8,180,.006],[8,16,260,-.0045],[16,24,340,.0035]];
 function C7Orbit(){const [v,t,hold]=useClock();const [m,ph]=usePtr();const intro=eo(t/1800);
 return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(false)} style={{...sec,background:'radial-gradient(ellipse 45% 55% at 66% 50%,#0D2629,var(--ink-950) 70%)'}}>
@@ -29,7 +29,7 @@ return <div key={id} style={{position:'absolute',left:x-55,top:y-36,transformSty
 <div style={{position:'absolute',left:-90,top:-60,width:180,display:'flex',flexDirection:'column',alignItems:'center',gap:4,textAlign:'center',zIndex:60,opacity:intro}}><span style={{font:'var(--text-display)',fontSize:72,lineHeight:1,color:'var(--fg-accent)',textShadow:'0 0 40px rgba(68,224,226,.4)'}}>{N}+</span><span style={{font:'var(--text-label)',color:'var(--fg-2)',letterSpacing:'.12em'}}>PARTNERS</span></div>
 </div></section>;}
 
-/* 7b — Drum: a 3D cylinder of logo tiles turns continuously; two counter-rotating bands */
+/* 7b - Drum: a 3D cylinder of logo tiles turns continuously; two counter-rotating bands */
 function C7Drum(){const [v,t,hold]=useClock();const [m,ph]=usePtr();const intro=eo(t/1600);const per=12,R=520,TW=200,TH=120;
 return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(false)} style={{...sec,perspective:1100}}>
 <div style={{position:'absolute',left:0,right:0,top:64,display:'flex',flexDirection:'column',alignItems:'center',gap:14,textAlign:'center',zIndex:5}}><span style={eb}>Trusted by institutions</span><h2 style={h2}>Our academic collaborators</h2></div>
@@ -40,7 +40,7 @@ return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(fal
 <div style={{position:'absolute',left:0,right:0,bottom:40,display:'flex',justifyContent:'center'}}><Count o={intro}/></div>
 </section>;}
 
-/* 7c — Flip mosaic (GSAP): a 6×3 grid deals in from the centre, then flips in waves to show the next set */
+/* 7c - Flip mosaic (GSAP): a 6×3 grid deals in from the centre, then flips in waves to show the next set */
 function C7Flip(){const root=React.useRef();const COLS=6,ROWS=3,CELLS=COLS*ROWS;
 React.useEffect(()=>{const g=window.gsap;if(!g)return;const el=root.current;const ctx=g.context(()=>{
 const cards=[...el.querySelectorAll('[data-card]')];
@@ -58,7 +58,7 @@ return <section ref={root} style={{...sec,background:'radial-gradient(ellipse 60
 <div style={{...face,transform:'rotateY(180deg)'}}><Tile n={B[0]} id={B[1]} w="100%" h="100%"/></div></div>})}
 </div></section>;}
 
-/* 7d — Runway: logo belts glide across a tilted 3D floor plane, crossing each other */
+/* 7d - Runway: logo belts glide across a tilted 3D floor plane, crossing each other */
 function C7Runway(){const [v,t,hold]=useClock();const [m,ph]=usePtr();const intro=eo(t/1500);const TW=210,GAP=24,belt=(TW+GAP)*12;
 return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(false)} style={{...sec,perspective:900,perspectiveOrigin:'50% 0%'}}>
 <div style={{position:'absolute',left:96,top:64,display:'flex',flexDirection:'column',gap:14,zIndex:5}}><span style={eb}>Trusted by institutions</span><h2 style={h2}>Our academic collaborators</h2><Count o={intro}/></div>

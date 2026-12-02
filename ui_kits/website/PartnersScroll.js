@@ -12,7 +12,7 @@ const frame=sec=>{const f=el('position:absolute;left:50%;top:50%;width:1280px;he
 const md=(x,n)=>((x%n)+n)%n;
 const hud=(left,n,lbl)=>el(`position:absolute;bottom:36px;${left?'left':'right'}:56px;z-index:6;display:flex;flex-direction:column;gap:8px;align-items:${left?'flex-start':'flex-end'};padding:14px 18px;background:rgba(3,8,9,.9);border:1px solid rgba(68,224,226,.3);clip-path:var(--clip-chamfer-sm)`,`<span class="mono">${left?'◀ INSTITUTIONS':'INDUSTRY ▶'}</span><div style="display:flex;align-items:baseline;gap:10px;flex-direction:${left?'row':'row-reverse'}"><span class="big" data-n>0</span><span class="big" style="color:var(--fg-3)">/ ${n}</span></div><span class="lbl" data-l>${lbl}</span>`);
 
-/* 5a — Scroll corridor: scrolling drives the camera through the corridor */
+/* 5a - Scroll corridor: scrolling drives the camera through the corridor */
 (()=>{const s=document.getElementById('s5a'),F=frame(s);const GAP=430,WX=560,HY=250;
 const rows=Math.max(Math.ceil(A.length/2),Math.ceil(C.length/2)),L=rows*GAP+1400;
 const stage=el('position:absolute;inset:0;perspective:680px;perspective-origin:50% 52%;overflow:hidden');F.appendChild(stage);
@@ -36,7 +36,7 @@ const tl=gsap.timeline({scrollTrigger:{trigger:s,start:'top top',end:'+='+Math.r
 tl.to(world,{z:L-1000,ease:'none',duration:1},0).to(head,{opacity:0,y:-60,duration:.1},.02).fromTo(end,{opacity:0,scale:.6},{opacity:1,scale:1,duration:.08},.9);
 })();
 
-/* 5b — Assemble: logos fly in from 3D space and lock into two grids */
+/* 5b - Assemble: logos fly in from 3D space and lock into two grids */
 (()=>{const s=document.getElementById('s5b'),F=frame(s);
 F.appendChild(el('position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 58%,#0A2224,transparent 70%)'));
 const head=el('position:absolute;left:0;right:0;top:44px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;z-index:6',HEAD);F.appendChild(head);
@@ -56,7 +56,7 @@ tl.from([L.lab,R.lab],{opacity:0,y:20,duration:.3},1.2).to(seam,{scaleY:1,durati
 .to(head,{y:-10,scale:1.04,duration:.6},1.6);
 })();
 
-/* 5c — Panorama scrub: two bands wrap around the viewer; scrolling turns them opposite ways */
+/* 5c - Panorama scrub: two bands wrap around the viewer; scrolling turns them opposite ways */
 (()=>{const s=document.getElementById('s5c'),F=frame(s);const R=1000,TW=190,TH=104,Y=120,PZ=420;
 F.appendChild(el('position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 56%,#0B2628,transparent 75%)'));
 const view=el('position:absolute;left:0;right:0;top:150px;bottom:130px;perspective:760px;overflow:hidden');F.appendChild(view);
@@ -67,7 +67,7 @@ const TA=mk(A),TC=mk(C);
 view.appendChild(el('position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#030809,transparent 14%,transparent 86%,#030809)'));
 F.appendChild(el(`position:absolute;left:50%;top:150px;bottom:130px;width:${TW*1.5}px;margin-left:${-TW*.75}px;border-left:1px solid rgba(68,224,226,.4);border-right:1px solid rgba(68,224,226,.4);background:linear-gradient(90deg,rgba(68,224,226,.07),transparent 30%,transparent 70%,rgba(68,224,226,.07));pointer-events:none`));
 F.appendChild(el('position:absolute;left:0;right:0;top:44px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;z-index:6',HEAD));
-const ha=hud(true,A.length,'In focus · —'),hc=hud(false,C.length,'In focus · —');F.appendChild(ha);F.appendChild(hc);
+const ha=hud(true,A.length,'In focus · -'),hc=hud(false,C.length,'In focus · -');F.appendChild(ha);F.appendChild(hc);
 const la=ha.querySelector('[data-l]'),lc=hc.querySelector('[data-l]'),na=ha.querySelector('[data-n]'),nc=hc.querySelector('[data-n]');
 const place=(els,list,rot,y)=>{const sp=360/list.length;let bi=0,bd=1e9;els.forEach((e,i)=>{const a=md(i*sp+rot+180,360)-180;const v=Math.abs(a)<58;e.style.display=v?'block':'none';if(Math.abs(a)<bd){bd=Math.abs(a);bi=i}if(!v)return;e.style.transform=`translateY(${y}px) rotateY(${a}deg) translateZ(${-R}px)`;e.style.opacity=Math.min(1,(58-Math.abs(a))/12);e.style.filter=Math.abs(a)<sp/2?'drop-shadow(0 0 14px #44E0E2)':'none'});return bi};
 const st={a:0};const draw=()=>{const ia=place(TA,A,st.a,-Y),ic=place(TC,C,-st.a,Y);la.textContent='In focus · '+A[ia][0];lc.textContent='In focus · '+C[ic][0];na.textContent=String(ia+1).padStart(2,'0');nc.textContent=String(ic+1).padStart(2,'0')};draw();

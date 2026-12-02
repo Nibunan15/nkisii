@@ -9,7 +9,7 @@ const Tile=({n,id,w,h,refFn,glow})=><div ref={refFn} style={{position:'absolute'
 <Logo n={n} id={id} pad={14} style={{clipPath:'var(--clip-chamfer-md)'}}/>
 {glow&&<div aria-hidden="true" style={{position:'absolute',left:14,right:14,top:'100%',marginTop:7,height:3,background:'#7FF0F1',boxShadow:'0 0 12px #44E0E2'}}></div>}</div>;
 
-/* 2a — Split escalators v2: twin 3D conveyors with light rails, scanner beams and live readouts */
+/* 2a - Split escalators v2: twin 3D conveyors with light rails, scanner beams and live readouts */
 const ETile=({n,id,w,h,refFn})=><div ref={refFn} style={{position:'absolute',left:-w/2,top:-h/2,width:w,height:h,willChange:'transform,opacity'}}>
 <div aria-hidden="true" style={{position:'absolute',left:4,right:4,top:8,bottom:-8,background:'#021012',clipPath:'var(--clip-chamfer-md)'}}></div>
 
@@ -41,7 +41,7 @@ return <div key={k} onMouseEnter={()=>{S.current[left?'hl':'hr']=true}} onMouseL
 <div style={{position:'absolute',left:0,right:0,top:0,height:120,background:'linear-gradient(180deg,#030809 10%,transparent)',pointerEvents:'none'}}></div>
 <div style={{position:'absolute',bottom:36,[left?'left':'right']:56,width:360,boxSizing:'border-box',display:'flex',flexDirection:'column',gap:12,alignItems:left?'flex-start':'flex-end',zIndex:5,padding:'16px 20px',background:'rgba(2,8,9,.9)',border:'1px solid rgba(68,224,226,.3)',clipPath:'var(--clip-chamfer-md)'}}>
 <div style={{display:'flex',alignItems:'baseline',gap:12,flexDirection:left?'row':'row-reverse'}}><span style={{font:'var(--text-display)',fontSize:44,lineHeight:1,color:'var(--fg-accent)'}}>{list.length}+</span><span style={{font:'var(--text-label)',letterSpacing:'.12em',textTransform:'uppercase',color:'var(--fg-2)',whiteSpace:'nowrap'}}>{left?'Academic institutions':'Corporate clients'}</span></div>
-<div style={{display:'flex',alignItems:'center',gap:10,flexDirection:left?'row':'row-reverse',width:'100%',paddingTop:10,borderTop:'1px solid rgba(68,224,226,.2)'}}><span style={{font:'700 11px/1 var(--font-mono)',letterSpacing:'.16em',color:'var(--fg-3)',whiteSpace:'nowrap'}}>{left?'▲ SCANNING':'SCANNING ▼'}</span><span ref={left?nl:nr} style={{font:'600 14px/1.2 var(--font-sans)',color:'var(--fg-1)',whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis',minWidth:0}}>—</span></div></div>
+<div style={{display:'flex',alignItems:'center',gap:10,flexDirection:left?'row':'row-reverse',width:'100%',paddingTop:10,borderTop:'1px solid rgba(68,224,226,.2)'}}><span style={{font:'700 11px/1 var(--font-mono)',letterSpacing:'.16em',color:'var(--fg-3)',whiteSpace:'nowrap'}}>{left?'▲ SCANNING':'SCANNING ▼'}</span><span ref={left?nl:nr} style={{font:'600 14px/1.2 var(--font-sans)',color:'var(--fg-1)',whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis',minWidth:0}}>-</span></div></div>
 </div>};
 return <section ref={root} onPointerMove={onMove} onPointerLeave={()=>{S.current.tx=0;S.current.ty=0}} style={{...sec,background:'radial-gradient(ellipse 60% 50% at 50% 60%,#0A2224,#030809 70%)'}}><style>{CSS+'@keyframes p2Seam{from{transform:translateY(-120px)}to{transform:translateY(640px)}}'}</style>
 {side(0)}{side(1)}
@@ -52,7 +52,7 @@ return <section ref={root} onPointerMove={onMove} onPointerLeave={()=>{S.current
 <Header/>
 </section>;}
 
-/* 2b — Curved twin tracks: two arcs of a giant 3D cylinder; institutions top track, industry bottom, moving opposite; the centre logo gets the spotlight */
+/* 2b - Curved twin tracks: two arcs of a giant 3D cylinder; institutions top track, industry bottom, moving opposite; the centre logo gets the spotlight */
 function PTracks(){const S=React.useRef({a:0,b:0,s:1,hold:false,mx:0,my:0,tx:0,ty:0}),TA=React.useRef([]),TB=React.useRef([]),rig=React.useRef(),nA=React.useRef(),nB=React.useRef();
 const R=1300,TW=210,TH=112,SP=(TW+30)/R*180/Math.PI;let lastA='',lastB='';
 const place=(els,list,off,y)=>{const loop=list.length*SP;let best=null,bd=1e9;list.forEach((it,i)=>{const el=els[i];if(!el)return;let a=((i*SP+off)%loop+loop)%loop;if(a>loop/2)a-=loop;const vis=Math.abs(a)<42;const near=Math.max(0,1-Math.abs(a)/SP);el.style.transform=`translateY(${y}px) rotateY(${a}deg) translateZ(${R}px) scale(${1+near*.18})`;el.style.opacity=vis?Math.max(0,Math.min(1,(42-Math.abs(a))/14)):0;el.style.zIndex=near>.5?3:1;if(Math.abs(a)<bd){bd=Math.abs(a);best=it[0]}});return best;};
@@ -62,7 +62,7 @@ const ba=place(TA.current,A,q.a,-92),bb=place(TB.current,C,q.b,92);
 if(ba!==lastA&&nA.current){nA.current.textContent=ba;lastA=ba}if(bb!==lastB&&nB.current){nB.current.textContent=bb;lastB=bb}});
 const onMove=e=>{const r=root.current.getBoundingClientRect();S.current.tx=((e.clientX-r.left)/r.width-.5)*2;S.current.ty=((e.clientY-r.top)/r.height-.5)*2};
 const label=(top,txt,n,ref)=><div style={{position:'absolute',left:'50%',top,transform:'translateX(-50%)',display:'flex',alignItems:'center',gap:14,zIndex:6,whiteSpace:'nowrap'}}>
-<span style={{font:'700 12px/1 var(--font-mono)',letterSpacing:'.18em',color:'var(--fg-accent)',textTransform:'uppercase'}}>{txt} · {n}+</span><span style={{width:1,height:14,background:'var(--border-2)'}}></span><span ref={ref} style={{font:'600 15px/1 var(--font-sans)',color:'var(--fg-1)'}}>—</span></div>;
+<span style={{font:'700 12px/1 var(--font-mono)',letterSpacing:'.18em',color:'var(--fg-accent)',textTransform:'uppercase'}}>{txt} · {n}+</span><span style={{width:1,height:14,background:'var(--border-2)'}}></span><span ref={ref} style={{font:'600 15px/1 var(--font-sans)',color:'var(--fg-1)'}}>-</span></div>;
 return <section ref={root} onPointerMove={onMove} onPointerLeave={()=>{S.current.tx=0;S.current.ty=0}} onMouseEnter={()=>{S.current.hold=true}} onMouseLeave={()=>{S.current.hold=false}} style={{...sec,background:'#030809'}}><style>{CSS}</style>
 <div aria-hidden="true" style={{position:'absolute',left:'50%',top:'58%',width:440,height:520,margin:'-260px 0 0 -220px',background:'radial-gradient(closest-side,rgba(68,224,226,.22),transparent)'}}></div>
 <div aria-hidden="true" style={{position:'absolute',left:'50%',top:208,bottom:70,width:250,marginLeft:-125,border:'1px solid rgba(68,224,226,.4)',clipPath:'var(--clip-chamfer-md)',background:'linear-gradient(180deg,rgba(68,224,226,.06),rgba(68,224,226,.0) 50%,rgba(68,224,226,.06))'}}></div>
@@ -78,6 +78,6 @@ return <section ref={root} onPointerMove={onMove} onPointerLeave={()=>{S.current
 </section>;}
 
 window.PARTNERS_V2.push(
-['2a','Split escalators v2',PEscalators,'Twin 3D conveyors with running light rails. A scanner beam crosses each belt — logos lift toward you and glow as they pass it, and the HUD names them live. Institutions rise left, industry descends right; hover a side to slow it.'],
+['2a','Split escalators v2',PEscalators,'Twin 3D conveyors with running light rails. A scanner beam crosses each belt - logos lift toward you and glow as they pass it, and the HUD names them live. Institutions rise left, industry descends right; hover a side to slow it.'],
 ['2b','Curved twin tracks',PTracks,'Two arcs of a giant 3D cylinder: institutions on the top track, industry on the bottom, moving opposite ways. The logo passing the centre window scales up and is named live.']);
 })();

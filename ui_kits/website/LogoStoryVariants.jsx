@@ -5,7 +5,7 @@ const eb={font:'var(--text-eyebrow)',letterSpacing:'var(--ls-eyebrow)',textTrans
 const sec={position:'relative',width:W,height:H,overflow:'hidden',background:'var(--ink-950)',boxSizing:'border-box'};
 const mono={font:'700 14px/1 var(--font-mono)',color:'var(--fg-accent)'};
 const MARK=()=>(window.NK_ASSET_BASE||'')+'assets/nkisi-mark.png';
-const FACTS=[['950','Words','N’kisi had a vocabulary of about 950 words and used them in context, frequently in complete sentences.','message-square'],['“flied”','Verb forms','He approximated verb forms to keep the correct tense — saying “flied” when he didn’t know the past tense of fly.','clock'],['Photos','Image sense','He could name objects within his vocabulary appearing in a photograph.','image'],['New','Invented terms','He invented new terms for things he didn’t know by combining other words.','sparkles'],['30 yrs','Research','Studies by Irene Pepperberg with a grey parrot named Alex suggest parrots can use words meaningfully.','flask-conical']];
+const FACTS=[['950','Words','N’kisi had a vocabulary of about 950 words and used them in context, frequently in complete sentences.','message-square'],['“flied”','Verb forms','He approximated verb forms to keep the correct tense - saying “flied” when he didn’t know the past tense of fly.','clock'],['Photos','Image sense','He could name objects within his vocabulary appearing in a photograph.','image'],['New','Invented terms','He invented new terms for things he didn’t know by combining other words.','sparkles'],['30 yrs','Research','Studies by Irene Pepperberg with a grey parrot named Alex suggest parrots can use words meaningfully.','flask-conical']];
 const N=FACTS.length;
 const icoC={};const Ico=({n,s=16})=>{const key=n+s;if(!(key in icoC)){const k=n.split('-').map(x=>x[0].toUpperCase()+x.slice(1)).join('');const ic=window.lucide&&lucide.icons&&lucide.icons[k];icoC[key]=ic?lucide.createElement(ic).outerHTML.replace(/width="24"/,'width="'+s+'"').replace(/height="24"/,'height="'+s+'"'):''}return <span style={{width:s,height:s,display:'inline-flex',flex:'none'}} dangerouslySetInnerHTML={{__html:icoC[key]}}></span>};
 const IcoBox=({n,s=18,b=40})=><span style={{width:b,height:b,flex:'none',display:'flex',alignItems:'center',justifyContent:'center',background:'var(--accent-subtle)',color:'var(--fg-accent)',clipPath:'var(--clip-chamfer-sm)'}}><Ico n={n} s={s}/></span>;
@@ -18,7 +18,7 @@ const Title=({size=46})=><><In><span style={eb}>Know about our smartly designed 
 const Wiki=()=><a href="https://en.wikipedia.org/wiki/Grey_parrot" target="_blank" rel="noopener" style={{display:'inline-flex',alignItems:'center',gap:6,color:'var(--fg-accent)',font:'600 14px var(--font-sans)',textDecoration:'none'}}>Know more about the grey parrot <Ico n="arrow-up-right" s={14}/></a>;
 const FactRow=({f,i,on,onEnter})=><button onMouseEnter={onEnter} onClick={onEnter} style={{all:'unset',cursor:'pointer',display:'grid',gridTemplateColumns:'34px minmax(0,1fr)',gap:10,padding:'11px 0',borderTop:'1px solid var(--border-1)'}}><span style={{...mono,color:on?'var(--fg-accent)':'var(--fg-3)',paddingTop:3}}>0{i+1}</span><span style={{display:'flex',flexDirection:'column',gap:6}}><span style={{font:'600 16px/1.25 var(--font-sans)',color:on?'var(--fg-1)':'var(--fg-3)'}}>{f[1]}</span><span style={{display:'grid',gridTemplateRows:on?'1fr':'0fr',transition:'grid-template-rows .5s cubic-bezier(.2,.8,.2,1)'}}><span style={{overflow:'hidden',color:'var(--fg-2)',fontSize:14.5,lineHeight:1.5}}>{f[2]}</span></span></span></button>;
 
-/* 1a — Spinning medallion with real thickness */
+/* 1a - Spinning medallion with real thickness */
 function LsCoin(){const t=useClock();const [ref,p,on]=usePtr();const [hold,setHold]=React.useState(false);const [a,setA]=useAuto(N,3600,hold);const spin=React.useRef(0),lt=React.useRef(0);const dt=Math.min(100,t-lt.current);lt.current=t;spin.current+=dt*(p.on?.012:.05);
 const D=400,TH=34,L=18;const ry=spin.current+p.x*30,rx=-8-p.y*14;
 return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColumns:'440px minmax(0,1fr)',gap:40,padding:'72px 96px',alignItems:'center'}}><style>{STY}</style>
@@ -39,7 +39,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 <span style={{position:'absolute',left:0,bottom:8,font:'var(--text-label)',color:'var(--fg-3)'}}>Hover to slow the spin · the back carries the trade-mark seal</span>
 </div></section>;}
 
-/* 1b — Hologram projector */
+/* 1b - Hologram projector */
 function LsHolo(){const t=useClock();const [ref,p,on]=usePtr();const [hold,setHold]=React.useState(false);const [a,setA]=useAuto(N,3400,hold);
 const flick=.88+Math.sin(t/60)*.04+(Math.sin(t/913)>.97?-.3:0);const LAB=[[-250,-170],[230,-200],[260,40],[-270,60],[0,-300]];
 return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColumns:'minmax(0,1fr) 420px',gap:40,padding:'72px 96px',alignItems:'center'}}><style>{STY}</style>
@@ -61,7 +61,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 <In d={.4}><div style={{display:'flex',gap:6}}>{FACTS.map((_,i)=><button key={i} onClick={()=>{setHold(true);setA(i)}} aria-label={FACTS[i][1]} style={{all:'unset',cursor:'pointer',flex:1,height:4,background:i===a?'var(--teal-400)':'var(--border-1)'}}></button>)}</div></In><In d={.46}><Wiki/></In></div>
 </section>;}
 
-/* 1c v3 — Extruded depth logo, anatomy leader lines, cursor light */
+/* 1c v3 - Extruded depth logo, anatomy leader lines, cursor light */
 const PINS=[[-79,-136],[91,-79],[-113,23],[79,91],[-11,170]];
 const LBL=[[-200,-190],[-200,-95],[-200,0],[-200,95],[-200,190]];
 function LsDepth(){const t=useClock();const [ref,p,on]=usePtr();const [hold,setHold]=React.useState(false);const DUR=4200;const [a,setA]=useAuto(N,DUR,hold);const S=560;const st=React.useRef({k:-1,t0:0});if(st.current.k!==a){st.current={k:a,t0:t}}const prog=hold?1:Math.min(1,(t-st.current.t0)/DUR);
@@ -94,7 +94,7 @@ return <section ref={ref} {...on} tabIndex={0} onKeyDown={sel} style={{...sec,ou
 <In d={.4}><div style={{display:'flex',gap:8}}>{FACTS.map((f,i)=><button key={i} onClick={()=>pick(i)} aria-label={f[1]} style={{all:'unset',cursor:'pointer',flex:1,minWidth:0,display:'flex',flexDirection:'column',gap:8,paddingTop:2}}><span style={{height:3,background:i===a?'var(--teal-400)':'var(--border-1)',transition:'background .3s'}}></span><span style={{font:'700 11px/1.3 var(--font-mono)',letterSpacing:'.04em',textTransform:'uppercase',color:i===a?'var(--fg-accent)':'var(--fg-3)'}}>{f[1]}</span></button>)}</div></In>
 <In d={.46}><div style={{whiteSpace:'nowrap'}}><Wiki/></div></In></div></section>;}
 
-/* 1d — Coverflow of facts behind the parrot */
+/* 1d - Coverflow of facts behind the parrot */
 function LsFlow(){const t=useClock();const [hold,setHold]=React.useState(false);const [a,setA]=useAuto(N,3200,hold);
 return <section style={{...sec,padding:'64px 96px',display:'flex',flexDirection:'column',gap:16}}><style>{STY}</style>
 <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-end',gap:24}}><div style={{display:'flex',flexDirection:'column',gap:12}}><Title size={44}/></div><In d={.3}><div style={{display:'flex',gap:8,alignItems:'center'}}><button onClick={()=>{setHold(true);setA((a+N-1)%N)}} style={lsArrow} aria-label="Previous">←</button><span style={{...mono,minWidth:64,textAlign:'center',whiteSpace:'nowrap'}}>0{a+1} / 0{N}</span><button onClick={()=>{setHold(true);setA((a+1)%N)}} style={lsArrow} aria-label="Next">→</button></div></In></div>
@@ -112,7 +112,7 @@ return <section style={{...sec,padding:'64px 96px',display:'flex',flexDirection:
 const lsArrow={all:'unset',cursor:'pointer',width:44,height:44,display:'flex',alignItems:'center',justifyContent:'center',border:'1px solid var(--border-2)',color:'var(--fg-1)',font:'600 18px var(--font-sans)'};
 
 
-/* 2a — 950 words become the parrot */
+/* 2a - 950 words become the parrot */
 const LS_WORDS='hello want grape banana cork tickle flied fly go out talk bird nut water box key shoe ball paper green blue red look see touch pretty good clever thinking feather wing sky tree home egg seed apple carrot bath hug kiss love friend you me what why where come here gone tired happy sorry please thanks yes no now later play peekaboo tiny big up down open close door window chair light dark sun moon rain music sing dance hungry juice tea cup spoon picture camera photo mirror colour shape square round three two one many more again stop wait ready leader team grow learn mind idea speak word sentence sound voice listen meaning context'.split(' ');
 function LsWords(){const root=React.useRef(),cv=React.useRef();const pts=React.useRef([]);const st=React.useRef({x:0,y:0,tx:0,ty:0,mx:-1e4,my:-1e4,t0:0});const [count,setCount]=React.useState(0);const [k,setK]=React.useState(0);const CW=700,CH=700;
 React.useEffect(()=>{const img=new Image();img.onload=()=>{const w=120,h=Math.round(120*img.height/img.width);const o=document.createElement('canvas');o.width=w;o.height=h;const c=o.getContext('2d');c.drawImage(img,0,0,w,h);let d;try{d=c.getImageData(0,0,w,h).data}catch(e){return}const cand=[];for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;if(d[i+3]>140)cand.push([x,y,d[i],d[i+1],d[i+2]])}
@@ -138,7 +138,7 @@ return <section ref={root} onPointerMove={mv} onPointerLeave={()=>{const q=st.cu
 <span style={{position:'absolute',right:0,bottom:0,font:'var(--text-label)',color:'var(--fg-3)'}}>Hover the parrot to read its words</span></div>
 </section>;}
 
-/* 2b — Museum vitrine: glass case you can turn, facts etched on each pane */
+/* 2b - Museum vitrine: glass case you can turn, facts etched on each pane */
 function LsVitrine(){const t=useClock();const [rot,setRot]=React.useState(-20);const [hold,setHold]=React.useState(false);const drag=React.useRef(null);const C=380,HC=C/2;
 React.useEffect(()=>{if(hold)return;const id=setInterval(()=>setRot(r=>Math.round((r-20)/90)*90-90+20),3600);return()=>clearInterval(id)},[hold]);
 const front=((Math.round(-(rot-20)/90)%4)+4)%4;const f=FACTS[front];
@@ -163,5 +163,5 @@ return <section style={{...sec,display:'grid',gridTemplateColumns:'minmax(0,1fr)
 </section>;}
 
 window.LsDepth=LsDepth;
-window.LOGO_STORY_VARIANTS=[['2a','950 words parrot',LsWords,'The parrot is drawn with exactly 950 tiny words — N’kisi’s vocabulary. They fly in from a sphere and lock into the logo as a live counter climbs to 950; the 3D word-parrot turns with the cursor and words near it enlarge so you can read them.'],['2b','Museum vitrine',LsVitrine,'The parrot on display inside a 3D glass case under a spotlight, on a trade-mark plinth. Turn the case (auto or drag) — each glass pane carries one fact; the parrot always faces you.'],['1a','Spinning medallion',LsCoin,'The parrot mark minted on a thick 3D coin that spins and floats; the back carries the trade-mark seal. Facts list on the left; hover slows the spin.'],['1b','Hologram projector',LsHolo,'The parrot projected as a flickering hologram above a glowing pedestal with orbit rings and a scan line; HUD labels for each fact link to it.'],['1c','Depth logo + pins',LsDepth,'v3 — deeper 16-slice extruded parrot on a faint grid, cursor-driven light sheen and tilt. Five anatomy-style leader lines run from points on the logo to always-visible labels; the active line pulses and a timed card tours the facts. Arrow keys work.'],['1d','Fact coverflow',LsFlow,'The five N’kisi facts as a 3D coverflow over a ghosted parrot — 950 words, “flied”, photos, new terms, 30 years of research.']];
+window.LOGO_STORY_VARIANTS=[['2a','950 words parrot',LsWords,'The parrot is drawn with exactly 950 tiny words - N’kisi’s vocabulary. They fly in from a sphere and lock into the logo as a live counter climbs to 950; the 3D word-parrot turns with the cursor and words near it enlarge so you can read them.'],['2b','Museum vitrine',LsVitrine,'The parrot on display inside a 3D glass case under a spotlight, on a trade-mark plinth. Turn the case (auto or drag) - each glass pane carries one fact; the parrot always faces you.'],['1a','Spinning medallion',LsCoin,'The parrot mark minted on a thick 3D coin that spins and floats; the back carries the trade-mark seal. Facts list on the left; hover slows the spin.'],['1b','Hologram projector',LsHolo,'The parrot projected as a flickering hologram above a glowing pedestal with orbit rings and a scan line; HUD labels for each fact link to it.'],['1c','Depth logo + pins',LsDepth,'v3 - deeper 16-slice extruded parrot on a faint grid, cursor-driven light sheen and tilt. Five anatomy-style leader lines run from points on the logo to always-visible labels; the active line pulses and a timed card tours the facts. Arrow keys work.'],['1d','Fact coverflow',LsFlow,'The five N’kisi facts as a 3D coverflow over a ghosted parrot - 950 words, “flied”, photos, new terms, 30 years of research.']];
 })();

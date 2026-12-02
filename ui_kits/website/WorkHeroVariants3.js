@@ -1,4 +1,4 @@
-/* Work page — "Our work" hero iterations I–K (premium). Needs gsap + ScrollTrigger. */
+/* Work page - "Our work" hero iterations I-K (premium). Needs gsap + ScrollTrigger. */
 (()=>{
 const U='https://nkisi.in/wp-content/uploads/elementor/thumbs/';
 const IMG=[U+'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg',U+'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg',U+'0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp',U+'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg',U+'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg',U+'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
@@ -8,7 +8,7 @@ const LEAD='Workshops, outbound training, induction programs and team-building a
 const ctas='<div class="ctas"><a class="btn p" href="#">View all projects ↓</a><a class="btn s" href="#">Work with us</a></div>';
 const m=t=>`<span class="m"><span>${t}</span></span>`;
 
-/* I — Editorial index: giant serif list, cursor-following image reveal */
+/* I - Editorial index: giant serif list, cursor-following image reveal */
 function I(el){el.innerHTML=`<div class="wrap"><div class="tp"><div class="hl"><span class="eb">Our work · Index</span><h1 class="h1">${m('Selected')}${m('<em>programmes</em>')}</h1></div><p class="lead">${LEAD}</p></div><div class="ls">${P.map((p,i)=>`<a class="r" href="#" data-i="${i}"><i class="hr"></i><span class="n mono">${nn(i)}</span><span class="t">${m(`<b>${p[0]}</b>`)}</span><span class="k mono">${p[1]}</span><span class="c">${p[3]}</span></a>`).join('')}</div><div class="bt">${ctas}<span class="mono">${String(N).padStart(2,'0')} programmes · hover to preview</span></div></div><div class="pv"><div class="pvi">${P.map((p,i)=>`<img src="${im(i)}" alt="">`).join('')}</div></div>`;
 const pv=$('.pv',el),imgs=$$('.pvi img',el),rows=$$('.r',el);let z=1,on=false,lx=0;gsap.set(imgs,{clipPath:'inset(100% 0 0 0)'});
 const qx=gsap.quickTo(pv,'x',{duration:.6,ease:'power3'}),qy=gsap.quickTo(pv,'y',{duration:.6,ease:'power3'}),qr=gsap.quickTo(pv,'rotation',{duration:.8,ease:'power3'});
@@ -18,7 +18,7 @@ $('.ls',el).addEventListener('pointerleave',()=>{on=false;gsap.to(pv,{opacity:0,
 gsap.timeline({scrollTrigger:{trigger:el,start:'top 70%'}}).from($('.eb',el),{opacity:0,y:10,duration:.5}).from($$('.h1 .m>span',el),{yPercent:110,duration:1,stagger:.1,ease:'expo.out'},.05).from($('.lead',el),{opacity:0,y:14,duration:.6},.4).from($$('.hr',el),{scaleX:0,duration:1.2,stagger:.07,ease:'expo.inOut'},.3).from($$('.r .t .m>span',el),{yPercent:110,duration:.9,stagger:.07,ease:'expo.out'},.5).from($$('.r .n,.r .k,.r .c',el),{opacity:0,y:10,duration:.5,stagger:.02},.7).from($('.bt',el),{opacity:0,y:12,duration:.5},1.1);
 const ts=$$('.r .t',el);ScrollTrigger.create({trigger:el,start:'top bottom',end:'bottom top',onUpdate:s=>{const v=gsap.utils.clamp(-7,7,s.getVelocity()/-300);gsap.to(ts,{skewY:v,duration:.3,overwrite:true});gsap.to(ts,{skewY:0,duration:.8,delay:.3})}})}
 
-/* J — Cinematic showreel: letterbox opens, chapters wipe across, timecode runs */
+/* J - Cinematic showreel: letterbox opens, chapters wipe across, timecode runs */
 function J(el){el.innerHTML=`<div class="stg">${P.map((p,i)=>`<div class="sl"><img src="${im(i)}" alt=""></div>`).join('')}<i class="edge"></i><i class="vg"></i></div><i class="bar t"></i><i class="bar b"></i><div class="wrap"><span class="eb">Our work · Showreel</span><h1 class="h1">${m('Stories from')}${m('<span class="o">the field</span>')}</h1><p class="lead">${LEAD}</p>${ctas}</div><div class="hud"><div class="np"><span class="mono">Now playing · <span class="k">${P[0][2]}</span></span><b class="nm">${P[0][0]}</b></div><div class="ch">${P.map((p,i)=>`<button type="button" aria-label="${p[0]}"><i><b></b></i><span class="mono">${nn(i)}</span></button>`).join('')}</div><span class="tc mono">00:00:00:00</span></div>`;
 const sls=$$('.sl',el),edge=$('.edge',el),bs=$$('.ch button',el),bb=$$('.ch b',el),nm=$('.nm',el),k=$('.np .k',el),tc=$('.tc',el),bars=$$('.bar',el);let cur=-1,z=1,live=false,tw;const t0=performance.now();
 gsap.set(sls,{clipPath:'inset(0 100% 0 0)'});
@@ -33,7 +33,7 @@ gsap.timeline({scrollTrigger:{trigger:el,start:'top 60%'}}).fromTo(bars,{height:
 gsap.set(bars[0],{transformOrigin:'50% 0'});gsap.set(bars[1],{transformOrigin:'50% 100%'});
 gsap.timeline({scrollTrigger:{trigger:el,start:'top top',end:'bottom top',scrub:.6}}).fromTo($('.wrap',el),{y:0,opacity:1},{y:-80,opacity:0,ease:'none',immediateRender:false},0).to($('.stg',el),{scale:1.1,ease:'none'},0).to(bars,{scaleY:()=>el.offsetHeight/2/BH(),ease:'none'},0).fromTo($('.hud',el),{opacity:1},{opacity:0,ease:'none',duration:.3,immediateRender:false},0)}
 
-/* K — Spatial gallery: pinned; scrolling flies the camera through floating programme photos */
+/* K - Spatial gallery: pinned; scrolling flies the camera through floating programme photos */
 function K(el){const M=14,D=650,rnd=(i,s)=>{const x=Math.sin(i*12.9898+s*78.233)*43758.5453;return x-Math.floor(x)};
 el.innerHTML=`<div class="pin"><div class="sp">${Array.from({length:M},(_,i)=>`<figure class="f3"><img src="${im(i)}" alt=""><figcaption class="mono">${P[i%N][0]}</figcaption></figure>`).join('')}</div><div class="hl"><span class="eb">Our work</span><h1 class="h1">${m('Step inside')}${m('<span class="o">the work</span>')}</h1><p class="lead">${LEAD}</p>${ctas}</div><div class="dp"><span class="mono">Depth</span><i><b></b></i><span class="mono dv">000 m</span></div><span class="mono cue">Scroll to travel ↓</span></div>`;
 const fs=$$('.f3',el),pin=$('.pin',el),hl=$('.hl',el),dv=$('.dv',el),db=$('.dp b',el),cue=$('.cue',el);

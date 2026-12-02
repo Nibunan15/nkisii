@@ -1,4 +1,4 @@
-/* Work page — "Our work" hero iterations A–D. Needs gsap + ScrollTrigger. */
+/* Work page - "Our work" hero iterations A-D. Needs gsap + ScrollTrigger. */
 (()=>{
 const U='https://nkisi.in/wp-content/uploads/elementor/thumbs/';
 const IMG=[U+'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg',U+'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg',U+'0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp',U+'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg',U+'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg',U+'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
@@ -10,7 +10,7 @@ const ctas='<div class="ctas"><a class="btn p" href="#">View all projects ↓</a
 const chars=t=>t.split(' ').map(w=>`<span class="wd">${[...w].map(c=>`<span class="ch">${c}</span>`).join('')}</span>`).join(' ');
 const intro=(el,at=0)=>{const tl=gsap.timeline({scrollTrigger:{trigger:el,start:'top 70%'}});tl.from($$('.eb,.crumb',el),{opacity:0,y:12,duration:.6,stagger:.08},at).from($$('.h1 .ch',el),{yPercent:115,rotation:8,transformOrigin:'0 100%',duration:.9,stagger:.025,ease:'expo.out'},at+.1).from($$('.lead,.ctas',el),{opacity:0,y:16,duration:.7,stagger:.1,ease:'power3.out'},at+.5);return tl};
 
-/* A — Photo in type */
+/* A - Photo in type */
 function A(el){el.innerHTML=`<div class="wrap"><span class="eb">Our work</span><div class="tw"><h1 class="big" style="background-image:url(${im(0)})">OUR WORK</h1><h1 class="big b2" style="background-image:url(${im(1)})">OUR WORK</h1></div><div class="row"><p class="lead">${LEAD}</p><div class="capx"><span class="mono k">${P[0][2]}</span><b class="nm">${P[0][0]}</b><span class="mono ds">${P[0][1]}</span></div></div>${ctas}<div class="dots">${P.map((_,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div></div>`;
 const a=$('.big',el),b=$('.b2',el),nm=$('.nm',el),k=$('.k',el),ds=$('.ds',el),dots=$$('.dots i',el);let i=0;
 gsap.set(b,{opacity:0});gsap.to([a,b],{backgroundPosition:'100% 50%',duration:14,ease:'sine.inOut',repeat:-1,yoyo:true});
@@ -20,7 +20,7 @@ gsap.from($$('.big',el),{yPercent:30,opacity:0,letterSpacing:'.3em',duration:1.4
 gsap.from($$('.eb,.row>*,.ctas,.dots',el),{opacity:0,y:16,duration:.7,stagger:.08,delay:.5,scrollTrigger:{trigger:el,start:'top 70%'}});
 gsap.to($('.tw',el),{scale:1.25,yPercent:-10,ease:'none',scrollTrigger:{trigger:el,start:'top top',end:'bottom top',scrub:true}})}
 
-/* B — Filmstrip gate */
+/* B - Filmstrip gate */
 function B(el){const fr=[...P,...P].map((p,i)=>`<div class="fr" data-i="${i%N}"><img src="${im(i)}" alt=""><span class="mono">${String(i%N+1).padStart(2,'0')} · ${p[2]}</span></div>`).join('');
 el.innerHTML=`<div class="wrap"><div class="l"><span class="eb">Our work</span><h1 class="h1">${chars('Every programme,')}<br>${chars('a story')}</h1><p class="lead">${LEAD}</p>${ctas}<div class="gcap"><span class="mono gk">Now showing</span><b class="gn">${P[0][0]}</b><span class="gd">${P[0][1]}</span></div></div><div class="film"><div class="tr">${fr}</div><i class="gate"></i><span class="mono gl">GATE</span></div></div>`;
 intro(el);const tr=$('.tr',el),frs=$$('.fr',el),gn=$('.gn',el),gd=$('.gd',el),film=$('.film',el);let last=-1;
@@ -30,7 +30,7 @@ film.addEventListener('pointerenter',()=>gsap.to(roll,{timeScale:.15,duration:.6
 ScrollTrigger.create({trigger:el,start:'top bottom',end:'bottom top',onUpdate:s=>{const v=gsap.utils.clamp(-4,4,s.getVelocity()/400);gsap.to(roll,{timeScale:1+Math.abs(v),duration:.3,overwrite:true});gsap.to(roll,{timeScale:1,duration:1,delay:.3})}});
 gsap.from(film,{clipPath:'inset(50% 0 50% 0)',duration:1.3,ease:'expo.inOut',scrollTrigger:{trigger:el,start:'top 70%'}})}
 
-/* C — Shutter mosaic */
+/* C - Shutter mosaic */
 function C(el){el.innerHTML=`<div class="mos">${Array.from({length:12},(_,i)=>`<div class="tl"><img src="${im(i)}" alt=""></div>`).join('')}</div><div class="veil"></div><div class="wrap"><span class="eb">Our work</span><h1 class="h1">${chars('Built with teams')}<br>${chars('and campuses')}</h1><p class="lead">${LEAD}</p>${ctas}<div class="stats"><div><b data-n="17">0</b><span class="mono">Programmes</span></div><div><b data-n="160" data-s="+">0</b><span class="mono">Institutions</span></div><div><b data-n="30000" data-s="+">0</b><span class="mono">Lives touched</span></div></div></div>`;
 const tls=$$('.tl',el);gsap.set(tls,{clipPath:'inset(0 0 100% 0)'});
 const tl=gsap.timeline({scrollTrigger:{trigger:el,start:'top 70%'}});tl.to(tls,{clipPath:'inset(0 0 0% 0)',duration:.9,ease:'expo.inOut',stagger:{each:.06,from:'random'}}).from($$('.tl img',el),{scale:1.4,duration:1.4,ease:'expo.out',stagger:{each:.06,from:'random'}},0);intro(el,.5);
@@ -39,7 +39,7 @@ setInterval(()=>{const t=tls[Math.floor(Math.random()*tls.length)],img=$('img',t
 gsap.to(tls,{y:(i)=>(i%4-1.5)*-60,ease:'none',scrollTrigger:{trigger:el,start:'top top',end:'bottom top',scrub:true}});
 el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();gsap.to($('.mos',el),{x:((e.clientX-r.left)/r.width-.5)*-24,y:((e.clientY-r.top)/r.height-.5)*-16,duration:1,ease:'power3'})})}
 
-/* D — Client marquee */
+/* D - Client marquee */
 function D(el){const row=(d)=>`<div class="mq" data-d="${d}"><div class="mt">${[...CL,...CL].map((c,i)=>`<span>${c}<i></i></span>`).join('')}</div></div>`;
 el.innerHTML=`<div class="wrap"><span class="eb">Our work</span><h1 class="h1">${chars('Trusted by the')}<br>${chars('people we train')}</h1><p class="lead">${LEAD}</p>${ctas}</div><div class="rows">${row(1)}${row(-1)}${row(1)}</div><div class="spot"><img src="${im(0)}" alt=""></div>`;
 intro(el);const mqs=$$('.mq',el).map(m=>{const t=$('.mt',m),d=+m.dataset.d;const tw=gsap.fromTo(t,{xPercent:d>0?0:-50},{xPercent:d>0?-50:0,duration:38,ease:'none',repeat:-1});return tw});

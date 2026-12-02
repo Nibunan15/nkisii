@@ -23,7 +23,7 @@ const In=({d=0,children,style})=><div style={{animation:`apIn .9s ${d}s cubic-be
 const Tabs3=({items,a,set})=><div style={{display:'flex',gap:8,flexWrap:'wrap'}}>{items.map((l,i)=><button key={l} onClick={()=>set(i)} style={{all:'unset',cursor:'pointer',padding:'10px 14px',whiteSpace:'nowrap',border:'1px solid '+(a===i?'var(--teal-400)':'var(--border-1)'),background:a===i?'var(--accent-subtle)':'transparent',color:a===i?'var(--fg-1)':'var(--fg-3)',font:'600 14px/1 var(--font-sans)',display:'flex',gap:8}}><span style={{fontFamily:'var(--font-mono)',color:'var(--fg-accent)'}}>0{i+1}</span>{l}</button>)}</div>;
 const MissionList=({size=15})=><ol style={{margin:0,padding:0,listStyle:'none',display:'flex',flexDirection:'column',gap:12}}>{MISSION.map((m,i)=><li key={i} style={{display:'grid',gridTemplateColumns:'30px minmax(0,1fr)',gap:8,color:'var(--fg-2)',fontSize:size,lineHeight:1.5}}><span style={{...mono,fontSize:13,paddingTop:3}}>0{i+1}</span>{m}</li>)}</ol>;
 
-/* 1a — Rotating triangular prism: Who we are · Vision · Mission */
+/* 1a - Rotating triangular prism: Who we are · Vision · Mission */
 const FACES=[['Who we are','users'],['Our vision','eye'],['Our mission','target']];
 function ApPrism(){const [hold,setHold]=React.useState(false);const [a,setA]=useAuto(3,4800,hold);const [ref,p,on]=usePtr();const turns=React.useRef(0);const last=React.useRef(0);
 if(a!==last.current){const d=((a-last.current)%3+3)%3;turns.current+=d===2?-1:d;last.current=a}
@@ -44,7 +44,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 {face(2,<MissionList/>)}
 </div></div></section>;}
 
-/* 1b — Exploded glass layers */
+/* 1b - Exploded glass layers */
 function ApLayers(){const [ref,p,on]=usePtr();const [open,setOpen]=React.useState(false);const ex=open?1:0;
 const L=[['Our mission',<MissionList size={14}/>,'target'],['Our vision',<p style={{margin:0,color:'var(--fg-1)',fontSize:17,lineHeight:1.5}}>{VISION}</p>,'eye'],['Who we are',<p style={{margin:0,color:'var(--fg-2)',fontSize:16,lineHeight:1.6}}>{P[0]}</p>,'users']];
 return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColumns:'420px minmax(0,1fr)',gap:40,padding:'80px 96px',alignItems:'center'}}>
@@ -59,7 +59,7 @@ return <section ref={ref} {...on} style={{...sec,display:'grid',gridTemplateColu
 <div style={{position:'absolute',inset:-40,border:'1px dashed rgba(68,224,226,.2)',transform:'translateZ(-30px)'}}></div>
 </div></div></section>;}
 
-/* 1c — Book: pages turn in 3D */
+/* 1c - Book: pages turn in 3D */
 const PAGES=[['Who we are',P[0]],['Our approach',P[1]],['Our commitment',P[2]],['Our vision',VISION]];
 function ApBook(){const [hold,setHold]=React.useState(false);const [a,setA]=useAuto(PAGES.length+1,3600,hold);const [ref,p,on]=usePtr();
 const PW=440,PH=540;
@@ -78,7 +78,7 @@ return <section ref={ref} {...on} style={{...sec,display:'flex',flexDirection:'c
 </section>;}
 
 const apArrow={all:'unset',cursor:'pointer',width:40,height:40,display:'flex',alignItems:'center',justifyContent:'center',border:'1px solid var(--border-2)',color:'var(--fg-1)',font:'600 16px var(--font-sans)',background:'rgba(7,14,15,.6)'};
-/* 1d v2 — Mission orbit: pillars orbit the parrot core, energy beam to the active one */
+/* 1d v2 - Mission orbit: pillars orbit the parrot core, energy beam to the active one */
 function useClock(){const [t,setT]=React.useState(0);React.useEffect(()=>{let id,to,dead=false;const t0=performance.now();const step=()=>{if(dead)return;setT(performance.now()-t0);let done=false;id=requestAnimationFrame(()=>{done=true;clearTimeout(to);step()});to=setTimeout(()=>{if(!done){cancelAnimationFrame(id);step()}},60)};step();return()=>{dead=true;cancelAnimationFrame(id);clearTimeout(to)}},[]);return t;}
 const MI_ICONS=['trending-up','users','git-merge','sparkles'];
 const MI_TITLES=['Drive growth','Develop leaders','Bridge the gap','Sustain impact'];
@@ -123,5 +123,5 @@ return <React.Fragment key={i}>
 <div style={{position:'absolute',right:0,bottom:0,display:'flex',gap:10,alignItems:'center',zIndex:40}}><button onClick={()=>{setHold(true);setA((a+3)%4)}} aria-label="Previous mission" style={apArrow}>←</button><span style={{...mono,minWidth:64,textAlign:'center',whiteSpace:'nowrap'}}>0{a+1} / 04</span><button onClick={()=>{setHold(true);setA((a+1)%4)}} aria-label="Next mission" style={apArrow}>→</button></div>
 </div></section>;}
 
-window.ApTurntable=ApTurntable;window.ABOUTPAGE_ABOUT_VARIANTS=[['1a','Rotating prism',ApPrism,'A 3D triangular prism with three faces — Who we are · Our vision · Our mission. Auto-rotates; tabs jump; tilts with the cursor.'],['1b','Exploded layers',ApLayers,'Who we are, Vision and Mission as stacked glass layers in isometric 3D — hover (or the button) explodes them apart in depth.'],['1c','Turning book',ApBook,'The story as a 3D book: pages turn to Who we are → Approach → Commitment → Vision, revealing the mission spread. Click to turn.'],['1d','Mission orbit',ApTurntable,'Four mission cards orbit the glowing parrot core on a 3D ellipse with depth blur; an animated energy beam links the parrot to the active mission. Auto-advances with a progress ring; hover the list or a card to pick.']];
+window.ApTurntable=ApTurntable;window.ABOUTPAGE_ABOUT_VARIANTS=[['1a','Rotating prism',ApPrism,'A 3D triangular prism with three faces - Who we are · Our vision · Our mission. Auto-rotates; tabs jump; tilts with the cursor.'],['1b','Exploded layers',ApLayers,'Who we are, Vision and Mission as stacked glass layers in isometric 3D - hover (or the button) explodes them apart in depth.'],['1c','Turning book',ApBook,'The story as a 3D book: pages turn to Who we are → Approach → Commitment → Vision, revealing the mission spread. Click to turn.'],['1d','Mission orbit',ApTurntable,'Four mission cards orbit the glowing parrot core on a 3D ellipse with depth blur; an animated energy beam links the parrot to the active mission. Auto-advances with a progress ring; hover the list or a card to pick.']];
 })();

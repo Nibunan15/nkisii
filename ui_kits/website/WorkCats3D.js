@@ -1,4 +1,4 @@
-/* Work page — "College · Content · Corporate" 3D category deck. Needs gsap + ScrollTrigger + lucide. */
+/* Work page - "College · Content · Corporate" 3D category deck. Needs gsap + ScrollTrigger + lucide. */
 (()=>{
 const CSS=`#wc3{position:relative;overflow:hidden;padding:104px 0 96px;background:radial-gradient(900px 500px at 50% 0%,rgba(68,224,226,.07),transparent 70%)}
 #wc3 .in{max-width:var(--container,1200px);margin:0 auto;padding:0 var(--gutter,24px);box-sizing:border-box;display:flex;flex-direction:column;gap:40px}
@@ -21,7 +21,7 @@ const CSS=`#wc3{position:relative;overflow:hidden;padding:104px 0 96px;backgroun
 #wc3 .rw>*{position:relative}#wc3 .rw small{font-size:13px;font-weight:500;color:var(--fg-3)}#wc3 .rw .nm{display:flex;gap:10px;align-items:center}#wc3 .rw svg{width:16px;height:16px;color:#44E0E2}#wc3 a.rw:hover .ar{transform:translate(3px,-3px)}#wc3 .ar{transition:transform .3s}
 #wc3 .mr{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:10px 0 0;background:none;border:0;cursor:pointer;color:#44E0E2;font:700 12px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;transform:translateZ(30px)}#wc3 .mr svg{width:14px;height:14px;transition:transform .4s}#wc3 .cd.open .mr svg{transform:rotate(180deg)}
 #wc3 .flr{position:absolute;left:10%;right:10%;bottom:-30px;height:60px;background:radial-gradient(50% 50% at 50% 50%,rgba(68,224,226,.18),transparent);filter:blur(10px);pointer-events:none}
-@media(max-width:900px){#wc3 .stage{grid-template-columns:minmax(0,1fr)}}`;
+@media(max-width:900px){#wc3 .stage{grid-template-columns:minmax(0,1fr);perspective:none}#wc3 .cd{transform:none!important}#wc3 .fc{transform:none!important;opacity:1!important}#wc3 .in{padding-left:20px;padding-right:20px}#wc3 .bn{font-size:120px}}`;
 const $=(q,r)=>r.querySelector(q),$$=(q,r)=>[...r.querySelectorAll(q)],RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function build(el,{col,cor,ch,split,type}){
 const LIM=5,row=(a,b)=>`<div class="rw"><span>${a}</span><small>${b}</small></div>`;

@@ -19,7 +19,7 @@ const replayBtn={all:'unset',cursor:'pointer',font:'var(--text-label)',color:'va
 const Left=({children,w=440,o=1})=><div style={{position:'absolute',left:96,top:0,bottom:0,width:w,display:'flex',flexDirection:'column',justifyContent:'center',gap:26,opacity:o,zIndex:3}}>{children}</div>;
 const Hd=({s=50})=><h2 style={{margin:0,font:'var(--text-display)',fontSize:s,lineHeight:1.06,color:'var(--fg-1)',textWrap:'balance'}}>{A_H}</h2>;
 
-/* 3a — The book: a 3D book lies open on the table and turns its pages */
+/* 3a - The book: a 3D book lies open on the table and turns its pages */
 const PW=300,PH=400;
 const pageBase={position:'absolute',inset:0,backfaceVisibility:'hidden',WebkitBackfaceVisibility:'hidden',boxSizing:'border-box',padding:30,display:'flex',flexDirection:'column',gap:14,overflow:'hidden'};
 const TitlePage=({c,hide})=><div style={{...pageBase,visibility:hide?'hidden':'visible',transform:'rotateY(180deg)',background:'#0F1C1E',borderRight:'1px solid var(--border-1)',justifyContent:'space-between'}}><span style={{font:'700 96px/1 var(--font-display, serif)',color:'var(--teal-400)'}}>{c[0]}</span><span style={{width:56,height:56,display:'flex',alignItems:'center',justifyContent:'center',background:'var(--accent-subtle)',color:'var(--fg-accent)',clipPath:'var(--clip-chamfer-sm)'}}><Ico n={c[2]} s={26}/></span><span style={{font:'var(--text-h2)',fontSize:32,color:'var(--fg-1)'}}>{c[1]}</span></div>;
@@ -41,7 +41,7 @@ return <section {...ph} style={{...sec,background:'radial-gradient(ellipse 45% 5
 <button onClick={()=>setRk(k=>k+LOOP-lt)} style={replayBtn}>↻ Replay</button>
 </section>;}
 
-/* 3b — Word drum: a 3D cylinder of values spins like a slot reel */
+/* 3b - Word drum: a 3D cylinder of values spins like a slot reel */
 const WORDS=['People','Performance','Excellence','Transformation','Strategy','Behaviour','Growth','Impact'];
 const DH=110,DR=DH/(2*Math.tan(Math.PI/WORDS.length));
 function B3Drum(){const t=useT();const [m,ph]=usePtr();const STEP=1900;const seg=Math.floor(t/STEP),p=clamp(((t%STEP)-1150)/750);const pos=seg+eback(p);const intro=eo(t/1500);const spinIn=(1-eo(t/2200))*-720;const act=Math.round(pos)%WORDS.length;
@@ -58,7 +58,7 @@ return <div key={w} style={{position:'absolute',inset:0,display:'flex',alignItem
 <Left w={430} o={intro}><span style={eb}>About us</span><Hd s={46}/><p style={{margin:0,font:'var(--text-body-lg)',fontSize:18,lineHeight:1.55,color:'var(--fg-2)',textWrap:'pretty'}}>{A_P[0]}</p><Ctas/></Left>
 </section>;}
 
-/* 3c — Mosaic assembly v2: tiles assemble the brand, then flip in waves through each chapter */
+/* 3c - Mosaic assembly v2: tiles assemble the brand, then flip in waves through each chapter */
 const TC=6,TR=5,TW=96,TH=88,MW=TC*TW,MH=TR*TH;
 const TILES=Array.from({length:TC*TR},(_,i)=>{const r=k=>{const v=Math.sin(i*127.1+k*311.7)*43758.5;return v-Math.floor(v)};const c=i%TC,rw=Math.floor(i/TC);return {c,rw,x:(r(1)-.5)*1400,y:(r(2)-.5)*900,z:600+r(3)*900,rx:(r(4)-.5)*540,ry:(r(5)-.5)*540,d:Math.hypot(c-2.5,rw-2)*110+r(6)*120}});
 const MBrand=()=><div style={{position:'absolute',inset:0,background:'var(--teal-400)'}}><img src={MARK()} alt="" style={{position:'absolute',left:MW*.19,top:MH*.1,width:MW*.62,filter:'brightness(0)',opacity:.82}}/></div>;
@@ -93,7 +93,7 @@ return <div key={i} style={{position:'absolute',left:tl.c*TW,top:tl.rw*TH,width:
 <span style={{position:'absolute',right:40,bottom:28,font:'var(--text-label)',color:'var(--fg-3)',zIndex:5}}>{C.hold&&pauseable?'Paused · move away to resume':'Hover to pause · click a chapter'}</span>
 </section>;}
 
-/* 3d — Orbit: three chapter cards orbit the parrot on a tilted ring */
+/* 3d - Orbit: three chapter cards orbit the parrot on a tilted ring */
 function B3Orbit(){const t=useT();const [m,ph]=usePtr();const STEP=3600;const seg=Math.floor(t/STEP),p=clamp(((t%STEP)-2700)/900);const intro=eo(t/1800);const rot=-(seg+eback(p))*120+(1-intro)*-220+m.x*14;const act=((seg+(p>.5?1:0))%3+3)%3;
 const CX=890,CY=400,RX=280,RZ=260;
 return <section {...ph} style={{...sec,background:'radial-gradient(ellipse 40% 50% at 65% 45%,#0F282B 0%,var(--ink-950) 72%)'}}>
@@ -107,9 +107,10 @@ return <article key={n} style={{position:'absolute',left:CX-150,top:CY-10,width:
 <div style={{display:'flex',gap:8}}>{[0,1,2].map(i=><span key={i} style={{height:3,width:i===act?48:20,background:i===act?'var(--teal-400)':'var(--border-1)',transition:'width .5s,background .5s'}}></span>)}</div><Ctas/></Left>
 </section>;}
 
+const mobStack=(w,W,H,bg,id,ref,el)=><section id={id} ref={ref} style={{position:'relative',width:'100%',background:bg,overflow:'hidden'}}>{[[56,540],[540,740]].map(([x,cw],k)=>{const s=w/cw;return <div key={k} style={{position:'relative',height:Math.round(H*s),overflow:'hidden'}}><div style={{position:'absolute',left:0,top:0,width:W,height:H,transform:'scale('+s+') translateX('+(-x)+'px)',transformOrigin:'0 0'}}>{el}</div></div>})}</section>;
 function MosaicHome({onRead,onServices}){const ref=React.useRef();const [w,setW]=React.useState(1280);
 React.useLayoutEffect(()=>{const el=ref.current;const ro=new ResizeObserver(()=>setW(el.clientWidth));ro.observe(el);setW(el.clientWidth);return()=>ro.disconnect()},[]);
-const wide=w>=1000;
+const wide=true;
 if(wide){const s=Math.min(1,w/W);return <section id="about" ref={ref} style={{position:'relative',width:'100%',background:'var(--ink-950)',overflow:'hidden'}}><div style={{position:'relative',height:H*s}}><div style={{position:'absolute',left:'50%',top:0,width:W,height:H,marginLeft:-W/2,transform:`scale(${s})`,transformOrigin:'top center'}}><B3Mosaic onRead={onRead} onServices={onServices}/></div></div></section>;}
 const CW2=680,CH2=600,s=w/CW2;
 return <section id="about" ref={ref} style={{position:'relative',width:'100%',background:'var(--ink-950)',overflow:'hidden',padding:'80px 0 0'}}>

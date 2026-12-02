@@ -11,7 +11,7 @@ const Count=({n,l,left})=><div style={{position:'absolute',bottom:36,[left?'left
 const Tile=({n,id,w,h,refFn,pad=12})=><div ref={refFn} style={{position:'absolute',left:-w/2,top:-h/2,width:w,height:h,willChange:'transform,opacity'}}><div aria-hidden="true" style={{position:'absolute',inset:-3,clipPath:'var(--clip-chamfer-md)',background:'linear-gradient(135deg,#7FF0F1,rgba(68,224,226,.12) 45%,rgba(68,224,226,.12) 55%,#44E0E2)'}}></div><Logo n={n} id={id} pad={pad} style={{clipPath:'var(--clip-chamfer-md)'}}/></div>;
 const md=(x,n)=>((x%n)+n)%n;
 
-/* 2f — Rolling cube grid: each half is a 3×3 grid of 3D cubes that roll in a wave to reveal the next partners */
+/* 2f - Rolling cube grid: each half is a 3×3 grid of 3D cubes that roll in a wave to reveal the next partners */
 function PCubes(){const [s,setS]=React.useState(0);const [hold,setHold]=React.useState(false);
 React.useEffect(()=>{if(hold)return;const id=setInterval(()=>setS(x=>x+1),3000);return()=>clearInterval(id)},[hold]);
 const S=React.useRef({mx:0,my:0,tx:0,ty:0}),rl=React.useRef(),rr=React.useRef();
@@ -32,7 +32,7 @@ return <section ref={root} {...ptr(S,root)} onMouseEnter={()=>setHold(true)} onM
 <Count n={A.length} left/><Count n={C.length}/>
 </section>;}
 
-/* 2g — Twin turntables: two tiered 3D platforms spinning opposite ways, logos standing on their rims */
+/* 2g - Twin turntables: two tiered 3D platforms spinning opposite ways, logos standing on their rims */
 function PTurntables(){const S=React.useRef({a:0,s:1,hold:false,mx:0,my:0,tx:0,ty:0}),TA=React.useRef([]),TB=React.useRef([]),ra=React.useRef(),rb=React.useRef();
 const R=240,TW=104,TH=56,TY=52;
 const place=(els,list,rot)=>{const per=Math.ceil(list.length/2);list.forEach((_,i)=>{const el=els[i];if(!el)return;const tier=i%2,j=Math.floor(i/2);const a=j*360/per+rot+tier*180/per;const z=Math.cos(a*Math.PI/180);el.style.transform=`translateY(${tier?TY:-TY}px) rotateY(${a}deg) translateZ(${R}px) rotateY(${-a}deg) scale(${.82+.18*(z+1)/2})`;el.style.opacity=.2+.8*Math.pow((z+1)/2,1.4)})};
@@ -49,7 +49,7 @@ return <section ref={root} {...ptr(S,root)} onMouseEnter={()=>{S.current.hold=tr
 <Count n={A.length} left/><Count n={C.length}/>
 </section>;}
 
-/* 2h — Twin vortex: two portals side by side; logos spiral out of each toward the viewer */
+/* 2h - Twin vortex: two portals side by side; logos spiral out of each toward the viewer */
 function PVortex(){const S=React.useRef({o:0,s:1,hold:false,mx:0,my:0,tx:0,ty:0}),TA=React.useRef([]),TB=React.useRef([]),RA=React.useRef([]),RB=React.useRef([]),ra=React.useRef(),rb=React.useRef();
 const R=200,DEPTH=2600,NEAR=260,TW=136,TH=76,RINGS=7;
 const zAt=t=>-DEPTH+t*(DEPTH+NEAR);
@@ -71,7 +71,7 @@ return <section ref={root} {...ptr(S,root)} onMouseEnter={()=>{S.current.hold=tr
 
 window.NKP3={useLoop,ptr,Header,TopFade,Seam,Count,Tile,md,CSS};
 window.PARTNERS_V2.push(
-['2f','Rolling cube grid',PCubes,'Each half is a 3×3 grid of solid 3D cubes. Every 3s they roll forward in a diagonal wave to reveal the next set of partners — institutions left, industry right. Hover pauses; cursor tilts.'],
+['2f','Rolling cube grid',PCubes,'Each half is a 3×3 grid of solid 3D cubes. Every 3s they roll forward in a diagonal wave to reveal the next set of partners - institutions left, industry right. Hover pauses; cursor tilts.'],
 ['2g','Twin turntables',PTurntables,'Two glowing two-tier platforms spinning in opposite directions, logos standing on their rims. Front logos scale up, back ones fade. Hover slows.'],
-['2h','Twin vortex',PVortex,'Two portals side by side. Logos spiral out of each one toward the viewer through moving light rings — institutions left, industry right, twisting opposite ways.']);
+['2h','Twin vortex',PVortex,'Two portals side by side. Logos spiral out of each one toward the viewer through moving light rings - institutions left, industry right, twisting opposite ways.']);
 })();

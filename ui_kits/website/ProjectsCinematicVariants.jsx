@@ -17,7 +17,7 @@ const Tag=({k})=><span style={{padding:'5px 10px',background:k==='Corporate'?'va
 const Head=({right,o=1})=><div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-end',gap:24,opacity:o}}><div style={{display:'flex',flexDirection:'column',gap:12}}><span style={eb}>About projects</span><h2 style={h2}>Our Latest Works</h2></div>{right}</div>;
 const Dots=({idx,go,st,SHOT})=><div style={{display:'flex',gap:8}}>{PJ.map((p,i)=><button key={i} onClick={()=>go(i)} title={p[0]} style={{all:'unset',cursor:'pointer',width:56,height:14,display:'flex',alignItems:'center'}}><span style={{position:'relative',width:'100%',height:2,background:'var(--border-2)'}}><span style={{position:'absolute',left:0,top:0,bottom:0,width:(i<idx?100:i===idx?st/SHOT*100:0)+'%',background:'var(--teal-400)'}}></span></span></button>)}</div>;
 
-/* 9a v2 — Film reel: diagonal wipe transitions, layered parallax, word-by-word titles, stat, filmstrip with live progress */
+/* 9a v2 - Film reel: diagonal wipe transitions, layered parallax, word-by-word titles, stat, filmstrip with live progress */
 function P9Reel({onAll}={}){const SHOT=5600,WIPE=1100;const {t,idx,st,hold,go}=useStep(SHOT);const [m,ph]=usePtr();const cur=React.useRef({x:-999,y:-999,on:0,sx:-999,sy:-999});const C=cur.current;C.sx+=(C.x-C.sx)*.18;C.sy+=(C.y-C.sy)*.18;const ring=React.useRef(0);ring.current+=((C.on?1:0)-ring.current)*.12;const p=PJ[idx];const prev=(idx+N-1)%N;
 const wipe=eio(st/WIPE);const first=t<WIPE&&idx===0;const bars=1-eo(t/1400);const out=eio((st-SHOT+500)/500);
 const words=p[0].split(' ');const wIn=i=>eo((st-WIPE*.55-i*70)/800);const dIn=eo((st-WIPE-250)/700);
@@ -45,7 +45,7 @@ return <section onPointerMove={e=>{ph.onPointerMove(e);const r=e.currentTarget.g
 <div style={{position:'absolute',left:0,right:0,top:0,height:H/2,background:'#000',transformOrigin:'top',transform:`scaleY(${bars})`,zIndex:20,pointerEvents:'none'}}></div><div style={{position:'absolute',left:0,right:0,bottom:0,height:H/2,background:'#000',transformOrigin:'bottom',transform:`scaleY(${bars})`,zIndex:20,pointerEvents:'none'}}></div>
 </section>;}
 
-/* 9b — 3D card stack: photos stacked in depth; the front card flies off and recycles to the back */
+/* 9b - 3D card stack: photos stacked in depth; the front card flies off and recycles to the back */
 function P9Stack(){const SHOT=3800;const {t,idx,st,hold,go}=useStep(SHOT);const [m,ph]=usePtr();const fly=eio((st-SHOT+900)/900);const p=PJ[idx];const tIn=eo((st-200)/800);
 return <section {...ph} style={{...sec,perspective:1500,background:'radial-gradient(ellipse 50% 60% at 70% 50%,#0D2629,var(--ink-950) 70%)'}}>
 <div style={{position:'absolute',left:96,top:0,bottom:0,width:420,display:'flex',flexDirection:'column',justifyContent:'center',gap:24}}>
@@ -58,7 +58,7 @@ return <section {...ph} style={{...sec,perspective:1500,background:'radial-gradi
 return <div key={i} style={{position:'absolute',inset:0,transformStyle:'preserve-3d',transform:d===0?`translate3d(${-e*900}px,${e*80}px,${e*300}px) rotateY(${e*-50}deg) rotateZ(${e*-12}deg)`:`translate3d(${x}px,${y}px,${z}px)`,opacity:d===0?1-e*.9:clamp(1.2-dd*.28),zIndex:10-d,boxShadow:'0 40px 80px rgba(0,0,0,.55)',border:'1px solid '+(d===0?'var(--teal-400)':'rgba(68,224,226,.2)'),overflow:'hidden'}}><Img id={q[3]} style={{filter:`brightness(${1-dd*.18})`,transform:`scale(${1.08-(d===0?st/SHOT*.06:0)})`}}/><div style={{position:'absolute',inset:0,background:'linear-gradient(0deg,rgba(7,14,15,.7),transparent 40%)'}}></div><span style={{position:'absolute',left:20,bottom:16,font:'700 13px var(--font-mono)',color:'#fff'}}>{pad2(i)}</span></div>})}
 </div></section>;}
 
-/* 9c — Split shutters: the photo assembles from vertical 3D shutters that turn to reveal each project */
+/* 9c - Split shutters: the photo assembles from vertical 3D shutters that turn to reveal each project */
 const SL=8;
 function P9Shutter(){const SHOT=4600;const {t,idx,st,hold,go}=useStep(SHOT);const [m,ph]=usePtr();const prev=(idx+N-1)%N;const PW=700,PH=480,SW=PW/SL;const p=PJ[idx];const tIn=eo((st-700)/800);
 return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(false)} style={{...sec,padding:'64px 96px'}}>
@@ -76,7 +76,7 @@ return <div key={i} style={{position:'absolute',left:i*SW,top:0,width:SW+.5,heig
 <div style={{opacity:tIn,transform:`translateY(${(1-tIn)*16}px)`,display:'flex',flexDirection:'column',gap:12}}><Tag k={p[2]}/><span style={{font:'var(--text-h2)',color:'var(--fg-1)',textWrap:'balance'}}>{p[0]}</span><p style={{margin:0,color:'var(--fg-2)',fontSize:16.5,lineHeight:1.55}}>{p[1]}</p></div></div>
 </section>;}
 
-/* 9d — Gallery corridor: four framed photos on a 3D wall; the camera dollies along and focuses each */
+/* 9d - Gallery corridor: four framed photos on a 3D wall; the camera dollies along and focuses each */
 function P9Gallery(){const SHOT=4200;const {t,idx,st,hold,go}=useStep(SHOT);const [m,ph]=usePtr();const GAP=560;const cam=idx*GAP+eio((st-SHOT+1100)/1100)*GAP;const camW=((cam%(N*GAP))+N*GAP)%(N*GAP);const p=PJ[idx];const tIn=eo((st-300)/800)*(1-eio((st-SHOT+900)/400));
 return <section {...ph} onMouseEnter={()=>hold(true)} onMouseLeave={()=>hold(false)} style={{...sec,perspective:1000,perspectiveOrigin:'50% 45%'}}>
 <div style={{position:'absolute',left:96,right:96,top:56,zIndex:5}}><Head right={<Dots idx={idx} go={go} st={st} SHOT={SHOT}/>}/></div>
@@ -91,9 +91,11 @@ return <div key={rep+'-'+i} style={{position:'absolute',left:x-220,top:-150,widt
 <div style={{display:'flex',alignItems:'baseline',gap:10}}><span style={{font:'var(--text-display)',fontSize:52,lineHeight:1,color:'var(--fg-accent)'}}>{p[4]}</span><span style={{font:'var(--text-label)',color:'var(--fg-3)',letterSpacing:'.12em',textTransform:'uppercase'}}>{p[5]}</span></div></div>
 </section>;}
 
+const mobStack=(w,W,H,bg,id,ref,el)=><section id={id} ref={ref} style={{position:'relative',width:'100%',background:bg,overflow:'hidden'}}>{[[56,540],[540,740]].map(([x,cw],k)=>{const s=w/cw;return <div key={k} style={{position:'relative',height:Math.round(H*s),overflow:'hidden'}}><div style={{position:'absolute',left:0,top:0,width:W,height:H,transform:'scale('+s+') translateX('+(-x)+'px)',transformOrigin:'0 0'}}>{el}</div></div>})}</section>;
 function ReelHome(props){const ref=React.useRef();const [w,setW]=React.useState(1280);React.useLayoutEffect(()=>{const el=ref.current;const ro=new ResizeObserver(()=>setW(el.clientWidth));ro.observe(el);setW(el.clientWidth);return()=>ro.disconnect()},[]);
-if(w<900&&window.HpWall)return <div ref={ref} style={{width:'100%'}}><window.HpWall fluid {...props}/></div>;
+
+if(w<900&&window.ProjectsMobile)return <div ref={ref} id="projects" style={{width:'100%'}}><window.ProjectsMobile {...props}/></div>;
 const sc=Math.min(1.25,w/W);return <section id="projects" ref={ref} style={{position:'relative',width:'100%',height:H*sc,background:'var(--ink-950)',overflow:'hidden'}}><div style={{position:'absolute',left:'50%',top:0,width:W,height:H,marginLeft:-W/2,transform:`scale(${sc})`,transformOrigin:'top center'}}><P9Reel {...props}/></div></section>;}
 window.ReelHome=ReelHome;
-window.PROJECTS_VARIANTS=[['9a','Film reel v3',P9Reel,'Letterbox opens; each project arrives with a glowing diagonal wipe and a rack-focus pull, the camera drifts in subtle 3D, a warm-teal light leak sweeps across, and a cursor spotlight + “PAUSED” ring follow the pointer. Titles settle word-by-word with a colour split; filmstrip tilts on hover and shows live progress.'],['9b','3D card stack',P9Stack,'Session photos stacked in 3D depth — the front card flies off to the left and recycles to the back, while details and the headline stat update alongside.'],['9c','Split shutters',P9Shutter,'The photo turns over in eight 3D shutters to reveal each project, with a giant outlined index number and staged details.'],['9d','Gallery corridor',P9Gallery,'Four framed photos hang on a 3D gallery wall; the camera dollies along and focuses each one in turn, with a spotlight above.']];
+window.PROJECTS_VARIANTS=[['9a','Film reel v3',P9Reel,'Letterbox opens; each project arrives with a glowing diagonal wipe and a rack-focus pull, the camera drifts in subtle 3D, a warm-teal light leak sweeps across, and a cursor spotlight + “PAUSED” ring follow the pointer. Titles settle word-by-word with a colour split; filmstrip tilts on hover and shows live progress.'],['9b','3D card stack',P9Stack,'Session photos stacked in 3D depth - the front card flies off to the left and recycles to the back, while details and the headline stat update alongside.'],['9c','Split shutters',P9Shutter,'The photo turns over in eight 3D shutters to reveal each project, with a giant outlined index number and staged details.'],['9d','Gallery corridor',P9Gallery,'Four framed photos hang on a 3D gallery wall; the camera dollies along and focuses each one in turn, with a spotlight above.']];
 })();

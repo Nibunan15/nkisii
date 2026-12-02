@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"NKisiDesignSystem_ca5d07","components":[{"name":"Badge","sourcePath":"components/core/Badge.jsx"},{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Badge.jsx":"7842ab33eb03","components/core/Button.jsx":"a09a4dd7aac8","components/core/Card.jsx":"cb1fcf4d8d72","components/core/IconButton.jsx":"f7f8ac6f0fc1","components/core/Tag.jsx":"980b5632793f","components/feedback/Dialog.jsx":"27e88929af43","components/feedback/Toast.jsx":"51f0377403bf","components/feedback/Tooltip.jsx":"a6b8d9d33e91","components/forms/Checkbox.jsx":"dd13138c996b","components/forms/Input.jsx":"97062400ef71","components/forms/Radio.jsx":"e086686f228c","components/forms/Select.jsx":"c454ab49840f","components/forms/Switch.jsx":"51fc3064e995","components/navigation/Tabs.jsx":"589db2bea06b","ui_kits/website/AboutFounderVariants.jsx":"9b83122ebd1f","ui_kits/website/AboutHero3D.jsx":"8fa0c4c6ebf2","ui_kits/website/AboutMissionVariants.jsx":"bc2c5661edea","ui_kits/website/AboutPageAboutVariants.jsx":"e6515f64878b","ui_kits/website/AboutVariants.jsx":"863627371738","ui_kits/website/ClientsVariants.jsx":"8f2604fb7687","ui_kits/website/ClientsVariants2.jsx":"525804da54ef","ui_kits/website/ContactMap.js":"ba4ea6ff313f","ui_kits/website/ContactVariants.js":"76d80a312181","ui_kits/website/ExpertiseHero.js":"8b53be0cc22d","ui_kits/website/FounderBird3D.js":"abdd0cf777d0","ui_kits/website/FounderBirdReveal.jsx":"86be3ab28d2d","ui_kits/website/FounderCinematicVariants.jsx":"4a2cfac90e43","ui_kits/website/FounderCinematicVariants2.jsx":"1c55ba2de83c","ui_kits/website/FounderCinematicVariants3.jsx":"38137fd44e0f","ui_kits/website/FounderHero3D.jsx":"c0c5a566c8d6","ui_kits/website/FounderIntro1e.jsx":"6b194fd0eee9","ui_kits/website/HeroPremium.jsx":"c41895e28a12","ui_kits/website/HomeAbout3DVariants.jsx":"8137aad3d6fd","ui_kits/website/HomeAbout3DVariants2.jsx":"c2d4bec765d4","ui_kits/website/HomeAboutVariants.jsx":"0328876dda9d","ui_kits/website/HomeFounderVariants.jsx":"65adcfcf1797","ui_kits/website/HomeProjectsVariants.jsx":"6b6ecbf0b9be","ui_kits/website/HomeServicesVariants.jsx":"ee120e248a04","ui_kits/website/ImpactFx.js":"e90010fb3391","ui_kits/website/ImpactReel.js":"e62e2400c1a5","ui_kits/website/LetsTalkBrief.js":"c01410aad99b","ui_kits/website/LetsTalkVariants.js":"ff997ca31405","ui_kits/website/LogoStoryVariants.jsx":"d81fea54f96b","ui_kits/website/Pages.jsx":"84b357cee2b9","ui_kits/website/PartnersCore.jsx":"9a4482e8a168","ui_kits/website/PartnersCorridor.jsx":"63430c6e89a0","ui_kits/website/PartnersData.js":"851f261e83fd","ui_kits/website/PartnersScroll.js":"594212d9e9fd","ui_kits/website/PartnersSplit.jsx":"6bc391f4735e","ui_kits/website/PartnersSplit2.jsx":"ef49ed3b396c","ui_kits/website/PartnersSplit3.jsx":"45fbe3d2fd1b","ui_kits/website/PartnersSplit4.jsx":"385c5734253e","ui_kits/website/PartnersSplit5.jsx":"0cb2aeee3ada","ui_kits/website/PartnersVariants1.jsx":"f913cd0c4bcd","ui_kits/website/PartnersVariants2.jsx":"166ae48e0477","ui_kits/website/PressScroll.js":"178617893c85","ui_kits/website/ProjectsCinematicVariants.jsx":"e6c982a1677d","ui_kits/website/ProjectsDeck.jsx":"e18bdfafd414","ui_kits/website/ProjectsGridFx.js":"2272da909b7b","ui_kits/website/ProjectsHero1d.jsx":"ab058ccb24cc","ui_kits/website/ProjectsScrollVariants.js":"31b1da08ad14","ui_kits/website/ProjectsStickySplit.js":"600b43cc72d7","ui_kits/website/ServicesCinematicVariants.jsx":"6cae90597150","ui_kits/website/ServicesCinematicVariants2.jsx":"acb4958faaa8","ui_kits/website/ServicesScroll.jsx":"65afe25d23b4","ui_kits/website/Site.jsx":"dd8610494974","ui_kits/website/TaglineVariants.jsx":"cc0cb5ca207a","ui_kits/website/WorkCats3D.js":"f919ad82d157","ui_kits/website/WorkCatsVariants.js":"f76d8c0e90b0","ui_kits/website/WorkHero.js":"6cc8417c71bb","ui_kits/website/WorkHero.v1.js":"883b995609b7","ui_kits/website/WorkHeroFilm.js":"e83e410736b7","ui_kits/website/WorkHeroFilm.v1.js":"7aef29516e2c","ui_kits/website/WorkHeroL.js":"4e33831f9730","ui_kits/website/WorkHeroVariants.js":"7ea34ded20a5","ui_kits/website/WorkHeroVariants2.js":"818d37e23119","ui_kits/website/WorkHeroVariants3.js":"3d25bc5b28af","ui_kits/website/WorkHeroVariants4.js":"e97fb84dd5b6","ui_kits/website/image-slot.js":"fff26d081c8d"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"NKisiDesignSystem_ca5d07","components":[{"name":"Badge","sourcePath":"components/core/Badge.jsx"},{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Badge.jsx":"7842ab33eb03","components/core/Button.jsx":"a09a4dd7aac8","components/core/Card.jsx":"cb1fcf4d8d72","components/core/IconButton.jsx":"f7f8ac6f0fc1","components/core/Tag.jsx":"980b5632793f","components/feedback/Dialog.jsx":"27e88929af43","components/feedback/Toast.jsx":"51f0377403bf","components/feedback/Tooltip.jsx":"a6b8d9d33e91","components/forms/Checkbox.jsx":"dd13138c996b","components/forms/Input.jsx":"97062400ef71","components/forms/Radio.jsx":"e086686f228c","components/forms/Select.jsx":"c454ab49840f","components/forms/Switch.jsx":"51fc3064e995","components/navigation/Tabs.jsx":"589db2bea06b","ui_kits/website/AboutFounderVariants.jsx":"565f3af56e88","ui_kits/website/AboutHero3D.jsx":"6797d4b0f21b","ui_kits/website/AboutMissionVariants.jsx":"5192a6caf46f","ui_kits/website/AboutPageAboutVariants.jsx":"76f5716da313","ui_kits/website/AboutVariants.jsx":"5e6b14120d9f","ui_kits/website/ClientsVariants.jsx":"ddec2ff74f45","ui_kits/website/ClientsVariants2.jsx":"5a8d6adcc650","ui_kits/website/ContactMap.js":"28f40c2f3553","ui_kits/website/ContactVariants.js":"15d28713fd63","ui_kits/website/ExpertiseHero.js":"2d29872f74fc","ui_kits/website/FounderBird3D.js":"df11bf10e050","ui_kits/website/FounderBirdReveal.jsx":"1d3ec1558bed","ui_kits/website/FounderCinematicVariants.jsx":"8fd2a0f65079","ui_kits/website/FounderCinematicVariants2.jsx":"89f695321b8d","ui_kits/website/FounderCinematicVariants3.jsx":"49f6d82904e8","ui_kits/website/FounderHero3D.jsx":"fae94d3d07ab","ui_kits/website/FounderIntro1e.jsx":"bf0ba70f62f0","ui_kits/website/HeroPremium.jsx":"644bb0c46d03","ui_kits/website/HomeAbout3DVariants.jsx":"5d6e43e1548b","ui_kits/website/HomeAbout3DVariants2.jsx":"652f76dfb8eb","ui_kits/website/HomeAboutIterVariants.js":"d9ac5496b848","ui_kits/website/HomeAboutPro.js":"7f524359dbba","ui_kits/website/HomeAboutVariants.jsx":"52df2248d1fb","ui_kits/website/HomeFounderVariants.jsx":"40a47223688d","ui_kits/website/HomeMobileSections.js":"de9006b5d086","ui_kits/website/HomeProjectsVariants.jsx":"9f5e917c7515","ui_kits/website/HomeServicesVariants.jsx":"4d12e90efd68","ui_kits/website/ImpactFx.js":"f5ed87c71181","ui_kits/website/ImpactReel.js":"d54e75d7a21a","ui_kits/website/LetsTalkBrief.js":"f77e293cc0e1","ui_kits/website/LetsTalkVariants.js":"f97828077793","ui_kits/website/LogoStoryVariants.jsx":"654ffd790102","ui_kits/website/Pages.jsx":"22733b231b45","ui_kits/website/PartnersCore.jsx":"9a4482e8a168","ui_kits/website/PartnersCorridor.jsx":"8ecf56eb2d6b","ui_kits/website/PartnersData.js":"851f261e83fd","ui_kits/website/PartnersScroll.js":"383b3032b954","ui_kits/website/PartnersSplit.jsx":"741e48b47df7","ui_kits/website/PartnersSplit2.jsx":"2675403389f7","ui_kits/website/PartnersSplit3.jsx":"cfacdd402462","ui_kits/website/PartnersSplit4.jsx":"01f966bd32b7","ui_kits/website/PartnersSplit5.jsx":"e1b17afef49e","ui_kits/website/PartnersVariants1.jsx":"3271567b7de9","ui_kits/website/PartnersVariants2.jsx":"d0bc7e2fc77e","ui_kits/website/PressScroll.js":"4dfb4c0b837a","ui_kits/website/ProjectsCinematicVariants.jsx":"1ac61640fcf7","ui_kits/website/ProjectsDeck.jsx":"819df1800f0e","ui_kits/website/ProjectsGridFx.js":"46ae54f48c4d","ui_kits/website/ProjectsHero1d.jsx":"38fb3f20b767","ui_kits/website/ProjectsScrollVariants.js":"fd0dac18f1fb","ui_kits/website/ProjectsStickySplit.js":"ae468abc171a","ui_kits/website/ServicesCinematicVariants.jsx":"ae5b0455dc63","ui_kits/website/ServicesCinematicVariants2.jsx":"37cf2008f400","ui_kits/website/ServicesFlowMobile.js":"b9f0d54f25b8","ui_kits/website/ServicesScroll.jsx":"36b57380b2b1","ui_kits/website/Site.jsx":"a5817d342d79","ui_kits/website/TaglineVariants.jsx":"cdc29f47ec1c","ui_kits/website/WorkCats3D.js":"03d7b0becddb","ui_kits/website/WorkCatsVariants.js":"f0121d30b97c","ui_kits/website/WorkHero.js":"6adbdb390e47","ui_kits/website/WorkHero.v1.js":"b72347911859","ui_kits/website/WorkHeroFilm.js":"85767dfc9046","ui_kits/website/WorkHeroFilm.v1.js":"899eb51f51d0","ui_kits/website/WorkHeroL.js":"bc9e5445556c","ui_kits/website/WorkHeroVariants.js":"9f7b7d312a8d","ui_kits/website/WorkHeroVariants2.js":"3a6e0839ddbf","ui_kits/website/WorkHeroVariants3.js":"1fe6449c2371","ui_kits/website/WorkHeroVariants4.js":"25d15418c6ab","ui_kits/website/image-slot.js":"cbf87a2ab601"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -1217,11 +1217,11 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   }, labels[i]))));
   const COMPANIES = ['NLC India Ltd.', 'Ninjacart', 'JSW Steels', 'Innovalus Technologies', 'Confederation of Indian Industry', 'City Union Bank', 'Amazon India'];
-  const CREDS = [['award', 'IIPE, Canada', 'Internationally certified trainer — Design & Facilitation of Experiential Learning'], ['badge-check', 'Life Academy', 'Certified “GOAL” facilitator'], ['graduation-cap', 'Knowledge Business School', 'MBA — Finance & Marketing'], ['school', 'PSG College of Technology', 'Proud alumnus']];
+  const CREDS = [['award', 'IIPE, Canada', 'Internationally certified trainer - Design & Facilitation of Experiential Learning'], ['badge-check', 'Life Academy', 'Certified “GOAL” facilitator'], ['graduation-cap', 'Knowledge Business School', 'MBA - Finance & Marketing'], ['school', 'PSG College of Technology', 'Proud alumnus']];
 
-  /* 1a v2 — Profile prism: 4-sided 3D column, drag or auto-turn, lit edges, plinth */
+  /* 1a v2 - Profile prism: 4-sided 3D column, drag or auto-turn, lit edges, plinth */
   const FACES = ['Portrait', 'Credentials', 'Experience', 'Recognition'];
-  const FACE_COPY = ['He founded the N’kisi Institute of Training in 2020 — now N’kisi Global Consulting — and has worked with 12,000+ individuals across India.', 'An internationally certified trainer from IIPE, Canada, a certified GOAL facilitator, an MBA from Knowledge Business School and a PSG College of Technology alumnus.', 'Internship and work experience with NLC India, Ninjacart, JSW Steels, Innovalus Technologies, CII, City Union Bank and Amazon India.', 'Recently awarded Title Winner in the Tamil Nadu Startup Award – 2023.'];
+  const FACE_COPY = ['He founded the N’kisi Institute of Training in 2020 - now N’kisi Global Consulting - and has worked with 12,000+ individuals across India.', 'An internationally certified trainer from IIPE, Canada, a certified GOAL facilitator, an MBA from Knowledge Business School and a PSG College of Technology alumnus.', 'Internship and work experience with NLC India, Ninjacart, JSW Steels, Innovalus Technologies, CII, City Union Bank and Amazon India.', 'Recently awarded Title Winner in the Tamil Nadu Startup Award - 2023.'];
   const MARK = () => (window.NK_ASSET_BASE || '') + 'assets/nkisi-mark.png';
   function AfPrism() {
     const [ref, p, on] = usePtr();
@@ -1582,7 +1582,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
         color: 'var(--fg-1)',
         marginTop: -6
       }
-    }, "Global companies \u2014 internships & work"), /*#__PURE__*/React.createElement("div", {
+    }, "Global companies - internships & work"), /*#__PURE__*/React.createElement("div", {
       style: {
         display: 'flex',
         flexWrap: 'wrap',
@@ -1634,7 +1634,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
         font: 'var(--text-h3)',
         color: 'var(--teal-400)'
       }
-    }, "Tamil Nadu Startup Award \u2013 2023")), /*#__PURE__*/React.createElement("span", {
+    }, "Tamil Nadu Startup Award - 2023")), /*#__PURE__*/React.createElement("span", {
       style: {
         color: 'var(--fg-3)',
         fontSize: 14,
@@ -1765,7 +1765,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }), "Drag the column, use the arrows or \u2190 \u2192 keys"), /*#__PURE__*/React.createElement(Ctas, null)));
   }
 
-  /* 1b — Journey corridor: the camera flies forward through milestone frames */
+  /* 1b - Journey corridor: the camera flies forward through milestone frames */
   const MILES = [['school', 'Alumnus', 'PSG College of Technology'], ['graduation-cap', 'MBA', 'Finance & Marketing · Knowledge Business School'], ['briefcase', 'Industry', 'NLC India, Ninjacart, JSW Steels, Amazon India and more'], ['award', 'Certified', 'IIPE, Canada · Life Academy GOAL facilitator'], ['flag', '2020', 'Founded the N’kisi Institute of Training'], ['trophy', '2023', 'Title Winner · Tamil Nadu Startup Award']];
   function AfCorridor() {
     const [ref, p, on] = usePtr();
@@ -1961,8 +1961,8 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "Click a frame \xB7 the journey moves forward")));
   }
 
-  /* 1c — Founder dossier: a 3D book whose pages flip through his story */
-  const PAGES = [['award', 'Credentials', 'Internationally certified professional trainer in “Design & Facilitation of Experiential Learning” — IIPE, Canada. Certified “GOAL” facilitator — Life Academy.'], ['graduation-cap', 'Education', 'MBA with a specialization in Finance and Marketing from Knowledge Business School. Proud alumnus of PSG College of Technology.'], ['briefcase', 'Experience', 'Internships and work with NLC India Ltd., Ninjacart, JSW Steels, Innovalus Technologies, the Confederation of Indian Industry, City Union Bank and Amazon India.'], ['trophy', 'Recognition', 'Title Winner — Tamil Nadu Startup Award 2023. Founded N’kisi in 2020; 12,000+ individuals reached since.']];
+  /* 1c - Founder dossier: a 3D book whose pages flip through his story */
+  const PAGES = [['award', 'Credentials', 'Internationally certified professional trainer in “Design & Facilitation of Experiential Learning” - IIPE, Canada. Certified “GOAL” facilitator - Life Academy.'], ['graduation-cap', 'Education', 'MBA with a specialization in Finance and Marketing from Knowledge Business School. Proud alumnus of PSG College of Technology.'], ['briefcase', 'Experience', 'Internships and work with NLC India Ltd., Ninjacart, JSW Steels, Innovalus Technologies, the Confederation of Indian Industry, City Union Bank and Amazon India.'], ['trophy', 'Recognition', 'Title Winner - Tamil Nadu Startup Award 2023. Founded N’kisi in 2020; 12,000+ individuals reached since.']];
   function AfDossier() {
     const [ref, p, on] = usePtr();
     const [hold, setHold] = React.useState(false);
@@ -2058,7 +2058,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
         color: 'var(--fg-3)',
         fontSize: 14
       }
-    }, "\u2014 Ajith Selvaraju")), PAGES.map(([ic, h, b], i) => {
+    }, "- Ajith Selvaraju")), PAGES.map(([ic, h, b], i) => {
       const fl = i < a;
       return /*#__PURE__*/React.createElement("div", {
         key: i,
@@ -2205,7 +2205,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     font: '600 18px var(--font-sans)'
   };
 
-  /* 1d v4 — Depth portrait: layered 3D composition, floating story cards, company ticker */
+  /* 1d v4 - Depth portrait: layered 3D composition, floating story cards, company ticker */
   const ORB = [...CREDS.map(c => ({
     r: 0,
     ic: c[0],
@@ -2668,7 +2668,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     }))))), /*#__PURE__*/React.createElement(Ctas, null)));
   }
-  window.ABOUT_FOUNDER_VARIANTS = [['1a', 'Profile prism', AfPrism, 'v2 — larger lit 3D column on a glowing plinth with spinning rings, N’kisi mark on the top cap and glowing edges. Drag to turn it, use the arrows or keys; auto-turns with a progress bar on the front face, and the copy follows.'], ['1b', 'Journey corridor', AfCorridor, 'His six milestones hang as frames along a 3D corridor; the camera flies forward over a moving grid floor to each one. Passed frames fade away; click a frame or a dot.'], ['1c', 'Founder dossier', AfDossier, 'A tilted 3D book: portrait on the left page, pages flip one by one through credentials, education, experience and recognition, ending on his quote.'], ['1d', 'Depth portrait', AfRings, 'v4 — a layered 3D composition that turns with the cursor: outlined monogram and frame behind, portrait in the middle, and floating cards in front — 12,000+ stat, award badge, a story card that tours his credentials and companies, and a scrolling company ticker. Tabs on the right jump between categories.']];
+  window.ABOUT_FOUNDER_VARIANTS = [['1a', 'Profile prism', AfPrism, 'v2 - larger lit 3D column on a glowing plinth with spinning rings, N’kisi mark on the top cap and glowing edges. Drag to turn it, use the arrows or keys; auto-turns with a progress bar on the front face, and the copy follows.'], ['1b', 'Journey corridor', AfCorridor, 'His six milestones hang as frames along a 3D corridor; the camera flies forward over a moving grid floor to each one. Passed frames fade away; click a frame or a dot.'], ['1c', 'Founder dossier', AfDossier, 'A tilted 3D book: portrait on the left page, pages flip one by one through credentials, education, experience and recognition, ending on his quote.'], ['1d', 'Depth portrait', AfRings, 'v4 - a layered 3D composition that turns with the cursor: outlined monogram and frame behind, portrait in the middle, and floating cards in front - 12,000+ stat, award badge, a story card that tours his credentials and companies, and a scrolling company ticker. Tabs on the right jump between categories.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/AboutFounderVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -2811,7 +2811,7 @@ function AhCopy({
   }, "Work with us")));
 }
 
-/* 1a — Gyroscope of practices orbiting the parrot */
+/* 1a - Gyroscope of practices orbiting the parrot */
 const AH_RINGS = [{
   tilt: 'rotateX(74deg)',
   size: 580,
@@ -2956,7 +2956,7 @@ function AhGyro() {
   })));
 }
 
-/* 1b — Extruded 3D wordmark that follows the cursor */
+/* 1b - Extruded 3D wordmark that follows the cursor */
 const AH_LAYERS = 26;
 const ahMix = (a, b, t) => `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * t)).join(',')})`;
 function AhExtrude() {
@@ -3075,7 +3075,7 @@ function AhExtrude() {
   }, "Work with us")))));
 }
 
-/* 1c — Isometric impact columns rising from a grid floor */
+/* 1c - Isometric impact columns rising from a grid floor */
 const AH_STATS = [['160+', 'Institutions served', 150, 60, 60], ['30,000+', 'Lives touched', 260, 300, 60], ['40+', 'Industry experts', 110, 60, 300], ['4.6/5', 'Client rating', 200, 300, 300]];
 function AhCuboid({
   x,
@@ -3259,8 +3259,8 @@ function AhIso() {
   }, "Click to replay"));
 }
 
-/* 1d — Particle parrot v3: parrot → speech bubble → wave, hover links, click to burst */
-const AH_STAGES = [['Intelligence', 'N’kisi — the parrot that thinks'], ['Communication', '950 words, used in context'], ['Adaptability', 'Flexing with an evolving world']];
+/* 1d - Particle parrot v3: parrot → speech bubble → wave, hover links, click to burst */
+const AH_STAGES = [['Intelligence', 'N’kisi - the parrot that thinks'], ['Communication', '950 words, used in context'], ['Adaptability', 'Flexing with an evolving world']];
 const AH_HOLD = 5200,
   AH_MORPH = 1900,
   AH_CYCLE = AH_HOLD + AH_MORPH;
@@ -3920,7 +3920,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     style: h2
   }, "Four commitments behind every engagement.")));
 
-  /* 1a — Mission cube: four faces, quarter-turns per mission */
+  /* 1a - Mission cube: four faces, quarter-turns per mission */
   function AmCube() {
     const st = useStep(4200);
     const [ref, p, on] = usePtr();
@@ -4059,7 +4059,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 1b — Depth deck: cards stacked in Z, the front card flies past the camera */
+  /* 1b - Depth deck: cards stacked in Z, the front card flies past the camera */
   function AmDeck() {
     const st = useStep(4000);
     const [ref, p, on] = usePtr();
@@ -4187,7 +4187,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 1c — Rising pillars v2: staircase of 3D columns; active pillar surges with scan light, beam, floor ripple & sparks */
+  /* 1c - Rising pillars v2: staircase of 3D columns; active pillar surges with scan light, beam, floor ripple & sparks */
   const PCSS = '@keyframes pScan{from{transform:translateY(100%)}to{transform:translateY(-100%)}}@keyframes pRing{from{transform:scale(.3);opacity:.9}to{transform:scale(2.4);opacity:0}}@keyframes pSpark{from{transform:translateY(0);opacity:0}20%{opacity:1}to{transform:translateY(-220px);opacity:0}}@keyframes pSway{0%,100%{transform:rotateY(-5deg)}50%{transform:rotateY(5deg)}}@keyframes pBeam{0%,100%{opacity:.55}50%{opacity:1}}';
   function AmPillars() {
     const st = useStep(3800);
@@ -4576,7 +4576,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }), T[act])));
   }
 
-  /* 1d — Depth tunnel: camera travels through chamfered rings to each mission */
+  /* 1d - Depth tunnel: camera travels through chamfered rings to each mission */
   function AmTunnel() {
     const st = useStep(4600);
     const [ref, p, on] = usePtr();
@@ -4716,7 +4716,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 2a — Helix: mission cards spiral around a vertical axis */
+  /* 2a - Helix: mission cards spiral around a vertical axis */
   function AmHelix() {
     const st = useStep(4000);
     const [ref, p, on] = usePtr();
@@ -4840,7 +4840,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 2b — Flip wall: a grid of tiles that flip in a diagonal wave to reveal each mission */
+  /* 2b - Flip wall: a grid of tiles that flip in a diagonal wave to reveal each mission */
   function AmFlipWall() {
     const st = useStep(4400);
     const [ref, p, on] = usePtr();
@@ -4995,7 +4995,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 2c — Folded accordion: four panels folded like paper; the active one opens flat */
+  /* 2c - Folded accordion: four panels folded like paper; the active one opens flat */
   function AmFold() {
     const st = useStep(4000);
     const [ref, p, on] = usePtr();
@@ -5127,7 +5127,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 2d — Particle globe: a rotating sphere of points; missions orbit as glowing satellites */
+  /* 2d - Particle globe: a rotating sphere of points; missions orbit as glowing satellites */
   const GN = 220,
     GP = Array.from({
       length: GN
@@ -5345,7 +5345,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 3a — Sliced monolith: a solid block cut into four slabs; the active slab slides out */
+  /* 3a - Sliced monolith: a solid block cut into four slabs; the active slab slides out */
   function AmSlices() {
     const st = useStep(4000);
     const [ref, p, on] = usePtr();
@@ -5551,7 +5551,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, [0, 1, 2, 3].map(slab))));
   }
 
-  /* 3b — Extruded type: one giant 3D word per mission, swinging in with real depth */
+  /* 3b - Extruded type: one giant 3D word per mission, swinging in with real depth */
   const WORDS = ['GROW', 'LEAD', 'BRIDGE', 'IMPACT'];
   function AmType() {
     const st = useStep(4200);
@@ -5679,7 +5679,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     })));
   }
 
-  /* 3c — Isometric journey: four floating platforms linked by a path; a light orb travels between them */
+  /* 3c - Isometric journey: four floating platforms linked by a path; a light orb travels between them */
   function AmIso() {
     const st = useStep(3800);
     const [ref, p, on] = usePtr();
@@ -5903,7 +5903,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     })))));
   }
-  window.ABOUT_MISSION_VARIANTS = [['1a', 'Mission cube', AmCube, 'A solid 3D cube — one mission per face. Quarter-turns every 4s, tilts with the cursor; hover the list to jump.'], ['1b', 'Depth deck', AmDeck, 'Cards stacked deep in Z-space. The front card flies past the camera and the next one slides forward. Click a card or use arrows.'], ['1c', 'Rising pillars v2', AmPillars, 'Staircase of 3D columns that grow in on load. The active pillar surges up with a scan-light sweep, an energy beam and sparks, and floor ripples; the stage slowly sways. Hover or click any pillar.'], ['1d', 'Depth tunnel', AmTunnel, 'Full-bleed fly-through: the camera travels through chamfered rings, arriving at each mission in turn.'], ['2a', 'Helix', AmHelix, 'Mission cards spiral up a glowing axis like a staircase. Each step rotates 90° and climbs to the next mission.'], ['2b', 'Flip wall', AmFlipWall, 'A 40-tile wall flips in a diagonal wave, revealing each mission on the other side. Big, bold, billboard-style.'], ['2c', 'Folded accordion', AmFold, 'Four panels folded like paper. The active one opens flat in 3D; hover any fold to open it.'], ['2d', 'Particle globe', AmGlobe, 'A rotating sphere of 220 points; the four missions orbit it as glowing satellites and the active one swings to the front.'], ['3a', 'Sliced monolith', AmSlices, 'A solid block cut into four slabs. The active slab slides out toward you; the rest fan back. Hover any slab.'], ['3b', 'Extruded type', AmType, 'One giant 3D-extruded word per mission — GROW, LEAD, BRIDGE, IMPACT — swinging in with real depth. Tilts hard with the cursor.'], ['3c', 'Isometric journey', AmIso, 'Four floating platforms that climb like a growth path. A light orb travels between them and the path lights up as it goes.']];
+  window.ABOUT_MISSION_VARIANTS = [['1a', 'Mission cube', AmCube, 'A solid 3D cube - one mission per face. Quarter-turns every 4s, tilts with the cursor; hover the list to jump.'], ['1b', 'Depth deck', AmDeck, 'Cards stacked deep in Z-space. The front card flies past the camera and the next one slides forward. Click a card or use arrows.'], ['1c', 'Rising pillars v2', AmPillars, 'Staircase of 3D columns that grow in on load. The active pillar surges up with a scan-light sweep, an energy beam and sparks, and floor ripples; the stage slowly sways. Hover or click any pillar.'], ['1d', 'Depth tunnel', AmTunnel, 'Full-bleed fly-through: the camera travels through chamfered rings, arriving at each mission in turn.'], ['2a', 'Helix', AmHelix, 'Mission cards spiral up a glowing axis like a staircase. Each step rotates 90° and climbs to the next mission.'], ['2b', 'Flip wall', AmFlipWall, 'A 40-tile wall flips in a diagonal wave, revealing each mission on the other side. Big, bold, billboard-style.'], ['2c', 'Folded accordion', AmFold, 'Four panels folded like paper. The active one opens flat in 3D; hover any fold to open it.'], ['2d', 'Particle globe', AmGlobe, 'A rotating sphere of 220 points; the four missions orbit it as glowing satellites and the active one swings to the front.'], ['3a', 'Sliced monolith', AmSlices, 'A solid block cut into four slabs. The active slab slides out toward you; the rest fan back. Hover any slab.'], ['3b', 'Extruded type', AmType, 'One giant 3D-extruded word per mission - GROW, LEAD, BRIDGE, IMPACT - swinging in with real depth. Tilts hard with the cursor.'], ['3c', 'Isometric journey', AmIso, 'Four floating platforms that climb like a growth path. A light orb travels between them and the path lights up as it goes.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/AboutMissionVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -6134,7 +6134,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   }, "0", i + 1), m)));
 
-  /* 1a — Rotating triangular prism: Who we are · Vision · Mission */
+  /* 1a - Rotating triangular prism: Who we are · Vision · Mission */
   const FACES = [['Who we are', 'users'], ['Our vision', 'eye'], ['Our mission', 'target']];
   function ApPrism() {
     const [hold, setHold] = React.useState(false);
@@ -6296,7 +6296,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, VISION)), face(2, /*#__PURE__*/React.createElement(MissionList, null)))));
   }
 
-  /* 1b — Exploded glass layers */
+  /* 1b - Exploded glass layers */
   function ApLayers() {
     const [ref, p, on] = usePtr();
     const [open, setOpen] = React.useState(false);
@@ -6445,7 +6445,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 1c — Book: pages turn in 3D */
+  /* 1c - Book: pages turn in 3D */
   const PAGES = [['Who we are', P[0]], ['Our approach', P[1]], ['Our commitment', P[2]], ['Our vision', VISION]];
   function ApBook() {
     const [hold, setHold] = React.useState(false);
@@ -6653,7 +6653,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     font: '600 16px var(--font-sans)',
     background: 'rgba(7,14,15,.6)'
   };
-  /* 1d v2 — Mission orbit: pillars orbit the parrot core, energy beam to the active one */
+  /* 1d v2 - Mission orbit: pillars orbit the parrot core, energy beam to the active one */
   function useClock() {
     const [t, setT] = React.useState(0);
     React.useEffect(() => {
@@ -7199,7 +7199,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "\u2192"))));
   }
   window.ApTurntable = ApTurntable;
-  window.ABOUTPAGE_ABOUT_VARIANTS = [['1a', 'Rotating prism', ApPrism, 'A 3D triangular prism with three faces — Who we are · Our vision · Our mission. Auto-rotates; tabs jump; tilts with the cursor.'], ['1b', 'Exploded layers', ApLayers, 'Who we are, Vision and Mission as stacked glass layers in isometric 3D — hover (or the button) explodes them apart in depth.'], ['1c', 'Turning book', ApBook, 'The story as a 3D book: pages turn to Who we are → Approach → Commitment → Vision, revealing the mission spread. Click to turn.'], ['1d', 'Mission orbit', ApTurntable, 'Four mission cards orbit the glowing parrot core on a 3D ellipse with depth blur; an animated energy beam links the parrot to the active mission. Auto-advances with a progress ring; hover the list or a card to pick.']];
+  window.ABOUTPAGE_ABOUT_VARIANTS = [['1a', 'Rotating prism', ApPrism, 'A 3D triangular prism with three faces - Who we are · Our vision · Our mission. Auto-rotates; tabs jump; tilts with the cursor.'], ['1b', 'Exploded layers', ApLayers, 'Who we are, Vision and Mission as stacked glass layers in isometric 3D - hover (or the button) explodes them apart in depth.'], ['1c', 'Turning book', ApBook, 'The story as a 3D book: pages turn to Who we are → Approach → Commitment → Vision, revealing the mission spread. Click to turn.'], ['1d', 'Mission orbit', ApTurntable, 'Four mission cards orbit the glowing parrot core on a 3D ellipse with depth blur; an animated energy beam links the parrot to the active mission. Auto-advances with a progress ring; hover the list or a card to pick.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/AboutPageAboutVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -7213,7 +7213,7 @@ const E = 'cubic-bezier(.2,.8,.2,1)';
 const LOGO = 'https://nkisi.in/wp-content/uploads/2024/07/NKISI_Trans-WhiteText-1024x1024.png';
 const T = {
   lead: 'Inspired by intelligence, adaptability, and communication excellence, N’kisi represents the power of transformation through thinking, strategy, and human potential.',
-  p1: /*#__PURE__*/React.createElement(React.Fragment, null, "N\u2019kisi is a grey parrot believed to exhibit advanced English-speaking abilities and other cognitive skills. He reportedly had a vocabulary of around 950 words, which he used in context\u2014often forming complete sentences. He also approximated verb forms to maintain correct tense (such as saying ", /*#__PURE__*/React.createElement("em", {
+  p1: /*#__PURE__*/React.createElement(React.Fragment, null, "N\u2019kisi is a grey parrot believed to exhibit advanced English-speaking abilities and other cognitive skills. He reportedly had a vocabulary of around 950 words, which he used in context-often forming complete sentences. He also approximated verb forms to maintain correct tense (such as saying ", /*#__PURE__*/React.createElement("em", {
     style: {
       color: 'var(--teal-300)'
     }
@@ -7222,7 +7222,7 @@ const T = {
       color: 'var(--teal-300)'
     }
   }, "flew"), ") and did not rely solely on memorized phrases to express his thoughts."),
-  p2: 'N’kisi was also said to recognize photographic images, name objects (within his vocabulary) depicted in photos, and invent new terms for unfamiliar items by combining known words. However, there is ongoing debate over whether parrots are truly capable of using language meaningfully or merely mimic human speech. Some scientific studies—most notably those conducted over a 30-year period by Irene Pepperberg with a grey parrot named Alex—have suggested that parrots can use words purposefully in linguistic tasks. These findings have been featured in numerous media reports and continue to fuel interest in avian intelligence.'
+  p2: 'N’kisi was also said to recognize photographic images, name objects (within his vocabulary) depicted in photos, and invent new terms for unfamiliar items by combining known words. However, there is ongoing debate over whether parrots are truly capable of using language meaningfully or merely mimic human speech. Some scientific studies-most notably those conducted over a 30-year period by Irene Pepperberg with a grey parrot named Alex-have suggested that parrots can use words purposefully in linguistic tasks. These findings have been featured in numerous media reports and continue to fuel interest in avian intelligence.'
 };
 const FACTS = [['950', 'Words used in context'], ['“Flied”', 'Grammar of his own'], ['Photos', 'Named what he saw'], ['30 yrs', 'Of parrot research']];
 const wrapA = {
@@ -7401,7 +7401,7 @@ const Sec = ({
   }
 }, children);
 
-/* A — Orbit: logo floats in 3D with facet shards orbiting on a tilted ring */
+/* A - Orbit: logo floats in 3D with facet shards orbiting on a tilted ring */
 function AboutOrbit() {
   const [ref, on] = useInView();
   const [sref, t, h] = useTilt();
@@ -7644,7 +7644,7 @@ function AboutOrbit() {
   }, "+"), more ? 'Show less' : 'Read the full story'), /*#__PURE__*/React.createElement(More, null))))));
 }
 
-/* B — Flip: a large 3D card; logo on the front, the story on the back */
+/* B - Flip: a large 3D card; logo on the front, the story on the back */
 function AboutFlip() {
   const [ref, on] = useInView();
   const [flip, setFlip] = React.useState(false);
@@ -7731,7 +7731,7 @@ function AboutFlip() {
       margin: 0,
       color: 'var(--fg-3)'
     }
-  }, "A parrot with a vocabulary of around 950 words \u2014 and the reason our mark looks the way it does."), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement(Button, {
+  }, "A parrot with a vocabulary of around 950 words - and the reason our mark looks the way it does."), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement(Button, {
     onClick: () => setFlip(true)
   }, "Turn the card \u27F3")))), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -7779,7 +7779,7 @@ function AboutFlip() {
   }, "\u2190 Back to logo"), /*#__PURE__*/React.createElement(More, null)))))));
 }
 
-/* C — Exploded layers: logo split into stacked glass planes that separate in depth on hover/scroll */
+/* C - Exploded layers: logo split into stacked glass planes that separate in depth on hover/scroll */
 function AboutLayers() {
   const [ref, on] = useInView();
   const [sref, t, h] = useTilt();
@@ -7921,12 +7921,12 @@ function AboutLayers() {
   }, l)))), /*#__PURE__*/React.createElement(More, null))));
 }
 
-/* D — Carousel: fact panels revolve around the logo on a 3D ring */
+/* D - Carousel: fact panels revolve around the logo on a 3D ring */
 function AboutCarousel() {
   const [ref, on] = useInView();
   const [i, setI] = React.useState(0);
   const [pause, setPause] = React.useState(false);
-  const P = [['950', 'words', 'He used his vocabulary in context — often forming complete sentences.'], ['“Flied”', 'grammar', 'He approximated verb forms when he didn’t know the past tense “flew”.'], ['Photos', 'recognition', 'He named objects within his vocabulary that he saw in photographs.'], ['New', 'words', 'He invented terms for unfamiliar things by combining words he knew.'], ['30 yrs', 'research', 'Irene Pepperberg’s studies with a parrot named Alex suggested purposeful word use.']];
+  const P = [['950', 'words', 'He used his vocabulary in context - often forming complete sentences.'], ['“Flied”', 'grammar', 'He approximated verb forms when he didn’t know the past tense “flew”.'], ['Photos', 'recognition', 'He named objects within his vocabulary that he saw in photographs.'], ['New', 'words', 'He invented terms for unfamiliar things by combining words he knew.'], ['30 yrs', 'research', 'Irene Pepperberg’s studies with a parrot named Alex suggested purposeful word use.']];
   React.useEffect(() => {
     if (pause) return;
     const t = setInterval(() => setI(x => x + 1), 3200);
@@ -8063,7 +8063,7 @@ function AboutCarousel() {
   }, T.p2), /*#__PURE__*/React.createElement(More, null))));
 }
 
-/* E — Vocabulary sphere: a 3D globe of words revolves through the mark — a nod to N’kisi’s ~950-word vocabulary. */
+/* E - Vocabulary sphere: a 3D globe of words revolves through the mark - a nod to N’kisi’s ~950-word vocabulary. */
 const VOCAB = ['Think', 'Adapt', 'Lead', 'Learn', 'Speak', 'Listen', 'Grow', 'Shape', 'Team', 'Trust', 'Clarity', 'Strategy', 'Purpose', 'Skill', 'Change', 'Excel', 'Focus', 'Vision', 'Courage', 'Voice', 'Connect', 'Execute', 'Curious', 'Manifest', 'People', 'Business', 'Insight', 'Behavior', 'Culture', 'Impact', 'Mindset', 'Craft', 'Discover', 'Inspire', 'Perform', 'Transform', 'Words', 'Meaning', 'Context', 'Potential'];
 function AboutSphere() {
   const [ref, on] = useInView();
@@ -8322,7 +8322,7 @@ function AboutSphere() {
     style: {
       color: 'var(--fg-2)'
     }
-  }, "words in the vocabulary of N\u2019kisi, an African grey parrot \u2014 used in context, often as full sentences.")), /*#__PURE__*/React.createElement("div", {
+  }, "words in the vocabulary of N\u2019kisi, an African grey parrot - used in context, often as full sentences.")), /*#__PURE__*/React.createElement("div", {
     style: {
       background: 'var(--ink-900)',
       padding: '32px 28px',
@@ -8358,7 +8358,7 @@ function AboutSphere() {
     }
   }, T.p2), /*#__PURE__*/React.createElement(More, null)))));
 }
-const ABOUT_VARIANTS = [['1a', 'Orbit', AboutOrbit, 'Logo floats in 3D; facet shards orbit on a tilted ring. Mouse tilts the stage.'], ['1b', 'Flip card', AboutFlip, 'Large 3D card — logo on the front, story on the back. Click “Turn the card”.'], ['1c', 'Exploded layers', AboutLayers, 'Logo split into glass depth planes that separate on hover.'], ['1d', '3D carousel', AboutCarousel, 'Fact panels revolve around the logo. Auto-plays; hover pauses; click a panel.'], ['1e', 'Vocabulary sphere', AboutSphere, 'A 3D globe of words revolves through the mark. Move to steer, drag to spin, hover a word.']];
+const ABOUT_VARIANTS = [['1a', 'Orbit', AboutOrbit, 'Logo floats in 3D; facet shards orbit on a tilted ring. Mouse tilts the stage.'], ['1b', 'Flip card', AboutFlip, 'Large 3D card - logo on the front, story on the back. Click “Turn the card”.'], ['1c', 'Exploded layers', AboutLayers, 'Logo split into glass depth planes that separate on hover.'], ['1d', '3D carousel', AboutCarousel, 'Fact panels revolve around the logo. Auto-plays; hover pauses; click a panel.'], ['1e', 'Vocabulary sphere', AboutSphere, 'A 3D globe of words revolves through the mark. Move to steer, drag to spin, hover a word.']];
 Object.assign(window, {
   ABOUT_VARIANTS
 });
@@ -8528,7 +8528,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   }, "Academic partners"));
 
-  /* 7a — Orbit: logos ride three tilted 3D rings around the 24+ core */
+  /* 7a - Orbit: logos ride three tilted 3D rings around the 24+ core */
   const RINGS = [[0, 8, 180, .006], [8, 16, 260, -.0045], [16, 24, 340, .0035]];
   function C7Orbit() {
     const [v, t, hold] = useClock();
@@ -8649,7 +8649,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "PARTNERS"))));
   }
 
-  /* 7b — Drum: a 3D cylinder of logo tiles turns continuously; two counter-rotating bands */
+  /* 7b - Drum: a 3D cylinder of logo tiles turns continuously; two counter-rotating bands */
   function C7Drum() {
     const [v, t, hold] = useClock();
     const [m, ph] = usePtr();
@@ -8733,7 +8733,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     })));
   }
 
-  /* 7c — Flip mosaic (GSAP): a 6×3 grid deals in from the centre, then flips in waves to show the next set */
+  /* 7c - Flip mosaic (GSAP): a 6×3 grid deals in from the centre, then flips in waves to show the next set */
   function C7Flip() {
     const root = React.useRef();
     const COLS = 6,
@@ -8877,7 +8877,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     })));
   }
 
-  /* 7d — Runway: logo belts glide across a tilted 3D floor plane, crossing each other */
+  /* 7d - Runway: logo belts glide across a tilted 3D floor plane, crossing each other */
   function C7Runway() {
     const [v, t, hold] = useClock();
     const [m, ph] = usePtr();
@@ -9139,7 +9139,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   }, "Academic partners")));
 
-  /* 8a — Globe: logos mapped onto a rotating 3D sphere (Fibonacci layout) */
+  /* 8a - Globe: logos mapped onto a rotating 3D sphere (Fibonacci layout) */
   const SPH = A.map((_, i) => {
     const y = 1 - (i + .5) / N * 2,
       r = Math.sqrt(1 - y * y),
@@ -9217,7 +9217,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 8b — Twisting tower: a stack of 3D cubes, each wearing logos, turning in a helix */
+  /* 8b - Twisting tower: a stack of 3D cubes, each wearing logos, turning in a helix */
   const LV = 6,
     CS = 150;
   function C8Tower() {
@@ -9317,7 +9317,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     })));
   }
 
-  /* 8c — Tunnel: the camera flies forward through rings of logo tiles */
+  /* 8c - Tunnel: the camera flies forward through rings of logo tiles */
   const RN = 8,
     PER = 6,
     GAPZ = 520;
@@ -9418,7 +9418,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 8d — Wave field: a 3D grid of logo tiles undulating like a sea, camera low and tilted */
+  /* 8d - Wave field: a 3D grid of logo tiles undulating like a sea, camera low and tilted */
   const GC = 8,
     GR = 4;
   function C8Wave() {
@@ -9497,23 +9497,23 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     }));
   }
-  window.CLIENTS_VARIANTS_R2 = [['8a', 'Globe', C8Globe, 'All 24 logos mapped onto a rotating 3D sphere — front tiles sharp and large, rear tiles small and blurred. Cursor spins the globe; hover slows it.'], ['8b', 'Twisting tower', C8Tower, 'A tower of six 3D cubes, each face wearing a logo, drops in and turns in a twisting helix with lit faces and a glowing base.'], ['8c', 'Tunnel', C8Tunnel, 'The camera flies forward through rotating rings of logo tiles with the heading floating in the centre.'], ['8d', 'Wave field', C8Wave, 'A 3D field of logo tiles undulates like a sea wave under a low, tilted camera; tiles lift and brighten on each crest.']];
+  window.CLIENTS_VARIANTS_R2 = [['8a', 'Globe', C8Globe, 'All 24 logos mapped onto a rotating 3D sphere - front tiles sharp and large, rear tiles small and blurred. Cursor spins the globe; hover slows it.'], ['8b', 'Twisting tower', C8Tower, 'A tower of six 3D cubes, each face wearing a logo, drops in and turns in a twisting helix with lit faces and a glowing base.'], ['8c', 'Tunnel', C8Tunnel, 'The camera flies forward through rotating rings of logo tiles with the heading floating in the centre.'], ['8d', 'Wave field', C8Wave, 'A 3D field of logo tiles undulates like a sea wave under a low, tilted camera; tiles lift and brighten on each crest.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/ClientsVariants2.jsx", error: String((e && e.message) || e) }); }
 
 // ui_kits/website/ContactMap.js
 try { (() => {
-/* N'kisi — Contact page (C · Map-first). Needs gsap + ScrollTrigger + lucide. */
+/* N'kisi - Contact page (C · Map-first). Needs gsap + ScrollTrigger + lucide. */
 (() => {
-  const CSS = "#kc{position:relative;overflow:hidden;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#kc .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:72px var(--gutter) 88px;box-sizing:border-box}\n#kc .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#kc .mono{font:700 11px/1.2 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n#kc .h1{margin:0;font-family:var(--font-sans);font-weight:800;font-size:clamp(48px,6vw,96px);line-height:1;letter-spacing:-.045em;color:var(--fg-1)}\n#kc .m{display:block;overflow:hidden;padding-bottom:.2em;margin-bottom:-.18em}#kc .m>span{display:block}\n#kc .w2{font:italic 400 1.04em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:var(--fg-2)}#kc .acc{position:relative;display:inline-block;font-family:'Zilla Slab',Georgia,serif;font-weight:600;letter-spacing:-.02em;color:#44E0E2;padding-bottom:.08em}\n#kc .ul{position:absolute;left:0;right:.1em;bottom:0;height:.055em;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 16px rgba(68,224,226,.5)}\n#kc .lead{margin:0;color:var(--fg-2);font-size:17px;line-height:1.6;max-width:460px;text-wrap:pretty}\n#kc .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;border:0;cursor:pointer;transition:background .25s,border-color .25s,color .25s}#kc .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#kc .btn.p:hover{background:#7FF0F1}#kc .btn.s{background:none;border:1px solid var(--border-2);color:var(--fg-1)}#kc .btn.s:hover{border-color:#44E0E2;color:#44E0E2}#kc .btn .ar{display:inline-block;transition:transform .3s}#kc .btn:hover .ar{transform:translateX(4px)}#kc .btn:focus-visible,#kc button:focus-visible{outline:2px solid #44E0E2;outline-offset:2px}\n#kc .soc{display:flex;gap:8px}#kc .soc a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border-2);color:var(--fg-2);transition:border-color .25s,color .25s,background .25s}#kc .soc a:hover{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#kc .soc svg{width:18px;height:18px}\n#kc .f{position:relative}#kc .f input,#kc .f textarea{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid var(--border-2);padding:24px 0 10px;color:var(--fg-1);font:500 17px/1.4 var(--font-sans);outline:none;resize:none}\n#kc .f label{position:absolute;left:0;top:24px;color:var(--fg-3);font:500 17px/1.4 var(--font-sans);pointer-events:none;transform-origin:0 0;transition:transform .35s cubic-bezier(.2,.8,.2,1),color .3s}\n#kc .f input:focus+label,#kc .f input:not(:placeholder-shown)+label,#kc .f textarea:focus+label,#kc .f textarea:not(:placeholder-shown)+label{transform:translateY(-22px) scale(.72);color:#44E0E2}\n#kc .f .bar{position:absolute;left:0;right:0;bottom:0;height:1px;background:#44E0E2;transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}#kc .f:focus-within .bar{transform:scaleX(1)}\n#kc .g2{display:grid;grid-template-columns:1fr 1fr;gap:24px}\n#kc .chips{display:flex;flex-wrap:wrap;gap:8px}#kc .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;background:none;border:1px solid var(--border-2);color:var(--fg-2);font:500 14px/1.2 var(--font-sans);cursor:pointer;transition:border-color .25s,color .25s,background .25s}#kc .chip:hover{border-color:var(--fg-3);color:var(--fg-1)}#kc .chip.on{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#kc .chip svg{width:16px;height:16px}\n#kc .seg{position:relative;display:inline-flex;padding:4px;border:1px solid var(--border-2)}#kc .seg .pl{position:absolute;left:4px;top:4px;bottom:4px;width:0;background:#44E0E2}#kc .seg button{position:relative;z-index:1;background:none;border:0;padding:8px 16px;color:var(--fg-2);font:600 13px/1 var(--font-sans);cursor:pointer;transition:color .3s}#kc .seg button.on{color:#04191A}\n#kc .err{color:#FF8A80;min-height:1em}#kc [hidden]{display:none!important}#kc .ok{display:flex;flex-direction:column;gap:10px;padding:24px 0}#kc .ok b{font:600 40px/1.05 'Zilla Slab',Georgia,serif;color:#44E0E2}#kc .ok p{margin:0;color:var(--fg-2)}\n#kc .pin{position:absolute;left:50%;top:50%;z-index:2;pointer-events:none;transform:translate(-50%,-100%)}#kc .pin i{display:block;width:18px;height:18px;background:#44E0E2;clip-path:polygon(50% 100%,0 40%,0 0,100% 0,100% 40%);box-shadow:0 0 20px #44E0E2}#kc .pin i:after{content:\"\";position:absolute;left:50%;top:100%;width:48px;height:48px;margin:-24px 0 0 -24px;border:1px solid #44E0E2;border-radius:50%;animation:kPulse 2s ease-out infinite}\n@keyframes kPulse{0%{transform:scale(.2);opacity:1}100%{transform:scale(1.6);opacity:0}}\n#ktoast{position:fixed;left:50%;bottom:28px;z-index:6000;transform:translateX(-50%);padding:12px 18px;background:#0E1B1D;border:1px solid #44E0E2;color:var(--fg-1);font:600 14px/1 var(--font-sans);opacity:0;pointer-events:none}\n#kc iframe{width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg) contrast(.9)}\n#kc{min-height:100vh;background:#020606}#kc .mp{position:absolute;inset:-40px;z-index:0;pointer-events:none}#kc .mp iframe{filter:grayscale(1) invert(.92) hue-rotate(180deg) contrast(.85) brightness(.8)}\n#kc .sh{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(2,6,6,.96) 0%,rgba(2,6,6,.82) 32%,rgba(2,6,6,.25) 62%,rgba(2,6,6,.45) 100%),linear-gradient(0deg,rgba(2,6,6,.85),transparent 22%),radial-gradient(ellipse at 70% 50%,rgba(68,224,226,.1),transparent 45%);mix-blend-mode:normal}\n#kc .gr{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:linear-gradient(rgba(68,224,226,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(68,224,226,.06) 1px,transparent 1px);background-size:64px 64px;-webkit-mask:radial-gradient(ellipse at 70% 50%,#000 0,transparent 60%);mask:radial-gradient(ellipse at 70% 50%,#000 0,transparent 60%)}\n#kc .scan{position:absolute;left:0;right:0;top:0;height:100%;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent 0,rgba(68,224,226,.06) 48%,rgba(68,224,226,.14) 50%,transparent 52%);-webkit-mask:linear-gradient(90deg,transparent 40%,#000 70%);mask:linear-gradient(90deg,transparent 40%,#000 70%)}\n#kc .pin{position:absolute;left:70%;top:48%;z-index:2;width:0;height:0}#kc .rg{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border:1px solid #44E0E2;border-radius:50%}\n#kc .dot{position:absolute;left:-9px;top:-9px;width:18px;height:18px;background:#44E0E2;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 24px #44E0E2}\n#kc .lbl{position:absolute;left:34px;top:-44px;display:flex;flex-direction:column;gap:6px;width:max-content;padding:16px 18px;background:rgba(6,16,18,.88);border:1px solid rgba(68,224,226,.4);backdrop-filter:blur(8px);box-shadow:0 20px 50px rgba(0,0,0,.5)}#kc .lbl:before{content:\"\";position:absolute;left:-26px;top:43px;width:26px;height:1px;background:#44E0E2}\n#kc .lbl b{font:600 20px/1.2 'Zilla Slab',Georgia,serif;color:#fff}#kc .lbl .ad{font-size:14px;color:var(--fg-2)}#kc .lbl a{margin-top:6px;color:#44E0E2;text-decoration:none}#kc .lbl a:hover{color:#fff}\n#kc .wrap{min-height:100vh;display:flex;align-items:center;padding-top:96px;padding-bottom:120px;pointer-events:none}\n#kc .cd{pointer-events:auto;position:relative;width:min(560px,100%);display:flex;flex-direction:column;gap:22px;padding:38px;background:linear-gradient(160deg,rgba(16,34,37,.82),rgba(6,14,16,.86));backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border:1px solid rgba(255,255,255,.09);box-shadow:0 50px 120px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06)}\n#kc .cd:after{content:\"\";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,0%),rgba(68,224,226,.08),transparent 60%)}\n#kc .ct{display:flex;justify-content:space-between;align-items:center;gap:16px}#kc .clk{display:flex;align-items:center;gap:8px}#kc .clk b{color:#fff}#kc .clk i{width:6px;height:6px;background:#44E0E2;box-shadow:0 0 10px #44E0E2;animation:kBlink 1.6s ease-in-out infinite}@keyframes kBlink{50%{opacity:.3}}\n#kc .h1{font-size:clamp(48px,5vw,80px)}#kc .lead{font-size:16px}\n#kc .qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#kc .q{display:flex;flex-direction:column;gap:8px;padding:14px;border:1px solid var(--border-1);background:rgba(255,255,255,.02);text-decoration:none;color:var(--fg-1);transition:border-color .3s,background .3s,transform .4s cubic-bezier(.2,.8,.2,1)}#kc .q:hover{border-color:#44E0E2;background:rgba(68,224,226,.07);transform:translateY(-3px)}\n#kc .q .ic{width:36px;height:36px;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#kc .q .ic svg{width:17px;height:17px}#kc .q b{font:600 14px/1.3 var(--font-sans);overflow-wrap:anywhere}\n#kc .tabs{position:relative;display:flex;gap:24px;border-bottom:1px solid var(--border-1)}#kc .tabs .pl{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:#44E0E2;box-shadow:0 0 12px rgba(68,224,226,.6)}#kc .tabs button{background:none;border:0;padding:12px 0;color:var(--fg-3);font:600 15px/1 var(--font-sans);cursor:pointer;transition:color .3s}#kc .tabs button.on{color:var(--fg-1)}#kc .tabs button:hover{color:var(--fg-2)}\n#kc .pv{overflow:hidden}#kc .pn[hidden]{display:none}#kc .fm{display:flex;flex-direction:column;gap:20px}#kc .fh{display:flex;justify-content:space-between;align-items:center;gap:16px}#kc .lb{display:block;margin-bottom:10px}#kc .chips .chip{padding:8px 12px;font-size:13px}#kc .sb{display:flex;justify-content:space-between;align-items:center;gap:16px}\n#kc .pn[data-p=\"1\"]{display:flex;flex-direction:column;gap:22px}#kc .dl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}#kc .dl li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--border-1)}#kc .dl .ic{width:44px;height:44px;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#kc .dl .ic svg{width:20px;height:20px}\n#kc .dl div{display:flex;flex-direction:column;gap:6px;min-width:0}#kc .dl a,#kc .dl .val{font:500 17px/1.4 'Zilla Slab',Georgia,serif;color:var(--fg-1);text-decoration:none;overflow-wrap:anywhere}#kc .dl a:hover{color:#44E0E2}\n#kc .cp{background:none;border:1px solid var(--border-2);padding:7px 10px;cursor:pointer;color:var(--fg-2);transition:border-color .25s,color .25s}#kc .cp:hover{border-color:#44E0E2;color:#44E0E2}#kc .dr{display:flex;justify-content:space-between;align-items:center}\n#kc .ft{position:absolute;left:0;right:0;bottom:0;z-index:3;max-width:1280px;margin:0 auto;padding:20px var(--gutter);box-sizing:border-box;display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.08)}#kc .ft a{color:#44E0E2;text-decoration:none}#kc .ft a:hover{color:#fff}\n#kc .qar{position:absolute;right:12px;top:12px;font-style:normal;font-size:14px;color:#44E0E2;opacity:0;transform:translate(-4px,4px);transition:opacity .3s,transform .4s cubic-bezier(.2,.8,.2,1)}#kc .q{position:relative}#kc .q:hover .qar{opacity:1;transform:none}\n#kc .meta{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:-8px}#kc .prog{display:flex;align-items:center;gap:10px}#kc .prog i{position:relative;width:72px;height:2px;background:rgba(255,255,255,.12);overflow:hidden}#kc .prog b{position:absolute;inset:0;background:#44E0E2;transform-origin:0 50%;transform:scaleX(0)}#kc .prog i.full b{box-shadow:0 0 10px #44E0E2}#kc .cc{color:var(--fg-3)}\n#kc .f textarea{min-height:44px;max-height:160px;overflow:auto;transition:height .2s}\n#kc .ok b{font:600 clamp(32px,3vw,44px)/1.05 'Zilla Slab',Georgia,serif;color:#44E0E2}\n#kc .mm{position:relative;display:inline-flex;padding:3px;border:1px solid rgba(255,255,255,.14);background:rgba(3,8,9,.6)}#kc .mm .pl{position:absolute;left:3px;top:3px;bottom:3px;width:0;background:#44E0E2}#kc .mm button{position:relative;z-index:1;background:none;border:0;padding:7px 12px;color:var(--fg-2);font:700 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:color .3s}#kc .mm button.on{color:#04191A}\n#kc .ft{align-items:center}\n#kc.day .mp iframe{filter:grayscale(.15) contrast(.95) saturate(.9) brightness(.95)}#kc.day .sh{background:linear-gradient(90deg,rgba(2,6,6,.94) 0%,rgba(2,6,6,.7) 32%,rgba(2,6,6,.05) 62%,rgba(2,6,6,.25) 100%),linear-gradient(0deg,rgba(2,6,6,.8),transparent 22%)}#kc.day .gr{opacity:.4}\n#kc .mp iframe{transition:filter .9s}#kc .sh{transition:background .9s}\n@media(max-width:1180px){#kc .pin{left:80%}#kc .lbl{display:none}}\n@media(max-width:900px){#kc .g2{grid-template-columns:minmax(0,1fr)}#kc .pin{left:50%;top:22%}#kc .lbl{display:none}#kc .wrap{align-items:flex-end;padding-top:240px}#kc .qa{grid-template-columns:minmax(0,1fr)}#kc .ft span:nth-child(3){display:none}}\n#kc .wrap{padding-top:64px}";
-  const ADDR = '61/62 A, Mettu Street, Idappadi, Salem – 637101, Tamil Nadu, India',
+  const CSS = "#kc{position:relative;overflow:hidden;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#kc .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:72px var(--gutter) 88px;box-sizing:border-box}\n#kc .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#kc .mono{font:700 11px/1.2 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n#kc .h1{margin:0;font-family:var(--font-sans);font-weight:800;font-size:clamp(48px,6vw,96px);line-height:1;letter-spacing:-.045em;color:var(--fg-1)}\n#kc .m{display:block;overflow:hidden;padding-bottom:.2em;margin-bottom:-.18em}#kc .m>span{display:block}\n#kc .w2{font:italic 400 1.04em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:var(--fg-2)}#kc .acc{position:relative;display:inline-block;font-family:'Zilla Slab',Georgia,serif;font-weight:600;letter-spacing:-.02em;color:#44E0E2;padding-bottom:.08em}\n#kc .ul{position:absolute;left:0;right:.1em;bottom:0;height:.055em;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 16px rgba(68,224,226,.5)}\n#kc .lead{margin:0;color:var(--fg-2);font-size:17px;line-height:1.6;max-width:460px;text-wrap:pretty}\n#kc .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;border:0;cursor:pointer;transition:background .25s,border-color .25s,color .25s}#kc .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#kc .btn.p:hover{background:#7FF0F1}#kc .btn.s{background:none;border:1px solid var(--border-2);color:var(--fg-1)}#kc .btn.s:hover{border-color:#44E0E2;color:#44E0E2}#kc .btn .ar{display:inline-block;transition:transform .3s}#kc .btn:hover .ar{transform:translateX(4px)}#kc .btn:focus-visible,#kc button:focus-visible{outline:2px solid #44E0E2;outline-offset:2px}\n#kc .soc{display:flex;gap:8px}#kc .soc a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border-2);color:var(--fg-2);transition:border-color .25s,color .25s,background .25s}#kc .soc a:hover{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#kc .soc svg{width:18px;height:18px}\n#kc .f{position:relative}#kc .f input,#kc .f textarea{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid var(--border-2);padding:24px 0 10px;color:var(--fg-1);font:500 17px/1.4 var(--font-sans);outline:none;resize:none}\n#kc .f label{position:absolute;left:0;top:24px;color:var(--fg-3);font:500 17px/1.4 var(--font-sans);pointer-events:none;transform-origin:0 0;transition:transform .35s cubic-bezier(.2,.8,.2,1),color .3s}\n#kc .f input:focus+label,#kc .f input:not(:placeholder-shown)+label,#kc .f textarea:focus+label,#kc .f textarea:not(:placeholder-shown)+label{transform:translateY(-22px) scale(.72);color:#44E0E2}\n#kc .f .bar{position:absolute;left:0;right:0;bottom:0;height:1px;background:#44E0E2;transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}#kc .f:focus-within .bar{transform:scaleX(1)}\n#kc .g2{display:grid;grid-template-columns:1fr 1fr;gap:24px}\n#kc .chips{display:flex;flex-wrap:wrap;gap:8px}#kc .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;background:none;border:1px solid var(--border-2);color:var(--fg-2);font:500 14px/1.2 var(--font-sans);cursor:pointer;transition:border-color .25s,color .25s,background .25s}#kc .chip:hover{border-color:var(--fg-3);color:var(--fg-1)}#kc .chip.on{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#kc .chip svg{width:16px;height:16px}\n#kc .seg{position:relative;display:inline-flex;padding:4px;border:1px solid var(--border-2)}#kc .seg .pl{position:absolute;left:4px;top:4px;bottom:4px;width:0;background:#44E0E2}#kc .seg button{position:relative;z-index:1;background:none;border:0;padding:8px 16px;color:var(--fg-2);font:600 13px/1 var(--font-sans);cursor:pointer;transition:color .3s}#kc .seg button.on{color:#04191A}\n#kc .err{color:#FF8A80;min-height:1em}#kc [hidden]{display:none!important}#kc .ok{display:flex;flex-direction:column;gap:10px;padding:24px 0}#kc .ok b{font:600 40px/1.05 'Zilla Slab',Georgia,serif;color:#44E0E2}#kc .ok p{margin:0;color:var(--fg-2)}\n#kc .pin{position:absolute;left:50%;top:50%;z-index:2;pointer-events:none;transform:translate(-50%,-100%)}#kc .pin i{display:block;width:18px;height:18px;background:#44E0E2;clip-path:polygon(50% 100%,0 40%,0 0,100% 0,100% 40%);box-shadow:0 0 20px #44E0E2}#kc .pin i:after{content:\"\";position:absolute;left:50%;top:100%;width:48px;height:48px;margin:-24px 0 0 -24px;border:1px solid #44E0E2;border-radius:50%;animation:kPulse 2s ease-out infinite}\n@keyframes kPulse{0%{transform:scale(.2);opacity:1}100%{transform:scale(1.6);opacity:0}}\n#ktoast{position:fixed;left:50%;bottom:28px;z-index:6000;transform:translateX(-50%);padding:12px 18px;background:#0E1B1D;border:1px solid #44E0E2;color:var(--fg-1);font:600 14px/1 var(--font-sans);opacity:0;pointer-events:none}\n#kc iframe{width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg) contrast(.9)}\n#kc{min-height:100vh;background:#020606}#kc .mp{position:absolute;inset:-40px;z-index:0;pointer-events:none}#kc .mp iframe{filter:grayscale(1) invert(.92) hue-rotate(180deg) contrast(.85) brightness(.8)}\n#kc .sh{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(2,6,6,.96) 0%,rgba(2,6,6,.82) 32%,rgba(2,6,6,.25) 62%,rgba(2,6,6,.45) 100%),linear-gradient(0deg,rgba(2,6,6,.85),transparent 22%),radial-gradient(ellipse at 70% 50%,rgba(68,224,226,.1),transparent 45%);mix-blend-mode:normal}\n#kc .gr{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:linear-gradient(rgba(68,224,226,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(68,224,226,.06) 1px,transparent 1px);background-size:64px 64px;-webkit-mask:radial-gradient(ellipse at 70% 50%,#000 0,transparent 60%);mask:radial-gradient(ellipse at 70% 50%,#000 0,transparent 60%)}\n#kc .scan{position:absolute;left:0;right:0;top:0;height:100%;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent 0,rgba(68,224,226,.06) 48%,rgba(68,224,226,.14) 50%,transparent 52%);-webkit-mask:linear-gradient(90deg,transparent 40%,#000 70%);mask:linear-gradient(90deg,transparent 40%,#000 70%)}\n#kc .pin{position:absolute;left:70%;top:48%;z-index:2;width:0;height:0}#kc .rg{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border:1px solid #44E0E2;border-radius:50%}\n#kc .dot{position:absolute;left:-9px;top:-9px;width:18px;height:18px;background:#44E0E2;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 24px #44E0E2}\n#kc .lbl{position:absolute;left:34px;top:-44px;display:flex;flex-direction:column;gap:6px;width:max-content;padding:16px 18px;background:rgba(6,16,18,.88);border:1px solid rgba(68,224,226,.4);backdrop-filter:blur(8px);box-shadow:0 20px 50px rgba(0,0,0,.5)}#kc .lbl:before{content:\"\";position:absolute;left:-26px;top:43px;width:26px;height:1px;background:#44E0E2}\n#kc .lbl b{font:600 20px/1.2 'Zilla Slab',Georgia,serif;color:#fff}#kc .lbl .ad{font-size:14px;color:var(--fg-2)}#kc .lbl a{margin-top:6px;color:#44E0E2;text-decoration:none}#kc .lbl a:hover{color:#fff}\n#kc .wrap{min-height:100vh;display:flex;align-items:center;padding-top:96px;padding-bottom:120px;pointer-events:none}\n#kc .cd{pointer-events:auto;position:relative;width:min(560px,100%);display:flex;flex-direction:column;gap:22px;padding:38px;background:linear-gradient(160deg,rgba(16,34,37,.82),rgba(6,14,16,.86));backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border:1px solid rgba(255,255,255,.09);box-shadow:0 50px 120px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06)}\n#kc .cd:after{content:\"\";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,0%),rgba(68,224,226,.08),transparent 60%)}\n#kc .ct{display:flex;justify-content:space-between;align-items:center;gap:16px}#kc .clk{display:flex;align-items:center;gap:8px}#kc .clk b{color:#fff}#kc .clk i{width:6px;height:6px;background:#44E0E2;box-shadow:0 0 10px #44E0E2;animation:kBlink 1.6s ease-in-out infinite}@keyframes kBlink{50%{opacity:.3}}\n#kc .h1{font-size:clamp(48px,5vw,80px)}#kc .lead{font-size:16px}\n#kc .qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#kc .q{display:flex;flex-direction:column;gap:8px;padding:14px;border:1px solid var(--border-1);background:rgba(255,255,255,.02);text-decoration:none;color:var(--fg-1);transition:border-color .3s,background .3s,transform .4s cubic-bezier(.2,.8,.2,1)}#kc .q:hover{border-color:#44E0E2;background:rgba(68,224,226,.07);transform:translateY(-3px)}\n#kc .q .ic{width:36px;height:36px;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#kc .q .ic svg{width:17px;height:17px}#kc .q b{font:600 14px/1.3 var(--font-sans);overflow-wrap:anywhere}\n#kc .tabs{position:relative;display:flex;gap:24px;border-bottom:1px solid var(--border-1)}#kc .tabs .pl{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:#44E0E2;box-shadow:0 0 12px rgba(68,224,226,.6)}#kc .tabs button{background:none;border:0;padding:12px 0;color:var(--fg-3);font:600 15px/1 var(--font-sans);cursor:pointer;transition:color .3s}#kc .tabs button.on{color:var(--fg-1)}#kc .tabs button:hover{color:var(--fg-2)}\n#kc .pv{overflow:hidden}#kc .pn[hidden]{display:none}#kc .fm{display:flex;flex-direction:column;gap:20px}#kc .fh{display:flex;justify-content:space-between;align-items:center;gap:16px}#kc .lb{display:block;margin-bottom:10px}#kc .chips .chip{padding:8px 12px;font-size:13px}#kc .sb{display:flex;justify-content:space-between;align-items:center;gap:16px}\n#kc .pn[data-p=\"1\"]{display:flex;flex-direction:column;gap:22px}#kc .dl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}#kc .dl li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--border-1)}#kc .dl .ic{width:44px;height:44px;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#kc .dl .ic svg{width:20px;height:20px}\n#kc .dl div{display:flex;flex-direction:column;gap:6px;min-width:0}#kc .dl a,#kc .dl .val{font:500 17px/1.4 'Zilla Slab',Georgia,serif;color:var(--fg-1);text-decoration:none;overflow-wrap:anywhere}#kc .dl a:hover{color:#44E0E2}\n#kc .cp{background:none;border:1px solid var(--border-2);padding:7px 10px;cursor:pointer;color:var(--fg-2);transition:border-color .25s,color .25s}#kc .cp:hover{border-color:#44E0E2;color:#44E0E2}#kc .dr{display:flex;justify-content:space-between;align-items:center}\n#kc .ft{position:absolute;left:0;right:0;bottom:0;z-index:3;max-width:1280px;margin:0 auto;padding:20px var(--gutter);box-sizing:border-box;display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.08)}#kc .ft a{color:#44E0E2;text-decoration:none}#kc .ft a:hover{color:#fff}\n#kc .qar{position:absolute;right:12px;top:12px;font-style:normal;font-size:14px;color:#44E0E2;opacity:0;transform:translate(-4px,4px);transition:opacity .3s,transform .4s cubic-bezier(.2,.8,.2,1)}#kc .q{position:relative}#kc .q:hover .qar{opacity:1;transform:none}\n#kc .meta{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:-8px}#kc .prog{display:flex;align-items:center;gap:10px}#kc .prog i{position:relative;width:72px;height:2px;background:rgba(255,255,255,.12);overflow:hidden}#kc .prog b{position:absolute;inset:0;background:#44E0E2;transform-origin:0 50%;transform:scaleX(0)}#kc .prog i.full b{box-shadow:0 0 10px #44E0E2}#kc .cc{color:var(--fg-3)}\n#kc .f textarea{min-height:44px;max-height:160px;overflow:auto;transition:height .2s}\n#kc .ok b{font:600 clamp(32px,3vw,44px)/1.05 'Zilla Slab',Georgia,serif;color:#44E0E2}\n#kc .mm{position:relative;display:inline-flex;padding:3px;border:1px solid rgba(255,255,255,.14);background:rgba(3,8,9,.6)}#kc .mm .pl{position:absolute;left:3px;top:3px;bottom:3px;width:0;background:#44E0E2}#kc .mm button{position:relative;z-index:1;background:none;border:0;padding:7px 12px;color:var(--fg-2);font:700 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:color .3s}#kc .mm button.on{color:#04191A}\n#kc .ft{align-items:center}\n#kc.day .mp iframe{filter:grayscale(.15) contrast(.95) saturate(.9) brightness(.95)}#kc.day .sh{background:linear-gradient(90deg,rgba(2,6,6,.94) 0%,rgba(2,6,6,.7) 32%,rgba(2,6,6,.05) 62%,rgba(2,6,6,.25) 100%),linear-gradient(0deg,rgba(2,6,6,.8),transparent 22%)}#kc.day .gr{opacity:.4}\n#kc .mp iframe{transition:filter .9s}#kc .sh{transition:background .9s}\n@media(max-width:1180px){#kc .pin{left:80%}#kc .lbl{display:none}}\n@media(max-width:900px){#kc .g2{grid-template-columns:minmax(0,1fr)}#kc .pin{left:50%;top:22%}#kc .lbl{display:none}#kc .wrap{align-items:flex-end;padding-top:240px}#kc .qa{grid-template-columns:minmax(0,1fr)}#kc .ft span:nth-child(3){display:none}}\n#kc .wrap{padding-top:64px}\n@media(max-width:900px){#kc{min-height:0}#kc .mp{inset:0 0 auto 0;height:380px}#kc .sh{background:linear-gradient(180deg,rgba(2,6,6,.25) 0,rgba(2,6,6,.55) 240px,#020606 380px)}#kc .gr,#kc .scan{height:380px}#kc .pin{top:170px;left:50%}\n#kc .wrap{min-height:0;display:block;padding-top:290px;padding-bottom:110px}#kc .cd{width:auto;padding:24px 20px;gap:18px}#kc .h1{font-size:clamp(40px,11vw,52px)}\n#kc .qa{grid-template-columns:repeat(3,minmax(0,1fr))}#kc .q{align-items:center;text-align:center;padding:12px 8px;gap:6px}#kc .q b,#kc .qar{display:none}\n#kc .fh{flex-wrap:wrap}#kc .chips .chip{font-size:12.5px}#kc .dl li{grid-template-columns:40px minmax(0,1fr)}#kc .dl .cp{grid-column:2;justify-self:start}\n#kc .ft{flex-wrap:wrap;gap:10px 16px;padding:16px 20px}#kc .ft span:nth-child(2){display:none}}";
+  const ADDR = '61/62 A, Mettu Street, Idappadi, Salem - 637101, Tamil Nadu, India',
     PH = '+91-8012308008',
     PHH = 'tel:+918012308008',
     EM = 'born2manifestskills@gmail.com';
   const SOC = [['linkedin', 'LinkedIn', 'https://www.linkedin.com/company/n-kisi-institute-of-training/'], ['instagram', 'Instagram', 'https://www.instagram.com/ajith_selvaraju'], ['youtube', 'YouTube', 'https://youtube.com/@ajs_instinct2023'], ['facebook', 'Facebook', 'https://www.facebook.com/p/Nkisi-Institute-of-Training-100071495686820/']];
   const SV = [['HR Consulting', 'users'], ['Business Consulting', 'briefcase'], ['Brand Strategy', 'megaphone'], ['Corporate Outbound Training', 'mountain'], ['Leadership and Development', 'trending-up'], ['Organizational Transformation', 'refresh-cw']];
   const MAP = 'https://www.google.com/maps?q=Mettu+Street,+Idappadi,+Salem+637101&output=embed';
-  const LEAD = 'Reach us directly or send an enquiry — our team will get back to you shortly.';
+  const LEAD = 'Reach us directly or send an enquiry - our team will get back to you shortly.';
   const $ = (q, r = document) => r.querySelector(q),
     $$ = (q, r = document) => [...r.querySelectorAll(q)],
     RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -9631,7 +9631,7 @@ try { (() => {
     });
   };
   const fld = (n, l, t = 'text', area) => `<div class="f fi">${area ? `<textarea name="${n}" placeholder=" " rows="3"></textarea>` : `<input name="${n}" type="${t}" placeholder=" " autocomplete="off">`}<label>${l}</label><i class="bar"></i></div>`;
-  const OK = `<div class="ok" hidden><span class="mono">Enquiry sent</span><b>Thank you.</b><p>${LEAD.split(' — ')[1].replace(/^./, c => c.toUpperCase())}</p></div>`;
+  const OK = `<div class="ok" hidden><span class="mono">Enquiry sent</span><b>Thank you.</b><p>${LEAD.split(' - ')[1].replace(/^./, c => c.toUpperCase())}</p></div>`;
   const intro = (el, tl) => tl.from($$('.h1 .m>span', el), {
     yPercent: 110,
     duration: 1.1,
@@ -9639,7 +9639,7 @@ try { (() => {
     ease: 'expo.out'
   }, .1);
 
-  /* C — Map-first v2: cinematic map stage, pin with label, glass card with quick actions + tabs */
+  /* C - Map-first v2: cinematic map stage, pin with label, glass card with quick actions + tabs */
   function C(el) {
     const DIR = 'https://www.google.com/maps/dir/?api=1&destination=Mettu+Street,+Idappadi,+Salem+637101';
     el.innerHTML = `<div class="mp"><iframe title="N’kisi location" src="${MAP}" loading="lazy" tabindex="-1"></iframe></div><i class="sh"></i><i class="gr"></i><i class="scan"></i>
@@ -9979,16 +9979,16 @@ ${fld('msg', 'A line about your goals (optional)', null, 1)}<div class="fi meta"
 
 // ui_kits/website/ContactVariants.js
 try { (() => {
-/* Contact page iterations A–D. Needs gsap + ScrollTrigger + lucide. */
+/* Contact page iterations A-D. Needs gsap + ScrollTrigger + lucide. */
 (() => {
-  const ADDR = '61/62 A, Mettu Street, Idappadi, Salem – 637101, Tamil Nadu, India',
+  const ADDR = '61/62 A, Mettu Street, Idappadi, Salem - 637101, Tamil Nadu, India',
     PH = '+91-8012308008',
     PHH = 'tel:+918012308008',
     EM = 'born2manifestskills@gmail.com';
   const SOC = [['linkedin', 'LinkedIn', 'https://www.linkedin.com/company/n-kisi-institute-of-training/'], ['instagram', 'Instagram', 'https://www.instagram.com/ajith_selvaraju'], ['youtube', 'YouTube', 'https://youtube.com/@ajs_instinct2023'], ['facebook', 'Facebook', 'https://www.facebook.com/p/Nkisi-Institute-of-Training-100071495686820/']];
   const SV = [['HR Consulting', 'users'], ['Business Consulting', 'briefcase'], ['Brand Strategy', 'megaphone'], ['Corporate Outbound Training', 'mountain'], ['Leadership and Development', 'trending-up'], ['Organizational Transformation', 'refresh-cw']];
   const MAP = 'https://www.google.com/maps?q=Mettu+Street,+Idappadi,+Salem+637101&output=embed';
-  const LEAD = 'Reach us directly or send an enquiry — our team will get back to you shortly.';
+  const LEAD = 'Reach us directly or send an enquiry - our team will get back to you shortly.';
   const $ = (q, r = document) => r.querySelector(q),
     $$ = (q, r = document) => [...r.querySelectorAll(q)],
     RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -10106,7 +10106,7 @@ try { (() => {
     });
   };
   const fld = (n, l, t = 'text', area) => `<div class="f fi">${area ? `<textarea name="${n}" placeholder=" " rows="3"></textarea>` : `<input name="${n}" type="${t}" placeholder=" " autocomplete="off">`}<label>${l}</label><i class="bar"></i></div>`;
-  const OK = `<div class="ok" hidden><span class="mono">Enquiry sent</span><b>Thank you.</b><p>${LEAD.split(' — ')[1].replace(/^./, c => c.toUpperCase())}</p></div>`;
+  const OK = `<div class="ok" hidden><span class="mono">Enquiry sent</span><b>Thank you.</b><p>${LEAD.split(' - ')[1].replace(/^./, c => c.toUpperCase())}</p></div>`;
   const intro = (el, tl) => tl.from($$('.h1 .m>span', el), {
     yPercent: 110,
     duration: 1.1,
@@ -10114,7 +10114,7 @@ try { (() => {
     ease: 'expo.out'
   }, .1);
 
-  /* A — Editorial split */
+  /* A - Editorial split */
   function A(el) {
     el.innerHTML = `<div class="wrap"><div class="rule"><span class="mono">N’kisi Global Consulting · Contact</span><span class="mono clk">Salem, India · <b>--:--</b> IST</span><i class="ln"></i></div>
 <div class="gd"><div class="l"><span class="eb">Contact us</span><h1 class="h1">${m('<span class="w1">Let’s build</span>')}${m('<span class="w2">something</span>')}${m('<span class="acc">together.<i class="ul"></i></span>')}</h1><p class="lead">${LEAD}</p>
@@ -10203,7 +10203,7 @@ ${fld('msg', 'Tell us about your goals', null, 1)}<div class="fi sb"><span class
     });
   }
 
-  /* B — Conversational form */
+  /* B - Conversational form */
   function B(el) {
     const S = [`<p class="q">Hi, I’m <span class="iw"><input name="name" placeholder="your name" size="9"></span> from <span class="iw"><input name="org" placeholder="your organisation" size="17"></span>.</p>`, `<p class="q">We’re a <span class="tg"><button type="button" class="chip on" aria-pressed="true">company</button><button type="button" class="chip" aria-pressed="false">college</button></span> looking for help with</p><div class="chips">${SV.map(([s, i]) => `<button type="button" class="chip" aria-pressed="false"><i data-lucide="${i}"></i>${s}</button>`).join('')}</div>`, `<p class="q">You can reach me at <span class="iw"><input name="email" type="email" placeholder="you@company.com" size="16"></span>.</p>`];
     el.innerHTML = `<div class="wrap"><div class="top"><span class="eb">Contact us · Let’s talk</span><div class="pg"><span class="mono"><b class="sn">01</b> / 03</span><i><b></b></i></div></div>
@@ -10330,7 +10330,7 @@ ${fld('msg', 'Tell us about your goals', null, 1)}<div class="fi sb"><span class
     }, .6);
   }
 
-  /* C — Map-first v2: cinematic map stage, pin with label, glass card with quick actions + tabs */
+  /* C - Map-first v2: cinematic map stage, pin with label, glass card with quick actions + tabs */
   function C(el) {
     const DIR = 'https://www.google.com/maps/dir/?api=1&destination=Mettu+Street,+Idappadi,+Salem+637101';
     el.innerHTML = `<div class="mp"><iframe title="N’kisi location" src="${MAP}" loading="lazy" tabindex="-1"></iframe></div><i class="sh"></i><i class="gr"></i><i class="scan"></i>
@@ -10638,7 +10638,7 @@ ${fld('msg', 'A line about your goals (optional)', null, 1)}<div class="fi meta"
     }, 1.3);
   }
 
-  /* D — Big type */
+  /* D - Big type */
   function D(el) {
     el.innerHTML = `<div class="wrap"><div class="hd"><span class="eb">Contact us</span><h1 class="h1">${m('Pick a way')}${m('<span class="w2">to reach us.</span>')}</h1></div>
 <div class="bl">${[['01', 'Write', EM, 'mailto:' + EM, 'Copy email'], ['02', 'Call', '+91 80123 08008', PHH, 'Copy number'], ['03', 'Visit', 'Idappadi, Salem', 'https://www.google.com/maps/dir/?api=1&destination=Mettu+Street,+Idappadi,+Salem+637101', 'Directions ↗']].map(([n, k, v, h, c], i) => `<div class="br"><i class="hl"></i><span class="mono n">${n} · ${k}</span><a class="val" href="${h}"${i === 2 ? ' target="_blank" rel="noopener"' : ''}>${chars(v)}</a><button type="button" class="cp mono" data-i="${i}">${c}</button></div>`).join('')}</div>
@@ -10729,7 +10729,7 @@ ${fld('msg', 'A line about your goals (optional)', null, 1)}<div class="fi meta"
 
 // ui_kits/website/ExpertiseHero.js
 try { (() => {
-/* N'kisi — Expertise hero (12d Rotating focus). Mounted by window.ExpertiseHero. */
+/* N'kisi - Expertise hero (12d Rotating focus). Mounted by window.ExpertiseHero. */
 (() => {
   const CSS = "#pd{position:relative;min-height:min(100vh,860px);overflow:hidden;background:var(--ink-950,#061012);border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#pd .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px var(--gutter,32px) 72px;box-sizing:border-box}\n#pd .crumb{display:flex;gap:8px;font:var(--text-label);color:var(--fg-3)}\n#pd .crumb b{font-weight:inherit;color:var(--fg-1)}\n#pd .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#pd .h1{margin:0;font:var(--text-display);font-size:clamp(44px,6.2vw,88px);line-height:1;letter-spacing:var(--ls-display);color:var(--fg-1);text-wrap:balance}\n#pd .lead{margin:0;color:var(--fg-2);font-size:clamp(16px,1.3vw,19px);line-height:1.6;max-width:540px;text-wrap:pretty}\n#pd .ctas{display:flex;gap:12px;flex-wrap:wrap}\n#pd .btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;white-space:nowrap;flex:none;font:600 15px/1 var(--font-sans);text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}\n#pd .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}\n#pd .btn.p:hover{background:#7FF0F1;color:#04191A}\n#pd .btn.s{border:1px solid var(--border-2);color:var(--fg-1)}\n#pd .btn.s:hover{border-color:#44E0E2;color:#44E0E2}\n#pd .btn .ar{transition:transform .3s}\n#pd .btn:hover .ar{transform:translateX(4px)}\n#pd .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase;white-space:nowrap}\n#pd .ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}\n#pd .ln>span{display:block}\n#pd .bgn{position:absolute;right:-2vw;top:50%;transform:translateY(-50%);z-index:0;font-family:var(--font-display,serif);font-weight:700;font-size:clamp(220px,34vw,520px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.07);pointer-events:none;height:.82em;overflow:hidden}\n#pd .bgn span{display:block}\n#pd .bgl{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:80px 80px;-webkit-mask-image:radial-gradient(ellipse 60% 70% at 30% 50%,#000,transparent);mask-image:radial-gradient(ellipse 60% 70% at 30% 50%,#000,transparent)}\n#pd .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center;min-height:calc(min(100vh,860px) - 168px)}\n#pd .l{display:flex;flex-direction:column;gap:24px}\n#pd .h1{font-size:clamp(40px,5.2vw,76px)}\n#pd .rotw{display:inline-flex;flex-direction:column;gap:10px;max-width:100%}\n#pd .rot{display:block;position:relative;height:1.14em;overflow:hidden;color:#44E0E2;white-space:nowrap}\n#pd .rot .w{position:absolute;left:0;top:0;white-space:nowrap}\n#pd .rot .w>span{display:inline-block}\n#pd .ul{display:block;height:2px;background:#44E0E2;transform-origin:left;width:0}\n#pd .meta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}\n#pd .cnt{font:700 13px/1 var(--font-mono);color:var(--fg-3);letter-spacing:.12em;white-space:nowrap}\n#pd .cnt b{color:var(--fg-1);font-weight:700}\n#pd .dots{display:flex;gap:8px}\n#pd .dots i{position:relative;width:28px;height:3px;background:rgba(255,255,255,.14);cursor:pointer;overflow:hidden;transition:width .5s cubic-bezier(.2,.8,.2,1)}\n#pd .dots i b{position:absolute;inset:0;background:#44E0E2;transform:scaleX(0);transform-origin:left}\n#pd .dots i.on{width:56px}\n#pd .dots i.done b{transform:scaleX(1)}\n#pd .pz{all:unset;cursor:pointer;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border-2);color:var(--fg-2);font:700 11px/1 var(--font-mono)}\n#pd .pz:hover{border-color:#44E0E2;color:#44E0E2}\n#pd .stack{position:relative;aspect-ratio:1;width:100%;max-width:540px;justify-self:end}\n#pd .frm{position:absolute;left:10%;top:8%;width:80%;height:84%;border:1px solid rgba(68,224,226,.35);z-index:0}\n#pd .pc{position:absolute;overflow:hidden;background:#081315;border:1px solid var(--border-1)}\n#pd .pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}\n#pd .pc.a{left:0;top:0;width:66%;height:70%;z-index:1;filter:grayscale(.4) brightness(.8)}\n#pd .pc.b{right:0;bottom:12%;width:58%;height:58%;z-index:2;box-shadow:0 24px 60px rgba(0,0,0,.55);clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}\n#pd .card{position:absolute;left:4%;bottom:0;z-index:3;width:min(64%,330px);display:flex;flex-direction:column;gap:10px;padding:18px 20px;background:#030809;border:1px solid var(--border-1)}\n#pd .card .t{font:600 16px/1.3 var(--font-sans);color:var(--fg-1)}\n#pd .card p{margin:0;color:var(--fg-2);font-size:13.5px;line-height:1.5;min-height:4.5em}\n#pd .card a{font:600 13px/1 var(--font-sans);color:#44E0E2;text-decoration:none;display:inline-flex;gap:6px}\n#pd .card a:hover span{transform:translateX(3px)}\n#pd .card a span{transition:transform .3s}\n#pd .spot{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px circle at var(--sx,70%) var(--sy,40%),rgba(68,224,226,.07),transparent 70%)}\n#pd .pc.b{transform-style:preserve-3d;will-change:transform}\n#pd .gl{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(300px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.18),transparent 60%);opacity:0;transition:opacity .4s;mix-blend-mode:soft-light}\n#pd .stack:hover .gl{opacity:1}\n#pd .shn{position:absolute;top:-20%;bottom:-20%;left:0;width:30%;z-index:3;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.25),transparent);transform:translateX(-200%) skewX(-14deg)}\n#pd .cm{position:absolute;width:18px;height:18px;z-index:4;pointer-events:none;border-color:#44E0E2;border-style:solid;border-width:0}\n#pd .cm.tl{left:-8px;top:-8px;border-left-width:1px;border-top-width:1px}\n#pd .cm.br{right:-8px;bottom:-8px;border-right-width:1px;border-bottom-width:1px}\n#pd .card .pl{position:absolute;left:0;top:-1px;height:2px;width:100%;background:#44E0E2;transform:scaleX(0);transform-origin:left}\n#pd .ul{box-shadow:0 0 14px rgba(68,224,226,.6)}\n#pd .pt{position:absolute;width:3px;height:3px;border-radius:50%;background:#44E0E2;opacity:.35;pointer-events:none;z-index:0}\n#pd .lead .lw{display:inline-block}\n#pd .key{font:700 10px/1 var(--font-mono);letter-spacing:.14em;color:var(--fg-3);white-space:nowrap}\n#pd .amb{position:absolute;right:0;top:0;width:60%;height:100%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 60% 55% at 60% 50%,#000,transparent 75%);mask-image:radial-gradient(ellipse 60% 55% at 60% 50%,#000,transparent 75%)}\n#pd .amb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(70px) saturate(1.4);opacity:.28}\n#pd .pc.a img{filter:blur(.6px)}\n#pd .nx{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;margin-left:auto;padding:6px 14px 6px 6px;border:1px solid var(--border-1);transition:border-color .3s,background .3s}\n#pd .nx:hover{border-color:#44E0E2;background:rgba(68,224,226,.06)}\n#pd .nx img{width:44px;height:44px;object-fit:cover;display:block}\n#pd .nx .nt{font:600 13px/1.2 var(--font-sans);color:var(--fg-1);white-space:nowrap;max-width:200px;overflow:hidden;text-overflow:ellipsis}\n@keyframes pdNudge{0%,86%,100%{transform:translateX(0)}90%{transform:translateX(6px)}95%{transform:translateX(0)}}\n#pd .btn.p .ar{animation:pdNudge 4s ease-in-out infinite}\n#pd .bgn{transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}\n#pd a{color:inherit}\n@media (max-width:900px){#pd .grid{grid-template-columns:1fr}#pd .stack{max-width:100%;justify-self:stretch;aspect-ratio:16/11}#pd .nx,#pd .key{display:none}}\n@media (prefers-reduced-motion:reduce){#pd *{transition:none!important;animation:none!important}}\n";
   function mount(el) {
@@ -11259,7 +11259,7 @@ try { (() => {
 
 // ui_kits/website/FounderBird3D.js
 try { (() => {
-/* N'kisi 3D parrot — smooth-shaded three.js African Grey with textured, individually articulated feathers. window.NkBird3D(THREE,{T}) → {kind:'3d',el,w,h,update(t)} */
+/* N'kisi 3D parrot - smooth-shaded three.js African Grey with textured, individually articulated feathers. window.NkBird3D(THREE,{T}) → {kind:'3d',el,w,h,update(t)} */
 (function () {
   function cv(w, h, fn) {
     const c = document.createElement('canvas');
@@ -11790,7 +11790,7 @@ try { (() => {
 try { (() => {
 (() => {
   /* Founder bird → portrait reveal. Asset spec: assets/founder-bird/african-grey-flight.webm (VP9 + alpha) and/or .mov (HEVC + alpha, Safari).
-     Clip: bird filmed in place, facing right, ~3.5s — flapping flight (0–2.5s) then landing + wing fold (2.5–3.5s), holds last frame. */
+     Clip: bird filmed in place, facing right, ~3.5s - flapping flight (0-2.5s) then landing + wing fold (2.5-3.5s), holds last frame. */
   const BASE = () => window.NK_ASSET_BASE || '../../';
   const SRC = [['assets/founder-bird/african-grey-flight.webm', 'video/webm; codecs="vp9"'], ['assets/founder-bird/african-grey-flight.mov', 'video/mp4; codecs="hvc1"'], ['assets/founder-bird/african-grey.mp4', 'video/mp4', true]];
   const TINT = true;
@@ -11905,7 +11905,7 @@ try { (() => {
     lerp = (a, b, u) => a + (b - a) * u,
     easeOut = x => 1 - Math.pow(1 - x, 3);
 
-  /* Procedural African Grey — drawn every frame on an offscreen canvas with genuinely flapping, splaying and folding wings. Used when no video clip is present. */
+  /* Procedural African Grey - drawn every frame on an offscreen canvas with genuinely flapping, splaying and folding wings. Used when no video clip is present. */
   const PW = 420,
     PH = 420;
   function featherScallops(c, cx, cy, rx, ry, rows, alpha) {
@@ -12805,7 +12805,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     return v - Math.floor(v);
   };
   const QUOTE = '“Clarity in thinking creates excellence in execution.”';
-  const BIO = 'Internationally certified trainer in Design & Facilitation of Experiential Learning (IIPE, Canada), certified “GOAL” facilitator and Tamil Nadu Startup Award 2023 title winner — he has trained 12,000+ individuals.';
+  const BIO = 'Internationally certified trainer in Design & Facilitation of Experiential Learning (IIPE, Canada), certified “GOAL” facilitator and Tamil Nadu Startup Award 2023 title winner - he has trained 12,000+ individuals.';
   const CRED = ['IIPE, Canada', 'GOAL facilitator', 'MBA · KBS', 'PSG Tech alumnus', 'TN Startup Award 2023'];
   const NAME = 'Ajith Selvaraju';
   function useT() {
@@ -13014,7 +13014,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     PW = 440,
     PH = 560;
 
-  /* 4a — Spotlight: dark stage, a beam searches, finds him, the frame turns to face you */
+  /* 4a - Spotlight: dark stage, a beam searches, finds him, the frame turns to face you */
   function F4Spot() {
     const [lt, replay] = useIntro();
     const [m, ph] = usePtr();
@@ -13130,7 +13130,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 4b — Aperture: a 3D camera iris opens on the portrait; name letters drop in on X */
+  /* 4b - Aperture: a 3D camera iris opens on the portrait; name letters drop in on X */
   const BL = 8;
   function F4Iris() {
     const [lt, replay] = useIntro();
@@ -13246,7 +13246,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 4c — Shard assembly: the portrait is rebuilt from 3D shards, then a light sweep seals it */
+  /* 4c - Shard assembly: the portrait is rebuilt from 3D shards, then a light sweep seals it */
   const SC = 5,
     SR = 6;
   const SHARDS = Array.from({
@@ -13391,7 +13391,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 4d — Film reel: a 3D film strip rolls past his credentials and stops on the portrait */
+  /* 4d - Film reel: a 3D film strip rolls past his credentials and stops on the portrait */
   const FR = ['Experiential Learning', 'GOAL facilitator', 'MBA · Finance & Marketing', 'PSG Tech alumnus', 'TN Startup Award 2023'];
   function F4Reel() {
     const [lt, replay] = useIntro();
@@ -13536,7 +13536,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       on: replay
     }));
   }
-  window.FOUNDER_CINEMATIC_VARIANTS = [['4a', 'Spotlight', F4Spot, 'Dark stage — a spotlight beam searches and finds him; the portrait turns in 3D to face you as colour floods in, credentials pop forward and the name glows into focus.'], ['4b', 'Aperture', F4Iris, 'A 3D camera iris opens on the portrait with a push-in and REC viewfinder; name letters flip down into place.'], ['4c', 'Shard assembly', F4Shards, 'The portrait rebuilds from 30 shards flying in from 3D space, a light sweep seals it, and “12,000+ trained” slides out in depth.'], ['4d', 'Film reel', F4Reel, 'A 35mm film strip rolls past his credentials and stops on the portrait frame, which expands into the final layout.']];
+  window.FOUNDER_CINEMATIC_VARIANTS = [['4a', 'Spotlight', F4Spot, 'Dark stage - a spotlight beam searches and finds him; the portrait turns in 3D to face you as colour floods in, credentials pop forward and the name glows into focus.'], ['4b', 'Aperture', F4Iris, 'A 3D camera iris opens on the portrait with a push-in and REC viewfinder; name letters flip down into place.'], ['4c', 'Shard assembly', F4Shards, 'The portrait rebuilds from 30 shards flying in from 3D space, a light sweep seals it, and “12,000+ trained” slides out in depth.'], ['4d', 'Film reel', F4Reel, 'A 35mm film strip rolls past his credentials and stops on the portrait frame, which expands into the final layout.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/FounderCinematicVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -13827,7 +13827,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     PW = 440,
     PH = 560;
 
-  /* 5a — Opening titles: the quote plays as a title card, shatters into depth, the camera dollies onto him */
+  /* 5a - Opening titles: the quote plays as a title card, shatters into depth, the camera dollies onto him */
   function F5Titles() {
     const [lt, replay] = useIntro();
     const [m, ph] = usePtr();
@@ -13941,7 +13941,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 5b — Hologram: the portrait is projected up from a light base in smooth scan bands, then solidifies */
+  /* 5b - Hologram: the portrait is projected up from a light base in smooth scan bands, then solidifies */
   const RINGS = [0, 1, 2];
   function F5Holo() {
     const [lt, replay, t] = useIntro();
@@ -14084,7 +14084,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 5c v3 — Depth stack (GSAP): letterbox → light draws the frame → ghost echoes fan in 3D → collapse burst → reveal; hover re-fans */
+  /* 5c v3 - Depth stack (GSAP): letterbox → light draws the frame → ghost echoes fan in 3D → collapse burst → reveal; hover re-fans */
   const ECH = 7;
   const SPARK = Array.from({
     length: 28
@@ -14822,7 +14822,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 5d — Award night: a spotlight drops, teal shards rain in 3D, the title card flips, then the portrait */
+  /* 5d - Award night: a spotlight drops, teal shards rain in 3D, the title card flips, then the portrait */
   const CONF = Array.from({
     length: 46
   }, (_, i) => [rnd(i, 1) * 1280, rnd(i, 2) * 900, 6 + rnd(i, 3) * 10, rnd(i, 4) * 360, .5 + rnd(i, 5), rnd(i, 6)]);
@@ -14967,25 +14967,147 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       on: replay
     }));
   }
+  const mobStack = (w, W, H, bg, id, ref, el) => /*#__PURE__*/React.createElement("section", {
+    id: id,
+    ref: ref,
+    style: {
+      position: 'relative',
+      width: '100%',
+      background: bg,
+      overflow: 'hidden'
+    }
+  }, [[56, 540], [540, 740]].map(([x, cw], k) => {
+    const s = w / cw;
+    return /*#__PURE__*/React.createElement("div", {
+      key: k,
+      style: {
+        position: 'relative',
+        height: Math.round(H * s),
+        overflow: 'hidden'
+      }
+    }, /*#__PURE__*/React.createElement("div", {
+      style: {
+        position: 'absolute',
+        left: 0,
+        top: 0,
+        width: W,
+        height: H,
+        transform: 'scale(' + s + ') translateX(' + -x + 'px)',
+        transformOrigin: '0 0'
+      }
+    }, el));
+  }));
   function FounderStackHome(props) {
     const ref = React.useRef();
     const [w, setW] = React.useState(1280);
     React.useLayoutEffect(() => {
       const el = ref.current;
-      const ro = new ResizeObserver(() => setW(el.clientWidth));
-      ro.observe(el);
-      setW(el.clientWidth);
+      const upd = () => setW(el.isConnected && el.clientWidth ? el.clientWidth : document.documentElement.clientWidth);
+      const ro = new ResizeObserver(upd);
+      ro.observe(document.documentElement);
+      upd();
       return () => ro.disconnect();
     }, []);
-    if (w < 900 && window.HfFan) return /*#__PURE__*/React.createElement("div", {
-      ref: ref,
-      style: {
-        width: '100%'
-      }
-    }, /*#__PURE__*/React.createElement(window.HfFan, _extends({
-      fluid: true
-    }, props)));
+    if (w < 900) return /*#__PURE__*/React.createElement(FounderMobileCrop, {
+      ref2: ref,
+      w: w,
+      props: props
+    });
     const sc = Math.min(1.25, w / W);
+    return /*#__PURE__*/React.createElement(FounderReplay, {
+      ref2: ref,
+      sc: sc,
+      props: props
+    });
+  }
+  function useReenter(ref2) {
+    const [k, setK] = React.useState(-1);
+    React.useEffect(() => {
+      const el = ref2.current;
+      if (!el) return;
+      let out = true;
+      const io = new IntersectionObserver(es => {
+        const e = es[0];
+        if (!e.isIntersecting) out = true;else if (out) {
+          out = false;
+          setK(x => x + 1);
+        }
+      }, {
+        threshold: .2
+      });
+      io.observe(el);
+      return () => io.disconnect();
+    }, []);
+    return k;
+  }
+  function FounderMobileCrop({
+    ref2,
+    w,
+    props
+  }) {
+    const k = useReenter(ref2);
+    const crops = [[110, 560, 50, 760], [660, 580, 120, 740]];
+    return /*#__PURE__*/React.createElement("section", {
+      id: "founder",
+      ref: ref2,
+      style: {
+        position: 'relative',
+        width: '100%',
+        background: '#030809',
+        overflow: 'hidden',
+        padding: '16px 0 24px'
+      }
+    }, crops.map(([x, cw, y0, y1], i) => {
+      const s = w / cw;
+      return /*#__PURE__*/React.createElement("div", {
+        key: i,
+        style: {
+          position: 'relative',
+          height: Math.round((y1 - y0) * s),
+          overflow: 'hidden'
+        }
+      }, /*#__PURE__*/React.createElement("div", {
+        style: {
+          position: 'absolute',
+          left: 0,
+          top: 0,
+          width: W,
+          height: H,
+          transform: 'scale(' + s + ') translate(' + -x + 'px,' + -y0 + 'px)',
+          transformOrigin: '0 0'
+        }
+      }, k >= 0 ? /*#__PURE__*/React.createElement(F5Stack, _extends({
+        key: k + '-' + i,
+        home: true
+      }, props)) : null));
+    }));
+  }
+  function FounderReplay({
+    ref2,
+    sc,
+    props
+  }) {
+    const [k, setK] = React.useState(-1);
+    React.useEffect(() => {
+      const el = ref2.current;
+      if (!el) return;
+      let out = true;
+      const io = new IntersectionObserver(es => {
+        const e = es[0];
+        if (!e.isIntersecting) {
+          out = true;
+          setK(x => x < 0 ? x : x);
+        } else if (out) {
+          out = false;
+          setK(x => x + 1);
+        }
+      }, {
+        threshold: .25
+      });
+      io.observe(el);
+      return () => io.disconnect();
+    }, []);
+    const ref = ref2;
     return /*#__PURE__*/React.createElement("section", {
       id: "founder",
       ref: ref,
@@ -15007,9 +15129,10 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
         transform: `scale(${sc})`,
         transformOrigin: 'top center'
       }
-    }, /*#__PURE__*/React.createElement(F5Stack, _extends({
+    }, k >= 0 ? /*#__PURE__*/React.createElement(F5Stack, _extends({
+      key: k,
       home: true
-    }, props))));
+    }, props)) : null));
   }
   window.FounderStackHome = FounderStackHome;
   window.FOUNDER_CINEMATIC_VARIANTS_R2 = [['5a', 'Opening titles', F5Titles, 'Film-style: the quote plays as a letterboxed title card, its words shatter into 3D depth, and the camera dollies through onto the portrait as the letterbox opens.'], ['5b', 'Hologram', F5Holo, 'The portrait is projected up from a glowing base in a smooth scan, then solidifies into full colour; credential tags snap on with leader lines.'], ['5c', 'Depth stack · GSAP v5', F5Stack, 'GSAP: clean image holder (no overlays on the photo); the portrait colour-grades from teal duotone to full colour. letterbox opens, a light line draws the frame, seven ghost echo portraits fan out in 3D with depth-of-field blur, the photo wipes up, echoes collapse with an anamorphic flare, shockwave frames and a camera punch-in. Name flips in with an underline draw; the quote lights up word by word. Ambient slow orbit with drifting light rays behind; hover re-fans the echoes.'], ['5d', 'Award night', F5Award, 'A spotlight drops, teal shards rain in 3D, the “TN Startup Award 2023 · Title Winner” card lands then flips over to reveal the portrait.']];
@@ -15130,7 +15253,7 @@ try { (() => {
     }
   }, c));
 
-  /* 6a — Cover story: a magazine cover rises off the table, photo wipes in, giant name lands */
+  /* 6a - Cover story: a magazine cover rises off the table, photo wipes in, giant name lands */
   function F6Cover() {
     const [root, replay] = useG((g, q, el) => {
       g.set(q('[data-cover]'), {
@@ -15424,8 +15547,8 @@ try { (() => {
     }));
   }
 
-  /* 6b — The journey: the camera tracks along a 3D path of milestones and arrives at him */
-  const MS = [['PSG College of Technology', 'Proud alumnus', 'school'], ['Knowledge Business School', 'MBA — Finance & Marketing', 'graduation-cap'], ['IIPE, Canada', 'Design & Facilitation of Experiential Learning', 'award'], ['Life Academy', 'Certified “GOAL” facilitator', 'badge-check'], ['Tamil Nadu Startup Award', '2023 · Title Winner', 'trophy'], ['12,000+', 'individuals trained', 'users']];
+  /* 6b - The journey: the camera tracks along a 3D path of milestones and arrives at him */
+  const MS = [['PSG College of Technology', 'Proud alumnus', 'school'], ['Knowledge Business School', 'MBA - Finance & Marketing', 'graduation-cap'], ['IIPE, Canada', 'Design & Facilitation of Experiential Learning', 'award'], ['Life Academy', 'Certified “GOAL” facilitator', 'badge-check'], ['Tamil Nadu Startup Award', '2023 · Title Winner', 'trophy'], ['12,000+', 'individuals trained', 'users']];
   function F6Journey() {
     const GAP = 380;
     const [root, replay] = useG((g, q, el) => {
@@ -15726,7 +15849,7 @@ try { (() => {
     }));
   }
 
-  /* 6c — Name window: the photo lives inside giant letters, which split apart in 3D to reveal him */
+  /* 6c - Name window: the photo lives inside giant letters, which split apart in 3D to reveal him */
   function F6Letters() {
     const [root, replay] = useG((g, q, el) => {
       const L = [...q('[data-big] > span')];
@@ -15942,7 +16065,7 @@ try { (() => {
     }));
   }
 
-  /* 6d — Kinetic slats: the portrait is cut into 3D prisms that turn to spell his quote, then turn back */
+  /* 6d - Kinetic slats: the portrait is cut into 3D prisms that turn to spell his quote, then turn back */
   const NS = 8,
     QS = ['Clarity', 'in', 'thinking', 'creates', 'excellence', 'in', 'execution', '.'];
   function F6Slats() {
@@ -16164,7 +16287,7 @@ try { (() => {
       on: replay
     }));
   }
-  window.FOUNDER_CINEMATIC_VARIANTS_R3 = [['6a', 'Cover story', F6Cover, 'A magazine “Founder Issue” cover rises off the table in 3D; the photo wipes in on a diagonal, the giant name lands letter-by-letter and a TN Startup Award 2023 seal stamps on.'], ['6b', 'The journey', F6Journey, 'The camera tracks along a glowing 3D path through his milestones — PSG Tech → MBA → IIPE → GOAL → TN Startup Award → 12,000+ — then the portrait irises open at the end.'], ['6c', 'Name window', F6Letters, 'His photo first appears only inside giant “AJITH” letters; the letters then fly apart in 3D and the window shrinks into the portrait frame.'], ['6d', 'Kinetic slats', F6Slats, 'The portrait is cut into eight 3D prisms that assemble in, then periodically turn to spell his quote on their sides and turn back.']];
+  window.FOUNDER_CINEMATIC_VARIANTS_R3 = [['6a', 'Cover story', F6Cover, 'A magazine “Founder Issue” cover rises off the table in 3D; the photo wipes in on a diagonal, the giant name lands letter-by-letter and a TN Startup Award 2023 seal stamps on.'], ['6b', 'The journey', F6Journey, 'The camera tracks along a glowing 3D path through his milestones - PSG Tech → MBA → IIPE → GOAL → TN Startup Award → 12,000+ - then the portrait irises open at the end.'], ['6c', 'Name window', F6Letters, 'His photo first appears only inside giant “AJITH” letters; the letters then fly apart in 3D and the window shrinks into the portrait frame.'], ['6d', 'Kinetic slats', F6Slats, 'The portrait is cut into eight 3D prisms that assemble in, then periodically turn to spell his quote on their sides and turn back.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/FounderCinematicVariants3.jsx", error: String((e && e.message) || e) }); }
 
@@ -16471,7 +16594,7 @@ const fhGlow = (x, y, s) => /*#__PURE__*/React.createElement("div", {
   }
 });
 
-/* 2a — Portrait monolith v2: extruded slab, cursor glare, orbit, 3D award coin, floating chips */
+/* 2a - Portrait monolith v2: extruded slab, cursor glare, orbit, 3D award coin, floating chips */
 const FH_CHIPS = [['01', 'IIPE, Canada', 'Experiential Learning', -262, -120, 130, 0], ['02', 'Life Academy', 'Certified GOAL facilitator', 236, -190, 80, 1.4], ['03', 'Knowledge Business School', 'MBA · Finance & Marketing', 250, 110, 160, 2.6], ['04', 'PSG Tech', 'Alumnus', -236, 196, 100, 3.8]];
 function FhMonolith() {
   const root = React.useRef(),
@@ -16778,7 +16901,7 @@ function FhMonolith() {
   }, b2)))))));
 }
 
-/* 2b — Career helix: organisations & credentials spiral around a vertical axis */
+/* 2b - Career helix: organisations & credentials spiral around a vertical axis */
 const FH_HELIX = ['NLC India Ltd.', 'IIPE, Canada', 'Ninjacart', 'JSW Steels', 'Life Academy', 'Innovalus Technologies', 'CII', 'MBA · KBS', 'City Union Bank', 'PSG Tech', 'Amazon India', 'TN Startup Award 2023'];
 function FhHelix() {
   const root = React.useRef(),
@@ -16870,7 +16993,7 @@ function FhHelix() {
   }, "Move the cursor to spin the helix"));
 }
 
-/* 2c — Depth tunnel: quote words and milestones fly toward the viewer */
+/* 2c - Depth tunnel: quote words and milestones fly toward the viewer */
 const FH_TUNNEL = ['Clarity', 'in thinking', 'creates', 'excellence', 'in execution.', '12,000+ individuals', 'Amazon India', 'JSW Steels', 'Experiential Learning', 'GOAL facilitator', 'TN Startup Award', 'Ninjacart', 'NLC India'];
 function FhTunnel() {
   const root = React.useRef(),
@@ -16943,7 +17066,7 @@ function FhTunnel() {
   }));
 }
 
-/* 2d — Profile cube: four faces turn — photo, quote, award, reach */
+/* 2d - Profile cube: four faces turn - photo, quote, award, reach */
 function FhCube() {
   const root = React.useRef(),
     tilt = React.useRef();
@@ -17110,7 +17233,7 @@ Object.assign(window, {
 
 // ui_kits/website/FounderIntro1e.jsx
 try { (() => {
-/* About page · Founder section — 1e "Decode" GSAP intro (from FounderIntroGSAP.html). Needs gsap + ScrollTrigger loaded globally. */
+/* About page · Founder section - 1e "Decode" GSAP intro (from FounderIntroGSAP.html). Needs gsap + ScrollTrigger loaded globally. */
 (() => {
   const P = '#nkf1e ';
   const CSS = ['{position:relative;overflow:hidden;background:var(--ink-950)}', '.fi{position:relative;max-width:1280px;margin:0 auto;min-height:720px;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(40px,5vw,80px);padding:clamp(64px,8vw,112px) var(--gutter,clamp(24px,6vw,88px));align-items:center;box-sizing:border-box}', '.frame{position:relative;width:100%;max-width:400px;aspect-ratio:3/4;justify-self:center;z-index:2}', '.photo{position:absolute;inset:0;overflow:hidden;background:#13201f;color:var(--fg-3)}', '.slc{position:absolute;inset:0;overflow:hidden}.slc image-slot{position:absolute;inset:0;width:100%;height:100%;display:block}', '.slc .fl{position:absolute;inset:0;background:linear-gradient(90deg,rgba(68,224,226,0),rgba(68,224,226,.75),rgba(234,252,252,.9));opacity:0;pointer-events:none;mix-blend-mode:screen}', '.veil{position:absolute;inset:0;z-index:2;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(68,224,226,.13) 0 1px,transparent 1px 4px),linear-gradient(rgba(8,26,28,.82),rgba(8,26,28,.92))}', '.scan{position:absolute;left:-10%;right:-10%;height:2px;background:#44E0E2;box-shadow:0 0 18px #44E0E2;pointer-events:none;z-index:5;opacity:0}', '.scan .trail{position:absolute;left:10%;right:10%;bottom:2px;height:70px;background:linear-gradient(to top,rgba(68,224,226,.28),rgba(68,224,226,0));pointer-events:none}', '.corner{position:absolute;width:22px;height:22px;border-color:#44E0E2;border-style:solid;border-width:0;pointer-events:none;z-index:6}', '.hud{position:absolute;font:700 11px var(--font-mono);letter-spacing:.12em;color:var(--fg-accent);white-space:nowrap;pointer-events:none;z-index:6}.hud b{font-weight:700;color:var(--fg-1)}.hud-t{left:0;top:-36px}.hud-b{left:0;bottom:-36px}.hud-r{right:0;bottom:-36px}', '.gl{position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(68,224,226,.16);transform-origin:left;pointer-events:none}', '.glow{position:absolute;left:-160px;top:20px;width:800px;height:800px;border-radius:50%;pointer-events:none;opacity:0;background:radial-gradient(closest-side,rgba(68,224,226,.18),transparent 70%)}', '.copy{position:relative;z-index:4;display:flex;flex-direction:column;gap:22px;min-width:0}', '.eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent);display:flex;gap:12px;align-items:center}.eb i{display:block;width:40px;height:1px;background:var(--teal-400)}', '.nm{position:relative;margin:0;font:var(--text-display);font-size:clamp(44px,5.6vw,78px);line-height:1;letter-spacing:var(--ls-display);color:var(--fg-1)}', '.wd{display:inline-block;white-space:nowrap}.ch{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}.ch>span{display:inline-block;transform-origin:50% 100%}', '.caret{position:absolute;left:0;top:.08em;width:.07em;height:.86em;background:#44E0E2;box-shadow:0 0 14px #44E0E2;opacity:0;pointer-events:none}', '.role{font:700 13px var(--font-mono);letter-spacing:.12em;color:var(--fg-3)}', '.q{margin:0;font:var(--text-h2);font-size:clamp(22px,2.2vw,28px);color:var(--fg-1);text-wrap:balance}.q .w{display:inline-block}', '.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--border-1);border:1px solid var(--border-1)}', '.st{min-width:0;background:var(--ink-950);padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}.st b{font:700 clamp(22px,2.6vw,34px)/1 var(--font-display,serif);white-space:nowrap;color:var(--teal-400)}.st span{font:700 11px/1.35 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3)}', '.creds{display:flex;flex-wrap:wrap;gap:8px}.creds span{padding:8px 12px;border:1px solid var(--border-1);font:600 13px var(--font-sans);color:var(--fg-2)}', '.ctas{display:flex;gap:12px;flex-wrap:wrap}.cta{height:48px;padding:0 22px;display:inline-flex;align-items:center;font:700 15px var(--font-sans);text-decoration:none;background:var(--teal-400);color:#04191A}.cta:hover{color:#04191A;background:var(--teal-300)}.cta.s{background:transparent;color:var(--fg-1);border:1px solid var(--border-2)}.cta.s:hover{color:var(--fg-1);border-color:var(--teal-400)}'].map(r => r[0] === '{' ? '#nkf1e' + r : r.split('}').filter(Boolean).map(x => P + x + '}').join('')).join('\n') + '\n@media(max-width:1100px){#nkf1e .fi{grid-template-columns:minmax(0,1fr);gap:64px}#nkf1e .frame{max-width:360px}}';
@@ -17121,7 +17244,7 @@ try { (() => {
   const sp = w => '<span class="wd">' + [...w].map(c => '<span class="ch"><span>' + c + '</span></span>').join('') + '</span>';
   const HTML = `<div class="glow"></div><div class="gl"></div><div class="fi">
 <div class="frame"><div class="photo slices">${SL}</div><div class="veil"></div><div class="scan"><span class="trail"></span></div>${COR.map(c => `<span class="corner hc" style="${c}"></span>`).join('')}<span class="hud hud-t">N’KISI / FOUNDER-001</span><span class="hud hud-b">SCAN <b class="sv">000</b>%</span><span class="hud hud-r">MATCH <b class="mv">0</b>%</span></div>
-<div class="copy"><div class="eb"><i></i><span>About the founder</span></div><h2 class="nm">${'Ajith Selvaraju'.split(' ').map(sp).join(' ')}<span class="caret"></span></h2><span class="role">FOUNDER &amp; CEO · N’KISI GLOBAL CONSULTING</span><blockquote class="q">${'“Clarity in thinking creates excellence in execution.”'.split(' ').map(w => '<span class="w">' + w + '</span>').join(' ')}</blockquote><div class="stats"><div class="st"><b data-to="12000" data-suf="+">12,000+</b><span>Individuals trained</span></div><div class="st"><b data-to="2020" data-from="1990" data-raw="1">2020</b><span>Founded N’kisi</span></div><div class="st"><b data-to="2023" data-from="1990" data-raw="1">2023</b><span>TN Startup Award · Title Winner</span></div></div><div class="creds"><span>IIPE, Canada — Certified Trainer</span><span>Life Academy — GOAL Facilitator</span><span>MBA · Knowledge Business School</span><span>PSG College of Technology</span></div><div class="ctas"><a class="cta" href="#founder">Read founder’s profile</a><a class="cta s" href="contact.html">Work with Ajith</a></div></div></div>`;
+<div class="copy"><div class="eb"><i></i><span>About the founder</span></div><h2 class="nm">${'Ajith Selvaraju'.split(' ').map(sp).join(' ')}<span class="caret"></span></h2><span class="role">FOUNDER &amp; CEO · N’KISI GLOBAL CONSULTING</span><blockquote class="q">${'“Clarity in thinking creates excellence in execution.”'.split(' ').map(w => '<span class="w">' + w + '</span>').join(' ')}</blockquote><div class="stats"><div class="st"><b data-to="12000" data-suf="+">12,000+</b><span>Individuals trained</span></div><div class="st"><b data-to="2020" data-from="1990" data-raw="1">2020</b><span>Founded N’kisi</span></div><div class="st"><b data-to="2023" data-from="1990" data-raw="1">2023</b><span>TN Startup Award · Title Winner</span></div></div><div class="creds"><span>IIPE, Canada - Certified Trainer</span><span>Life Academy - GOAL Facilitator</span><span>MBA · Knowledge Business School</span><span>PSG College of Technology</span></div><div class="ctas"><a class="cta" href="#founder">Read founder’s profile</a><a class="cta s" href="contact.html">Work with Ajith</a></div></div></div>`;
   const GL = 'ABCDEFGHJKLMNPQRSTUVWXYZ0123456789#%&@';
   const rnd = () => GL[Math.floor(Math.random() * GL.length)];
   const fmt = (b, v) => (b.dataset.raw ? Math.round(v) : Math.round(v).toLocaleString('en-IN')) + (b.dataset.suf || '');
@@ -17830,6 +17953,7 @@ function HeroPremium() {
   }, /*#__PURE__*/React.createElement("image-slot", {
     id: "site-hero",
     shape: "rect",
+    src: "https://nkisi.in/wp-content/uploads/elementor/thumbs/people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg",
     placeholder: "Hero photo"
   })), /*#__PURE__*/React.createElement("div", {
     "data-anim": "1",
@@ -18181,7 +18305,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     whiteSpace: 'nowrap'
   };
 
-  /* 2a — Camera fly-through: the camera dollies down a corridor of floating chapters */
+  /* 2a - Camera fly-through: the camera dollies down a corridor of floating chapters */
   const PX = [380, 300, 420],
     PY = [-30, 40, -50];
   const DUST = Array.from({
@@ -18381,7 +18505,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, n), l))), /*#__PURE__*/React.createElement(Ctas, null)));
   }
 
-  /* 2b — Faceted crystal (WebGL): assembles from shards, three pillars orbit it */
+  /* 2b - Faceted crystal (WebGL): assembles from shards, three pillars orbit it */
   function loadThree() {
     if (window.THREE) return Promise.resolve(true);
     if (window.__nkThreeP) return window.__nkThreeP;
@@ -18675,7 +18799,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "\u21BB Replay"));
   }
 
-  /* 2c — Rotating monolith: a lit cube turns through each chapter */
+  /* 2c - Rotating monolith: a lit cube turns through each chapter */
   const CW = 440,
     CH = 360,
     AP = CW / 2;
@@ -18875,7 +18999,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))), /*#__PURE__*/React.createElement(Ctas, null)));
   }
 
-  /* 2d — Title sequence: letterbox opens, the extruded parrot turns into the light */
+  /* 2d - Title sequence: letterbox opens, the extruded parrot turns into the light */
   const LAYERS = 26,
     HL = ['We are a leading', 'consulting firm in India', 'under startups.'];
   const SHARDS = Array.from({
@@ -19063,7 +19187,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     }, "\u21BB Replay"));
   }
-  window.HOME_ABOUT_3D_VARIANTS = [['2a', 'Camera fly-through', A3Fly, 'The camera dollies down a gridded corridor; Who we are · Our approach · Our commitment float past one by one. Cursor steers the camera.'], ['2b', 'Faceted crystal (WebGL)', A3Crystal, 'A real 3D low-poly crystal — echoing the mark’s facets — assembles from shards; the three approach pillars orbit it as labelled satellites.'], ['2c', 'Rotating monolith', A3Cube, 'A lit 3D cube turns through each chapter with an overshoot snap, moving specular sheen and face shading. Fourth face is the brand.'], ['2d', 'Title sequence', A3Title, 'Film-style: letterbox opens, the extruded parrot spins in from depth with orbiting shards, headline lines rise from masks.']];
+  window.HOME_ABOUT_3D_VARIANTS = [['2a', 'Camera fly-through', A3Fly, 'The camera dollies down a gridded corridor; Who we are · Our approach · Our commitment float past one by one. Cursor steers the camera.'], ['2b', 'Faceted crystal (WebGL)', A3Crystal, 'A real 3D low-poly crystal - echoing the mark’s facets - assembles from shards; the three approach pillars orbit it as labelled satellites.'], ['2c', 'Rotating monolith', A3Cube, 'A lit 3D cube turns through each chapter with an overshoot snap, moving specular sheen and face shading. Fourth face is the brand.'], ['2d', 'Title sequence', A3Title, 'Film-style: letterbox opens, the extruded parrot spins in from depth with orbiting shards, headline lines rise from masks.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeAbout3DVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -19249,7 +19373,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   }, A_H);
 
-  /* 3a — The book: a 3D book lies open on the table and turns its pages */
+  /* 3a - The book: a 3D book lies open on the table and turns its pages */
   const PW = 300,
     PH = 400;
   const pageBase = {
@@ -19514,7 +19638,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "\u21BB Replay"));
   }
 
-  /* 3b — Word drum: a 3D cylinder of values spins like a slot reel */
+  /* 3b - Word drum: a 3D cylinder of values spins like a slot reel */
   const WORDS = ['People', 'Performance', 'Excellence', 'Transformation', 'Strategy', 'Behaviour', 'Growth', 'Impact'];
   const DH = 110,
     DR = DH / (2 * Math.tan(Math.PI / WORDS.length));
@@ -19626,7 +19750,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, A_P[0]), /*#__PURE__*/React.createElement(Ctas, null)));
   }
 
-  /* 3c — Mosaic assembly v2: tiles assemble the brand, then flip in waves through each chapter */
+  /* 3c - Mosaic assembly v2: tiles assemble the brand, then flip in waves through each chapter */
   const TC = 6,
     TR = 5,
     TW = 96,
@@ -20077,7 +20201,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, C.hold && pauseable ? 'Paused · move away to resume' : 'Hover to pause · click a chapter'));
   }
 
-  /* 3d — Orbit: three chapter cards orbit the parrot on a tilted ring */
+  /* 3d - Orbit: three chapter cards orbit the parrot on a tilted ring */
   function B3Orbit() {
     const t = useT();
     const [m, ph] = usePtr();
@@ -20212,6 +20336,36 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     }))), /*#__PURE__*/React.createElement(Ctas, null)));
   }
+  const mobStack = (w, W, H, bg, id, ref, el) => /*#__PURE__*/React.createElement("section", {
+    id: id,
+    ref: ref,
+    style: {
+      position: 'relative',
+      width: '100%',
+      background: bg,
+      overflow: 'hidden'
+    }
+  }, [[56, 540], [540, 740]].map(([x, cw], k) => {
+    const s = w / cw;
+    return /*#__PURE__*/React.createElement("div", {
+      key: k,
+      style: {
+        position: 'relative',
+        height: Math.round(H * s),
+        overflow: 'hidden'
+      }
+    }, /*#__PURE__*/React.createElement("div", {
+      style: {
+        position: 'absolute',
+        left: 0,
+        top: 0,
+        width: W,
+        height: H,
+        transform: 'scale(' + s + ') translateX(' + -x + 'px)',
+        transformOrigin: '0 0'
+      }
+    }, el));
+  }));
   function MosaicHome({
     onRead,
     onServices
@@ -20225,7 +20379,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       setW(el.clientWidth);
       return () => ro.disconnect();
     }, []);
-    const wide = w >= 1000;
+    const wide = true;
     if (wide) {
       const s = Math.min(1, w / W);
       return /*#__PURE__*/React.createElement("section", {
@@ -20326,6 +20480,1094 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   window.HOME_ABOUT_3D_VARIANTS_R2 = [['3a', 'Turning book', B3Book, 'A 3D book lies on the table, cover opens and the pages turn: Who we are → Our approach → Our commitment, then it closes. Cursor tilts the book.'], ['3b', 'Word drum', B3Drum, 'A 3D cylinder of values (People, Performance, Excellence…) spins like a slot reel and snaps to each word. Cursor tilts the drum.'], ['3c', 'Mosaic assembly v2', B3Mosaic, 'Thick 3D tiles fly in to form the teal parrot panel, then flip in diagonal waves (camera swings, shockwave ring, light glint) through Who we are → Our approach → Our commitment. Hover pauses; click a chapter or progress segment to jump; tiles lift toward the cursor.'], ['3d', 'Orbit', B3Orbit, 'The three chapter cards orbit the floating parrot on a tilted ring; the front card sharpens and reveals its copy.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeAbout3DVariants2.jsx", error: String((e && e.message) || e) }); }
+
+// ui_kits/website/HomeAboutIterVariants.js
+try { (() => {
+/* Home · About us iterations B-D (A = live HomeAboutPro). Needs gsap + ScrollTrigger + lucide. */
+(() => {
+  const MK = (window.NK_ASSET_BASE || '') + 'assets/nkisi-mark.png';
+  const H = ['We are a leading', 'consulting firm in India', 'under startups.'];
+  const P = ['N’kisi Global Consulting is a transformation-driven consulting firm focused on enhancing people, performance, and organizational excellence.', 'Our approach combines strategic thinking, behavioral science, and practical business insights to help organizations, professionals, and institutions achieve sustainable growth and measurable impact.', 'With a strong commitment towards transformation and performance excellence, we empower individuals and organizations to adapt, lead, and thrive in an evolving business environment.'];
+  const CH = [['01', 'Who we are', 'users', P[0]], ['02', 'Our approach', 'compass', P[1]], ['03', 'Our commitment', 'target', P[2]]];
+  const AW = [['Title Winner - Best Institute', 'Tamil Nadu Startup Award - 2023'], ['The Grand Entrepreneur Award 2023', 'By Crayonz Entertainment Pvt Ltd'], ['Inaugurated 15th Batch of MBA', 'At Selvam College of Technology']];
+  const $ = (q, r) => r.querySelector(q),
+    $$ = (q, r) => [...r.querySelectorAll(q)],
+    RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const m = t => `<span class="m"><span>${t}</span></span>`;
+  const head = `<h2 class="h2">${m(H[0])}${m(`<span class="w2">${H[1]}</span>`)}${m(`<span class="acc">${H[2]}<i class="ul"></i></span>`)}</h2>`;
+  const ctas = `<div class="ctas"><a class="btn p" href="about.html">Read more about us <span class="ar">→</span></a><a class="btn s" href="services.html">Our services</a></div>`;
+  const magnet = el => {
+    if (RM) return;
+    $$('.ctas .btn', el).forEach(b => {
+      const qx = gsap.quickTo(b, 'x', {
+          duration: .5,
+          ease: 'power3'
+        }),
+        qy = gsap.quickTo(b, 'y', {
+          duration: .5,
+          ease: 'power3'
+        });
+      b.addEventListener('pointermove', e => {
+        const r = b.getBoundingClientRect();
+        qx((e.clientX - r.left - r.width / 2) * .18);
+        qy((e.clientY - r.top - r.height / 2) * .25);
+      });
+      b.addEventListener('pointerleave', () => {
+        qx(0);
+        qy(0);
+      });
+    });
+  };
+  const introHead = (el, tl, at = 0) => tl.from($$('.h2 .m>span', el), {
+    yPercent: 110,
+    duration: 1.1,
+    stagger: .09,
+    ease: 'expo.out'
+  }, at).fromTo($('.ul', el), {
+    scaleX: 0
+  }, {
+    scaleX: 1,
+    duration: 1,
+    ease: 'expo.inOut'
+  }, at + .8);
+
+  /* B - Pinned chapters v2: dial with progress ring + ticks, clickable chapter index, ghost word, letter-split titles, keyword chips */
+  function B(el) {
+    const U = 'https://nkisi.in/wp-content/uploads/elementor/thumbs/',
+      PIC = [U + 'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg', U + 'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg', U + 'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg'];
+    const KW = [['People', 'Performance', 'Excellence'], ['Strategy', 'Behavioral science', 'Business insight'], ['Adapt', 'Lead', 'Thrive']];
+    const ticks = Array.from({
+      length: 60
+    }, (_, i) => `<line x1="100" y1="3" x2="100" y2="${i % 5 ? 7 : 12}" transform="rotate(${i * 6} 100 100)"/>`).join('');
+    const marks = [0, 120, 240].map((d, i) => `<circle class="mkd" data-i="${i}" cx="100" cy="6" r="3.2" transform="rotate(${d} 100 100)"/>`).join('');
+    const labs = [0, 120, 240].map((d, i) => {
+      const a = (d - 90) * Math.PI / 180,
+        x = 100 + (i ? 116 : 0) * Math.cos(a) + (i ? 0 : 0),
+        y = i ? 100 + 116 * Math.sin(a) + 2.5 : -14;
+      return '<text class="rl" data-i="' + i + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (i === 0 ? 'middle' : i === 1 ? 'start' : 'end') + '">' + CH[i][0] + '</text>';
+    }).join('');
+    const picsH = PIC.map((s, i) => '<img src="' + s + '" alt="" referrerpolicy="no-referrer"' + (i ? '' : ' class="on"') + '>').join('');
+    const spl = t => [...t].map((c, k) => `<span class="lt" style="--i:${k}">${c === ' ' ? '&nbsp;' : c}</span>`).join('');
+    el.innerHTML = `<div class="pin"><i class="gh" aria-hidden="true"><span>${CH[0][1]}</span></i><div class="in"><div class="rule"><span class="mono">About us · Three chapters</span><span class="mono"><b class="cn">01</b> / 03 · <span class="pct">0%</span> read</span><i class="ln"></i></div>
+<div class="gd"><div class="l"><span class="eb">About us</span>${head}<nav class="idx" aria-label="Chapters"><i class="trk"><b></b><i class="td"></i></i>${CH.map(([n, t], i) => `<button type="button" data-i="${i}"${i ? '' : ' class="on"'}><i class="sw"></i><span class="nbx mono">${n}</span><span class="tx"><b>${spl(t)}</b><small>${KW[i].join(' · ')}</small></span><span class="st"><i class="ck"></i><i class="ar">→</i></span><i class="pb"><b></b></i></button>`).join('')}</nav>${ctas}</div>
+<div class="r"><div class="dial"><svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><circle class="tr" cx="100" cy="100" r="94"></circle><circle class="pg" cx="100" cy="100" r="94" pathLength="1"></circle><circle class="tail" cx="100" cy="100" r="94" pathLength="1"></circle><g class="tk">${ticks}</g>${marks}${labs}<circle class="sat" cx="100" cy="6" r="4.5"></circle></svg><div class="pics">${picsH}<i class="tint"></i></div><i class="glow"></i><img class="mk" src="${MK}" alt="N’kisi mark"></div>
+<div class="cprow"><span class="nw" data-n="01"><span class="nv">01</span></span><div class="cps">${CH.map(([n, t, ic, d], i) => `<article class="cp" data-i="${i}"><div class="ct"><span class="ic"><i data-lucide="${ic}"></i></span><span class="mono">Chapter ${n}</span></div><b class="ttl">${spl(t)}</b><p>${d}</p><div class="kw">${KW[i].map(k => `<span><i></i>${k}</span>`).join('')}</div></article>`).join('')}</div></div></div></div></div><span class="mono cue">Scroll to read <i></i></span></div>`;
+    const trk = $('.idx .trk b', el),
+      td = $('.idx .td', el);
+    const pics = $$('.pics img', el),
+      sat = $('.sat', el),
+      tail = $('.tail', el),
+      pct = $('.pct', el),
+      rls = $$('.rl', el);
+    const cps = $$('.cp', el),
+      nv = $('.nv', el),
+      cn = $('.cn', el),
+      mk = $('.mk', el),
+      pg = $('.pg', el),
+      gh = $('.gh span', el),
+      idx = $$('.idx button', el),
+      pbs = $$('.idx .pb b', el),
+      mkd = $$('.mkd', el),
+      cue = $('.cue', el);
+    let cur = 0;
+    const narrow = matchMedia('(max-width:900px)').matches;
+    if (RM || narrow) {
+      trk.style.transform = 'scaleY(1)';
+      cps.forEach(c => c.classList.add('st'));
+      rls.forEach(t => t.classList.add('on'));
+      sat.style.display = 'none';
+      tail.style.display = 'none';
+      pg.setAttribute('stroke-dasharray', '1');
+      pg.setAttribute('stroke-dashoffset', '0');
+      magnet(el);
+      if (!RM) cps.forEach(c => gsap.from(c, {
+        opacity: 0,
+        y: 30,
+        duration: .8,
+        ease: 'expo.out',
+        scrollTrigger: {
+          trigger: c,
+          start: 'top 88%'
+        }
+      }));
+      return;
+    }
+    tail.setAttribute('stroke-dasharray', '0.08 0.92');
+    tail.setAttribute('stroke-dashoffset', '0.08');
+    gsap.set(pics, {
+      opacity: i => i ? 0 : 1
+    });
+    rls[0].classList.add('on');
+    gsap.set(cps, {
+      autoAlpha: 0
+    });
+    gsap.set(cps[0], {
+      autoAlpha: 1
+    });
+    pg.setAttribute('stroke-dasharray', '1');
+    pg.setAttribute('stroke-dashoffset', '1');
+    mkd[0].classList.add('on');
+    const show = i => {
+      if (i === cur) return;
+      const d = i > cur ? 1 : -1,
+        o = cps[cur],
+        n = cps[i];
+      cur = i;
+      gsap.to(o, {
+        autoAlpha: 0,
+        y: -30 * d,
+        duration: .4,
+        ease: 'power2.in',
+        overwrite: true
+      });
+      gsap.fromTo(n, {
+        autoAlpha: 0,
+        y: 30 * d
+      }, {
+        autoAlpha: 1,
+        y: 0,
+        duration: .8,
+        ease: 'expo.out',
+        delay: .12,
+        overwrite: true
+      });
+      gsap.fromTo($$('.lt', n), {
+        yPercent: 110,
+        opacity: 0
+      }, {
+        yPercent: 0,
+        opacity: 1,
+        duration: .7,
+        stagger: .02,
+        ease: 'expo.out',
+        delay: .2
+      });
+      gsap.fromTo($$('p,.kw span', n), {
+        opacity: 0,
+        y: 14
+      }, {
+        opacity: 1,
+        y: 0,
+        duration: .6,
+        stagger: .06,
+        delay: .35,
+        ease: 'power3.out'
+      });
+      gsap.timeline().to(nv, {
+        yPercent: -100 * d,
+        skewY: -8 * d,
+        duration: .3,
+        ease: 'power2.in'
+      }).add(() => {
+        nv.textContent = CH[i][0];
+        cn.textContent = CH[i][0];
+        nv.parentNode.dataset.n = CH[i][0];
+      }).fromTo(nv, {
+        yPercent: 100 * d,
+        skewY: 8 * d
+      }, {
+        yPercent: 0,
+        skewY: 0,
+        duration: .8,
+        ease: 'expo.out'
+      });
+      gsap.fromTo(nv.parentNode, {
+        '--ex': '14px'
+      }, {
+        '--ex': '6px',
+        duration: 1.1,
+        ease: 'expo.out'
+      });
+      gsap.timeline().to(gh, {
+        opacity: 0,
+        xPercent: -6 * d,
+        duration: .3
+      }).add(() => gh.textContent = CH[i][1]).fromTo(gh, {
+        opacity: 0,
+        xPercent: 6 * d
+      }, {
+        opacity: 1,
+        xPercent: 0,
+        duration: .9,
+        ease: 'expo.out'
+      });
+      pics.forEach((g, k) => {
+        if (k === i) {
+          gsap.fromTo(g, {
+            opacity: 0,
+            scale: 1.25
+          }, {
+            opacity: 1,
+            scale: 1,
+            duration: 1.2,
+            ease: 'expo.out',
+            overwrite: true
+          });
+        } else {
+          gsap.to(g, {
+            opacity: 0,
+            duration: .6,
+            overwrite: true
+          });
+        }
+      });
+      rls.forEach((t, k) => t.classList.toggle('on', k <= i));
+      idx.forEach((b, k) => {
+        b.classList.toggle('on', k === i);
+        b.classList.toggle('done', k < i);
+      });
+      gsap.fromTo($$('.tx .lt', idx[i]), {
+        yPercent: 100,
+        opacity: 0
+      }, {
+        yPercent: 0,
+        opacity: 1,
+        duration: .55,
+        stagger: .018,
+        ease: 'expo.out'
+      });
+      gsap.fromTo($('.nbx', idx[i]), {
+        scale: .7
+      }, {
+        scale: 1,
+        duration: .8,
+        ease: 'elastic.out(1,.45)'
+      });
+      gsap.fromTo($$('small', idx[i]), {
+        opacity: 0,
+        y: 6
+      }, {
+        opacity: 1,
+        y: 0,
+        duration: .5,
+        ease: 'power3.out'
+      });
+      mkd.forEach((c, k) => c.classList.toggle('on', k <= i));
+      gsap.fromTo(mk, {
+        scale: 1.08
+      }, {
+        scale: 1,
+        duration: .9,
+        ease: 'elastic.out(1,.5)'
+      });
+    };
+    const st = ScrollTrigger.create({
+      trigger: el,
+      start: 'top top',
+      end: '+=300%',
+      pin: $('.pin', el),
+      scrub: .6,
+      onUpdate: s => {
+        const p = s.progress;
+        show(Math.min(2, Math.floor(p * 3 * .9999)));
+        pg.setAttribute('stroke-dashoffset', String(1 - p));
+        const an = (-90 + p * 360) * Math.PI / 180;
+        sat.setAttribute('cx', (100 + 94 * Math.cos(an)).toFixed(2));
+        sat.setAttribute('cy', (100 + 94 * Math.sin(an)).toFixed(2));
+        tail.setAttribute('stroke-dashoffset', String(.08 - p));
+        pct.textContent = Math.round(p * 100) + '%';
+        trk.style.transform = 'scaleY(' + p + ')';
+        td.style.top = p * 100 + '%';
+        pbs.forEach((b, k) => gsap.set(b, {
+          scaleX: Math.max(0, Math.min(1, p * 3 - k))
+        }));
+        gsap.set(mk, {
+          rotation: -8 + p * 24
+        });
+        gsap.set(cue, {
+          opacity: Math.max(0, 1 - p * 20)
+        });
+      }
+    });
+    idx.forEach(b => {
+      const tx = $('.tx', b),
+        qx = gsap.quickTo(tx, 'x', {
+          duration: .5,
+          ease: 'power3'
+        }),
+        qa = gsap.quickTo($('.ar', b), 'x', {
+          duration: .4,
+          ease: 'power3'
+        });
+      b.addEventListener('pointermove', e => {
+        const r = b.getBoundingClientRect(),
+          x = (e.clientX - r.left) / r.width;
+        qx(x * 10);
+        qa(x * 6);
+        b.style.setProperty('--mx', e.clientX - r.left + 'px');
+      });
+      b.addEventListener('pointerleave', () => {
+        qx(0);
+        qa(0);
+      });
+    });
+    const jump = i => scrollTo({
+      top: st.start + (st.end - st.start) * (i + .5) / 3,
+      behavior: 'smooth'
+    });
+    idx.forEach((b, i) => b.addEventListener('click', () => jump(i)));
+    document.addEventListener('keydown', e => {
+      if (!st.isActive || /input|textarea|select/i.test(e.target.tagName || '')) return;
+      if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+        if (cur < 2) {
+          e.preventDefault();
+          jump(cur + 1);
+        }
+      } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+        if (cur > 0) {
+          e.preventDefault();
+          jump(cur - 1);
+        }
+      }
+    });
+    const dial = $('.dial', el),
+      rx = gsap.quickTo(dial, 'rotationX', {
+        duration: .9,
+        ease: 'power3'
+      }),
+      ry = gsap.quickTo(dial, 'rotationY', {
+        duration: .9,
+        ease: 'power3'
+      }),
+      mx = gsap.quickTo(mk, 'x', {
+        duration: 1,
+        ease: 'power3'
+      }),
+      my = gsap.quickTo(mk, 'y', {
+        duration: 1,
+        ease: 'power3'
+      });
+    gsap.set(dial, {
+      transformPerspective: 1200
+    });
+    dial.addEventListener('pointermove', e => {
+      const r = dial.getBoundingClientRect(),
+        x = (e.clientX - r.left) / r.width - .5,
+        y = (e.clientY - r.top) / r.height - .5;
+      rx(-y * 10);
+      ry(x * 12);
+      mx(x * 22);
+      my(y * 16);
+    });
+    dial.addEventListener('pointerleave', () => {
+      rx(0);
+      ry(0);
+      mx(0);
+      my(0);
+    });
+    gsap.to($('.glow', el), {
+      opacity: .55,
+      scale: 1.08,
+      duration: 2.4,
+      ease: 'sine.inOut',
+      yoyo: true,
+      repeat: -1
+    });
+    const it = gsap.timeline({
+      scrollTrigger: {
+        trigger: el,
+        start: 'top 70%'
+      }
+    });
+    it.from($('.rule .ln', el), {
+      scaleX: 0,
+      duration: 1.4,
+      ease: 'expo.inOut'
+    }).from($$('.rule .mono', el), {
+      opacity: 0,
+      y: 8,
+      duration: .5,
+      stagger: .06
+    }, .3).from($('.eb', el), {
+      opacity: 0,
+      y: 10,
+      duration: .5
+    }, .2);
+    introHead(el, it, .25);
+    it.from(idx, {
+      opacity: 0,
+      x: -24,
+      duration: .7,
+      stagger: .08,
+      ease: 'power3.out'
+    }, .7).from($$('.ctas .btn', el), {
+      opacity: 0,
+      y: 16,
+      duration: .7,
+      stagger: .08
+    }, .9).from($('.tk', el), {
+      opacity: 0,
+      rotation: -60,
+      transformOrigin: '100px 100px',
+      duration: 1.6,
+      ease: 'expo.out'
+    }, .3).from(mk, {
+      opacity: 0,
+      scale: .5,
+      rotation: -30,
+      duration: 1.4,
+      ease: 'expo.out'
+    }, .5).from(nv, {
+      yPercent: 100,
+      duration: 1.1,
+      ease: 'expo.out'
+    }, .6).from($$('.lt', cps[0]), {
+      yPercent: 110,
+      opacity: 0,
+      duration: .7,
+      stagger: .02,
+      ease: 'expo.out'
+    }, .8).from($$('p,.kw span,.ct', cps[0]), {
+      opacity: 0,
+      y: 14,
+      duration: .6,
+      stagger: .06
+    }, 1).from(gh, {
+      opacity: 0,
+      xPercent: 8,
+      duration: 1.4,
+      ease: 'expo.out'
+    }, .4).from(cue, {
+      opacity: 0,
+      y: -8,
+      duration: .6
+    }, 1.3).from($('.pics', el), {
+      opacity: 0,
+      scale: .7,
+      duration: 1.4,
+      ease: 'expo.out'
+    }, .4).from(rls, {
+      opacity: 0,
+      duration: .6,
+      stagger: .1
+    }, 1.1).from(sat, {
+      opacity: 0,
+      duration: .6
+    }, 1.2);
+    magnet(el);
+  }
+
+  /* C - Manifesto: giant kinetic lines slide with scroll, then the story and chapters rise as 3D cards */
+  function C(el) {
+    const L1 = 'People · Performance · Excellence · ',
+      L2 = 'Transformation-driven consulting · ';
+    el.innerHTML = `<div class="kin"><div class="kl k1"><span>${L1.repeat(3)}</span></div><div class="kl k2"><span>${L2.repeat(3)}</span></div></div>
+<div class="in"><div class="gd"><div class="l"><span class="eb">About us</span>${head}</div><div class="r"><p class="rv">${P[0].split(' ').map(w => `<span class="w">${w}</span>`).join(' ')}</p>${ctas}</div></div>
+<div class="cards">${CH.map(([n, t, ic, d]) => `<article class="cd"><i class="gl"></i><div class="ct"><span class="n">${n}</span><span class="ic"><i data-lucide="${ic}"></i></span></div><b>${t}</b><p>${d}</p></article>`).join('')}</div>
+<div class="awr"><span class="mono">Recognition</span><div class="aws">${AW.map(([a, b]) => `<div class="aw"><i data-lucide="award"></i><div><b>${a}</b><span>${b}</span></div></div>`).join('')}</div></div></div>`;
+    if (RM) {
+      $$('.rv .w', el).forEach(w => w.style.opacity = 1);
+      return;
+    }
+    gsap.fromTo($('.k1 span', el), {
+      xPercent: 0
+    }, {
+      xPercent: -33.33,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: el,
+        start: 'top bottom',
+        end: 'bottom top',
+        scrub: 1
+      }
+    });
+    gsap.fromTo($('.k2 span', el), {
+      xPercent: -33.33
+    }, {
+      xPercent: 0,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: el,
+        start: 'top bottom',
+        end: 'bottom top',
+        scrub: 1
+      }
+    });
+    gsap.to($$('.rv .w', el), {
+      opacity: 1,
+      stagger: .08,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: $('.rv', el),
+        start: 'top 82%',
+        end: 'bottom 50%',
+        scrub: .6
+      }
+    });
+    const it = gsap.timeline({
+      scrollTrigger: {
+        trigger: $('.in', el),
+        start: 'top 75%'
+      }
+    });
+    it.from($('.eb', el), {
+      opacity: 0,
+      y: 10,
+      duration: .5
+    });
+    introHead(el, it, .1);
+    it.from($$('.ctas .btn', el), {
+      opacity: 0,
+      y: 16,
+      duration: .7,
+      stagger: .08
+    }, .7);
+    const cds = $$('.cd', el);
+    gsap.from(cds, {
+      y: 140,
+      rotationX: -45,
+      rotationZ: i => (i - 1) * -6,
+      opacity: 0,
+      transformPerspective: 1200,
+      transformOrigin: '50% 100%',
+      duration: 1.3,
+      stagger: .14,
+      ease: 'expo.out',
+      scrollTrigger: {
+        trigger: $('.cards', el),
+        start: 'top 85%'
+      }
+    });
+    gsap.from($$('.aw', el), {
+      opacity: 0,
+      x: -30,
+      duration: .8,
+      stagger: .1,
+      ease: 'expo.out',
+      scrollTrigger: {
+        trigger: $('.awr', el),
+        start: 'top 90%'
+      }
+    });
+    cds.forEach(c => {
+      const rx = gsap.quickTo(c, 'rotationX', {
+          duration: .7,
+          ease: 'power3'
+        }),
+        ry = gsap.quickTo(c, 'rotationY', {
+          duration: .7,
+          ease: 'power3'
+        });
+      gsap.set(c, {
+        transformPerspective: 1000
+      });
+      c.addEventListener('pointermove', e => {
+        const r = c.getBoundingClientRect(),
+          x = (e.clientX - r.left) / r.width,
+          y = (e.clientY - r.top) / r.height;
+        rx((.5 - y) * 10);
+        ry((x - .5) * 12);
+        c.style.setProperty('--gx', x * 100 + '%');
+        c.style.setProperty('--gy', y * 100 + '%');
+      });
+      c.addEventListener('pointerleave', () => {
+        rx(0);
+        ry(0);
+      });
+    });
+    magnet(el);
+  }
+
+  /* D - Brand panel + accordion: a teal brand panel wipes open with the mark; chapters unfold like an index */
+  function D(el) {
+    el.innerHTML = `<div class="gd"><div class="bp"><i class="cur"></i><img class="mk" src="${MK}" alt="N’kisi mark"><span class="mono t1">N’kisi Global Consulting</span><span class="mono t2">Est. Salem, Tamil Nadu</span><div class="tk"><span>People</span><span>Performance</span><span>Excellence</span></div></div>
+<div class="tx"><span class="eb">About us</span>${head}<p class="lead">${P[0]}</p>
+<div class="acc-l">${CH.map(([n, t, ic, d], i) => `<div class="ai${i ? '' : ' on'}"><button type="button" aria-expanded="${!i}"><span class="mono">${n}</span><b>${t}</b><span class="pm"><i></i><i></i></span></button><div class="ab"><p>${d}</p></div></div>`).join('')}</div>${ctas}</div></div>`;
+    const ais = $$('.ai', el);
+    const setH = (a, open, anim) => {
+      const b = $('.ab', a);
+      a.classList.toggle('on', open);
+      $('button', a).setAttribute('aria-expanded', open);
+      if (!anim || RM) {
+        b.style.height = open ? 'auto' : '0px';
+        return;
+      }
+      gsap.fromTo(b, {
+        height: b.offsetHeight
+      }, {
+        height: open ? b.scrollHeight : 0,
+        duration: .7,
+        ease: 'expo.inOut',
+        onComplete: () => {
+          if (open) b.style.height = 'auto';
+        }
+      });
+      if (open) gsap.from($('p', b), {
+        opacity: 0,
+        y: 12,
+        duration: .6,
+        delay: .2,
+        ease: 'power3.out'
+      });
+    };
+    ais.forEach((a, i) => {
+      setH(a, i === 0);
+      $('button', a).addEventListener('click', () => {
+        const o = !a.classList.contains('on');
+        ais.forEach(x => {
+          if (x !== a && x.classList.contains('on')) setH(x, false, true);
+        });
+        setH(a, o, true);
+      });
+    });
+    if (RM) return;
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: el,
+        start: 'top 70%'
+      }
+    });
+    tl.fromTo($('.cur', el), {
+      scaleX: 1
+    }, {
+      scaleX: 0,
+      transformOrigin: '100% 50%',
+      duration: 1.3,
+      ease: 'expo.inOut'
+    }).fromTo($('.bp', el), {
+      clipPath: 'inset(0 0 0 100%)'
+    }, {
+      clipPath: 'inset(0 0 0 0%)',
+      duration: 1.3,
+      ease: 'expo.inOut'
+    }, 0).from($('.mk', el), {
+      scale: 1.4,
+      rotation: -15,
+      opacity: 0,
+      duration: 1.6,
+      ease: 'expo.out'
+    }, .6).from($$('.bp .mono,.tk span', el), {
+      opacity: 0,
+      y: 12,
+      duration: .6,
+      stagger: .06
+    }, 1).from($('.eb', el), {
+      opacity: 0,
+      y: 10,
+      duration: .5
+    }, .4);
+    introHead(el, tl, .5);
+    tl.from($('.lead', el), {
+      opacity: 0,
+      y: 14,
+      duration: .7
+    }, 1).from(ais, {
+      opacity: 0,
+      x: 30,
+      duration: .7,
+      stagger: .08,
+      ease: 'power3.out'
+    }, 1.1).from($$('.ctas .btn', el), {
+      opacity: 0,
+      y: 16,
+      duration: .7,
+      stagger: .08
+    }, 1.3);
+    gsap.to($('.mk', el), {
+      yPercent: -12,
+      rotation: 6,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: el,
+        start: 'top bottom',
+        end: 'bottom top',
+        scrub: 1
+      }
+    });
+    const tk = $$('.tk span', el);
+    let k = 0;
+    setInterval(() => {
+      tk.forEach((s, j) => s.classList.toggle('on', j === k));
+      k = (k + 1) % tk.length;
+    }, 1600);
+    const bp = $('.bp', el),
+      mk = $('.mk', el),
+      mx = gsap.quickTo(mk, 'x', {
+        duration: 1,
+        ease: 'power3'
+      }),
+      my = gsap.quickTo(mk, 'y', {
+        duration: 1,
+        ease: 'power3'
+      });
+    bp.addEventListener('pointermove', e => {
+      const r = bp.getBoundingClientRect();
+      mx(((e.clientX - r.left) / r.width - .5) * 30);
+      my(((e.clientY - r.top) / r.height - .5) * 20);
+    });
+    bp.addEventListener('pointerleave', () => {
+      mx(0);
+      my(0);
+    });
+    magnet(el);
+  }
+  gsap.registerPlugin(ScrollTrigger);
+  const a = document.getElementById('about');
+  if (a && window.__hab) {
+    const s = document.createElement('style');
+    s.textContent = window.__hab.CSS;
+    document.head.appendChild(s);
+    window.__hab.build(a, {});
+  }
+  [['#hb', B], ['#hc', C], ['#hd', D]].forEach(([s, f]) => {
+    const r = document.querySelector(s);
+    if (r) f(r);
+  });
+  window.lucide && lucide.createIcons();
+  $$('.ph', document).forEach(h => gsap.from(h.children, {
+    opacity: 0,
+    y: 24,
+    stagger: .08,
+    duration: .8,
+    ease: 'expo.out',
+    scrollTrigger: {
+      trigger: h,
+      start: 'top 85%'
+    }
+  }));
+  ScrollTrigger.sort();
+  ScrollTrigger.refresh();
+  addEventListener('load', () => ScrollTrigger.refresh());
+})();
+})(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeAboutIterVariants.js", error: String((e && e.message) || e) }); }
+
+// ui_kits/website/HomeAboutPro.js
+try { (() => {
+/* N'kisi - Home · About us (editorial, GSAP). Mounted by Site.jsx when present; MosaicHome is the fallback. */
+(() => {
+  const H = ['We are a leading', 'consulting firm in India', 'under startups.'];
+  const P0 = 'N’kisi Global Consulting is a transformation-driven consulting firm focused on enhancing people, performance, and organizational excellence.';
+  const CH = [['01', 'Who we are', 'users', 'A transformation-driven consulting firm focused on enhancing people, performance, and organizational excellence.'], ['02', 'Our approach', 'compass', 'Strategic thinking, behavioral science and practical business insight - for sustainable growth and measurable impact.'], ['03', 'Our commitment', 'target', 'We empower individuals and organizations to adapt, lead, and thrive in an evolving business environment.']];
+  const VAL = ['People', 'Performance', 'Excellence', 'Transformation', 'Strategy', 'Growth'];
+  const CSS = `#about.hab{position:relative;overflow:hidden;background:#061012;border-bottom:1px solid var(--border-1)}
+#about.hab .in{position:relative;z-index:2;max-width:var(--container,1280px);margin:0 auto;padding:40px var(--gutter,24px) 104px;box-sizing:border-box;display:flex;flex-direction:column;gap:56px}
+#about.hab .rule{position:relative;display:flex;justify-content:space-between;gap:24px;padding:16px 0}#about.hab .rule .ln{position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--border-1);transform-origin:0 50%}
+#about.hab .mono{font:700 11px/1.2 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}
+#about.hab .gd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,6vw,96px);align-items:center}
+#about.hab .tx{display:flex;flex-direction:column;gap:28px}
+#about.hab .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
+#about.hab h2{margin:0;font:800 clamp(40px,5vw,80px)/1 var(--font-sans);letter-spacing:-.045em;color:var(--fg-1)}
+#about.hab h2 .m{display:block;overflow:hidden;padding-bottom:.2em;margin-bottom:-.18em}#about.hab h2 .m>span{display:block}
+#about.hab h2 .w2{font:italic 400 1.04em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:var(--fg-2)}
+#about.hab h2 .acc{position:relative;display:inline-block;font-family:'Zilla Slab',Georgia,serif;font-weight:600;letter-spacing:-.02em;color:#44E0E2;padding-bottom:.08em}
+#about.hab .ul{position:absolute;left:0;right:.1em;bottom:0;height:.055em;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 16px rgba(68,224,226,.5)}
+#about.hab .rv{margin:0;max-width:560px;font:500 clamp(19px,1.7vw,24px)/1.5 var(--font-sans);letter-spacing:-.01em;color:var(--fg-1);text-wrap:pretty}#about.hab .rv .w{opacity:.16}
+#about.hab .ctas{display:flex;gap:12px;flex-wrap:wrap}
+#about.hab .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;cursor:pointer;border:0;transition:background .25s,border-color .25s,color .25s}
+#about.hab .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#about.hab .btn.p:hover{background:#7FF0F1;color:#04191A}
+#about.hab .btn.s{background:none;border:1px solid var(--border-2);color:var(--fg-1)}#about.hab .btn.s:hover{border-color:#44E0E2;color:#44E0E2}#about.hab .btn .ar{display:inline-block;transition:transform .3s}#about.hab .btn:hover .ar{transform:translateX(4px)}
+#about.hab .stg{position:relative}#about.hab .fw{position:relative}
+#about.hab .fr{position:relative;aspect-ratio:4/4.4;overflow:hidden;background:radial-gradient(90% 80% at 50% 42%,#123236,#081416 72%);box-shadow:0 50px 100px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06)}
+#about.hab .fr:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(68,224,226,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(68,224,226,.07) 1px,transparent 1px);background-size:48px 48px;-webkit-mask:radial-gradient(ellipse at center,#000 10%,transparent 70%);mask:radial-gradient(ellipse at center,#000 10%,transparent 70%)}
+#about.hab .ring{position:absolute;left:50%;top:46%;width:72%;aspect-ratio:1;margin-left:-36%;transform:translateY(-50%);border:1px solid rgba(68,224,226,.22);border-radius:50%}#about.hab .ring.r2{width:52%;margin-left:-26%;border-style:dashed;border-color:rgba(68,224,226,.16)}
+#about.hab .mk{position:absolute;left:50%;top:46%;width:46%;transform:translate(-50%,-50%);filter:drop-shadow(0 30px 60px rgba(0,0,0,.5)) drop-shadow(0 0 40px rgba(68,224,226,.25))}
+#about.hab .vw{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:linear-gradient(0deg,rgba(3,8,9,.85),transparent);z-index:2}
+#about.hab .vw .cur{display:inline-block;height:1.2em;overflow:hidden;font:italic 500 22px/1.2 'Zilla Slab',Georgia,serif;color:#fff;min-width:9em}#about.hab .vw .cur>span{display:block}
+#about.hab .gl{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,40%),rgba(255,255,255,.08),transparent 55%);opacity:0;transition:opacity .4s}#about.hab .fw:hover .gl{opacity:1}
+#about.hab .cb{position:absolute;z-index:4;width:20px;height:20px;border:0 solid #44E0E2;pointer-events:none}#about.hab .c1{left:-12px;top:-12px;border-left-width:1px;border-top-width:1px}#about.hab .c2{right:-12px;top:-12px;border-right-width:1px;border-top-width:1px}#about.hab .c3{left:-12px;bottom:-12px;border-left-width:1px;border-bottom-width:1px}#about.hab .c4{right:-12px;bottom:-12px;border-right-width:1px;border-bottom-width:1px}
+#about.hab .aw{position:absolute;left:-36px;top:28px;z-index:5;display:flex;gap:12px;align-items:center;max-width:270px;padding:12px 14px 12px 12px;background:rgba(6,16,18,.92);border:1px solid rgba(68,224,226,.35);backdrop-filter:blur(8px);box-shadow:0 24px 50px rgba(0,0,0,.5)}
+#about.hab .aw img{width:44px;height:44px;object-fit:contain;flex:none;background:#fff;padding:4px;box-sizing:border-box}#about.hab .aw div{display:flex;flex-direction:column;gap:4px}#about.hab .aw b{font:600 15px/1.25 'Zilla Slab',Georgia,serif;color:#fff}#about.hab .aw .mono{font-size:10px;color:#44E0E2}
+#about.hab .chs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--border-1)}
+#about.hab .ch{position:relative;display:flex;flex-direction:column;gap:16px;padding:32px 28px 8px 0;transition:background .4s}#about.hab .ch+.ch{padding-left:28px;border-left:1px solid var(--border-1)}
+#about.hab .ch .tl{position:absolute;left:0;right:0;top:-1px;height:1px;background:#44E0E2;transform:scaleX(0);transform-origin:0 50%;transition:transform .7s cubic-bezier(.2,.8,.2,1)}#about.hab .ch:hover .tl{transform:scaleX(1)}
+#about.hab .ch .hd{display:flex;justify-content:space-between;align-items:center}#about.hab .ch .n{font:700 clamp(40px,3.6vw,56px)/1 var(--font-mono);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.55);transition:color .5s}#about.hab .ch:hover .n{color:#44E0E2}
+#about.hab .ic{width:44px;height:44px;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#about.hab .ic svg{width:20px;height:20px}
+#about.hab .ch b{font:600 clamp(22px,2vw,28px)/1.15 'Zilla Slab',Georgia,serif;color:var(--fg-1)}#about.hab .ch p{margin:0;font:400 16px/1.6 var(--font-sans);color:var(--fg-2);text-wrap:pretty}
+#about.hab .bgw{position:absolute;right:-2vw;bottom:-4vw;z-index:0;font:800 clamp(140px,20vw,320px)/.8 var(--font-sans);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.06);pointer-events:none;white-space:nowrap}
+@media(max-width:900px){#about.hab .in{padding:28px 20px 72px;gap:40px}#about.hab .rule .mono:last-child{display:none}#about.hab .gd{grid-template-columns:minmax(0,1fr)}#about.hab h2{font-size:clamp(36px,10vw,52px)}#about.hab .rv{font-size:19px}#about.hab .ctas .btn{flex:1;padding:0 14px}
+#about.hab .aw{left:12px;top:12px;max-width:calc(100% - 24px)}#about.hab .cb{display:none}#about.hab .chs{grid-template-columns:minmax(0,1fr)}#about.hab .ch,#about.hab .ch+.ch{padding:24px 0;border-left:0;border-bottom:1px solid var(--border-1)}#about.hab .bgw{display:none}}`;
+  function build(el, {
+    onRead,
+    onServices
+  }) {
+    const words = P0.split(' ').map(w => `<span class="w">${w}</span>`).join(' ');
+    el.innerHTML = `<span class="bgw" aria-hidden="true">N’kisi</span><div class="in"><div class="rule"><span class="mono">N’kisi Global Consulting · About us</span><span class="mono">People · Performance · Excellence</span><i class="ln"></i></div>
+<div class="gd"><div class="tx"><span class="eb">About us</span><h2><span class="m"><span>${H[0]}</span></span><span class="m"><span class="w2">${H[1]}</span></span><span class="m"><span class="acc">${H[2]}<i class="ul"></i></span></span></h2>
+<p class="rv">${words}</p><div class="ctas"><a class="btn p rd" href="about.html">Read more about us <span class="ar">→</span></a><button class="btn s sv" type="button">Our services</button></div></div>
+<div class="stg"><div class="fw"><i class="cb c1"></i><i class="cb c2"></i><i class="cb c3"></i><i class="cb c4"></i><div class="fr"><i class="ring"></i><i class="ring r2"></i><img class="mk" src="${window.NK_ASSET_BASE || ''}assets/nkisi-mark.png" alt="N’kisi mark"><div class="vw"><span class="mono">We transform</span><span class="cur"><span>${VAL[0]}</span></span></div><i class="gl"></i></div>
+<div class="aw"><img src="https://nkisi.in/wp-content/uploads/2024/07/tn.png" alt="" referrerpolicy="no-referrer"><div><span class="mono">Tamil Nadu Startup Award · 2023</span><b>Title Winner - Best Institute</b></div></div></div></div></div>
+<div class="chs">${CH.map(([n, t, ic, d]) => `<article class="ch"><i class="tl"></i><div class="hd"><span class="n">${n}</span><span class="ic"><i data-lucide="${ic}"></i></span></div><b>${t}</b><p>${d}</p></article>`).join('')}</div></div>`;
+    window.lucide && lucide.createIcons();
+    const $ = q => el.querySelector(q),
+      $$ = q => [...el.querySelectorAll(q)];
+    $('.rd').addEventListener('click', e => {
+      if (onRead) {
+        e.preventDefault();
+        onRead();
+      }
+    });
+    $('.sv').addEventListener('click', () => onServices && onServices());
+    const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!window.gsap || RM) {
+      $$('.rv .w').forEach(w => w.style.opacity = 1);
+      return;
+    }
+    const cur = $('.vw .cur>span');
+    let vi = 0;
+    const cyc = () => {
+      vi = (vi + 1) % VAL.length;
+      gsap.timeline().to(cur, {
+        yPercent: -110,
+        duration: .35,
+        ease: 'power3.in'
+      }).add(() => cur.textContent = VAL[vi]).fromTo(cur, {
+        yPercent: 110
+      }, {
+        yPercent: 0,
+        duration: .6,
+        ease: 'expo.out'
+      });
+    };
+    let tm = null;
+    const ST = window.ScrollTrigger;
+    if (ST) {
+      ST.create({
+        trigger: el,
+        start: 'top bottom',
+        end: 'bottom top',
+        onToggle: s => {
+          clearInterval(tm);
+          if (s.isActive) tm = setInterval(cyc, 2400);
+        }
+      });
+      gsap.to($$('.rv .w'), {
+        opacity: 1,
+        stagger: .08,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: $('.rv'),
+          start: 'top 82%',
+          end: 'bottom 45%',
+          scrub: .6
+        }
+      });
+      gsap.to($('.mk'), {
+        yPercent: -14,
+        rotation: -4,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top bottom',
+          end: 'bottom top',
+          scrub: 1
+        }
+      });
+      gsap.to($('.bgw'), {
+        xPercent: -12,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top bottom',
+          end: 'bottom top',
+          scrub: 1
+        }
+      });
+    } else {
+      tm = setInterval(cyc, 2400);
+      $$('.rv .w').forEach(w => w.style.opacity = 1);
+    }
+    gsap.to($('.ring'), {
+      rotation: 360,
+      duration: 60,
+      ease: 'none',
+      repeat: -1
+    });
+    gsap.to($('.ring.r2'), {
+      rotation: -360,
+      duration: 40,
+      ease: 'none',
+      repeat: -1
+    });
+    gsap.to($('.mk'), {
+      y: '+=10',
+      duration: 3,
+      ease: 'sine.inOut',
+      yoyo: true,
+      repeat: -1
+    });
+    const st = ST ? {
+      trigger: el,
+      start: 'top 72%'
+    } : undefined;
+    const tl = gsap.timeline({
+      scrollTrigger: st
+    });
+    tl.from($('.rule .ln'), {
+      scaleX: 0,
+      duration: 1.4,
+      ease: 'expo.inOut'
+    }).from($$('.rule .mono'), {
+      opacity: 0,
+      y: 8,
+      duration: .5,
+      stagger: .06
+    }, .3).from($('.eb'), {
+      opacity: 0,
+      y: 10,
+      duration: .5
+    }, .2).from($$('h2 .m>span'), {
+      yPercent: 110,
+      duration: 1.1,
+      stagger: .09,
+      ease: 'expo.out'
+    }, .25).fromTo($('.ul'), {
+      scaleX: 0
+    }, {
+      scaleX: 1,
+      duration: 1,
+      ease: 'expo.inOut'
+    }, 1).from($$('.ctas .btn'), {
+      opacity: 0,
+      y: 16,
+      duration: .7,
+      stagger: .08,
+      ease: 'power3.out'
+    }, .8).fromTo($('.fr'), {
+      clipPath: 'inset(100% 0 0 0)'
+    }, {
+      clipPath: 'inset(0% 0 0 0)',
+      duration: 1.5,
+      ease: 'expo.inOut'
+    }, .2).from($('.mk'), {
+      scale: .6,
+      opacity: 0,
+      rotation: -12,
+      duration: 1.6,
+      ease: 'expo.out'
+    }, .7).from($$('.ring'), {
+      scale: .4,
+      opacity: 0,
+      duration: 1.4,
+      stagger: .1,
+      ease: 'expo.out'
+    }, .6).from($$('.cb'), {
+      opacity: 0,
+      x: i => [-16, 16, -16, 16][i],
+      y: i => [-16, -16, 16, 16][i],
+      duration: .9,
+      stagger: .05,
+      ease: 'expo.out'
+    }, 1.1).from($('.aw'), {
+      opacity: 0,
+      x: -30,
+      duration: 1,
+      ease: 'expo.out'
+    }, 1.2).from($('.vw'), {
+      opacity: 0,
+      y: 14,
+      duration: .7
+    }, 1.3);
+    const ct = gsap.timeline({
+      scrollTrigger: ST ? {
+        trigger: $('.chs'),
+        start: 'top 85%'
+      } : undefined
+    });
+    ct.from($$('.ch'), {
+      opacity: 0,
+      y: 50,
+      duration: 1,
+      stagger: .12,
+      ease: 'expo.out'
+    }).from($$('.ch .n'), {
+      yPercent: 60,
+      opacity: 0,
+      duration: .9,
+      stagger: .12,
+      ease: 'expo.out'
+    }, .1).from($$('.ch .ic'), {
+      scale: 0,
+      rotation: -90,
+      duration: .7,
+      stagger: .12,
+      ease: 'back.out(2)'
+    }, .3);
+    const fr = $('.fr'),
+      fw = $('.fw');
+    gsap.set(fr, {
+      transformPerspective: 1400
+    });
+    const rx = gsap.quickTo(fr, 'rotationX', {
+        duration: .9,
+        ease: 'power3'
+      }),
+      ry = gsap.quickTo(fr, 'rotationY', {
+        duration: .9,
+        ease: 'power3'
+      }),
+      mx = gsap.quickTo($('.mk'), 'x', {
+        duration: 1,
+        ease: 'power3'
+      });
+    fw.addEventListener('pointermove', e => {
+      const r = fr.getBoundingClientRect(),
+        x = (e.clientX - r.left) / r.width,
+        y = (e.clientY - r.top) / r.height;
+      rx((.5 - y) * 6);
+      ry((x - .5) * 8);
+      mx((x - .5) * 24);
+      fr.style.setProperty('--gx', x * 100 + '%');
+      fr.style.setProperty('--gy', y * 100 + '%');
+    });
+    fw.addEventListener('pointerleave', () => {
+      rx(0);
+      ry(0);
+      mx(0);
+    });
+    $$('.ctas .btn').forEach(b => {
+      const qx = gsap.quickTo(b, 'x', {
+          duration: .5,
+          ease: 'power3'
+        }),
+        qy = gsap.quickTo(b, 'y', {
+          duration: .5,
+          ease: 'power3'
+        });
+      b.addEventListener('pointermove', e => {
+        const r = b.getBoundingClientRect();
+        qx((e.clientX - r.left - r.width / 2) * .18);
+        qy((e.clientY - r.top - r.height / 2) * .25);
+      });
+      b.addEventListener('pointerleave', () => {
+        qx(0);
+        qy(0);
+      });
+    });
+  }
+  function AboutPro(props) {
+    const ref = React.useRef(null);
+    React.useEffect(() => {
+      const el = ref.current;
+      if (!el || el.__m) return;
+      el.__m = 1;
+      window.ScrollTrigger && gsap.registerPlugin(ScrollTrigger);
+      if (!document.getElementById('hab-css')) {
+        const s = document.createElement('style');
+        s.id = 'hab-css';
+        s.textContent = CSS;
+        document.head.appendChild(s);
+        const f = document.createElement('link');
+        f.rel = 'stylesheet';
+        f.href = 'https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,600;1,400;1,500&family=Manrope:wght@800&display=swap';
+        document.head.appendChild(f);
+      }
+      build(el, props);
+      setTimeout(() => window.ScrollTrigger && ScrollTrigger.refresh(), 250);
+    }, []);
+    return React.createElement('section', {
+      ref,
+      id: 'about',
+      className: 'hab',
+      'data-screen-label': 'About us'
+    });
+  }
+  window.AboutPro = AboutPro;
+  window.__hab = {
+    CSS,
+    build
+  };
+})();
+})(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeAboutPro.js", error: String((e && e.message) || e) }); }
 
 // ui_kits/website/HomeAboutVariants.jsx
 try { (() => {
@@ -20428,7 +21670,7 @@ try { (() => {
   const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
   const ease = x => 1 - Math.pow(1 - clamp(x), 3);
 
-  /* 1a — Words light up one by one, key phrases fill with teal */
+  /* 1a - Words light up one by one, key phrases fill with teal */
   const HA_KEYS = ['people,', 'performance,', 'organizational', 'excellence.', 'strategic', 'thinking,', 'behavioral', 'science,', 'sustainable', 'growth', 'measurable', 'impact.'];
   function HaReveal() {
     const [rk, setRk] = React.useState(0);
@@ -20563,7 +21805,7 @@ try { (() => {
     }))));
   }
 
-  /* 1b — 3D card deck: Who we are · Our approach · Our commitment */
+  /* 1b - 3D card deck: Who we are · Our approach · Our commitment */
   const HA_CARDS = [['01', 'Who we are', 'users', HA_P[0]], ['02', 'Our approach', 'compass', HA_P[1]], ['03', 'Our commitment', 'target', HA_P[2]]];
   function HaDeck({
     fluid,
@@ -20756,7 +21998,7 @@ try { (() => {
     })));
   }
 
-  /* 1c — Cursor spotlight reveals the lit layer */
+  /* 1c - Cursor spotlight reveals the lit layer */
   function HaLayer({
     lit
   }) {
@@ -20908,7 +22150,7 @@ try { (() => {
     }, "Move your cursor to light up the story")));
   }
 
-  /* 1d — Our approach as an equation: three inputs converge into impact */
+  /* 1d - Our approach as an equation: three inputs converge into impact */
   const HA_IN = [['brain', 'Strategic thinking'], ['activity', 'Behavioral science'], ['briefcase', 'Practical business insights']];
   function HaFormula() {
     const [rk, setRk] = React.useState(0);
@@ -21108,7 +22350,7 @@ try { (() => {
     }, HA_P[1]), /*#__PURE__*/React.createElement(Ctas, null)));
   }
   window.HaDeck = HaDeck;
-  window.HOME_ABOUT_VARIANTS = [['1a', 'Word-by-word reveal', HaReveal, 'The about copy lights up word by word; key phrases fill with teal highlights while the parrot card wipes in.'], ['1b', '3D card deck', HaDeck, 'Who we are · Our approach · Our commitment as a 3D deck that auto-flips; click to advance, hover to pause.'], ['1c', 'Cursor spotlight', HaSpot, 'A dark, dim layer — your cursor is a spotlight that reveals the lit story and parrot. Drifts on its own when idle.'], ['1d', 'Approach equation', HaFormula, 'Strategic thinking + behavioral science + business insights draw lines that converge into “Sustainable growth & measurable impact”.']];
+  window.HOME_ABOUT_VARIANTS = [['1a', 'Word-by-word reveal', HaReveal, 'The about copy lights up word by word; key phrases fill with teal highlights while the parrot card wipes in.'], ['1b', '3D card deck', HaDeck, 'Who we are · Our approach · Our commitment as a 3D deck that auto-flips; click to advance, hover to pause.'], ['1c', 'Cursor spotlight', HaSpot, 'A dark, dim layer - your cursor is a spotlight that reveals the lit story and parrot. Drifts on its own when idle.'], ['1d', 'Approach equation', HaFormula, 'Strategic thinking + behavioral science + business insights draw lines that converge into “Sustainable growth & measurable impact”.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeAboutVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -21253,7 +22495,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     placeholder: "Drop Ajith's photo here"
   }));
   const QUOTE = '“Clarity in thinking creates excellence in execution.”';
-  const CREDS = [['award', 'IIPE, Canada', 'Design & Facilitation of Experiential Learning'], ['badge-check', 'Life Academy', 'Certified “GOAL” facilitator'], ['graduation-cap', 'Knowledge Business School', 'MBA — Finance & Marketing'], ['school', 'PSG College of Technology', 'Proud alumnus'], ['trophy', 'Tamil Nadu Startup Award 2023', 'Title Winner']];
+  const CREDS = [['award', 'IIPE, Canada', 'Design & Facilitation of Experiential Learning'], ['badge-check', 'Life Academy', 'Certified “GOAL” facilitator'], ['graduation-cap', 'Knowledge Business School', 'MBA - Finance & Marketing'], ['school', 'PSG College of Technology', 'Proud alumnus'], ['trophy', 'Tamil Nadu Startup Award 2023', 'Title Winner']];
   const NameBlock = ({
     size = 56
   }) => /*#__PURE__*/React.createElement("div", {
@@ -21296,7 +22538,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     onClick: onWork
   }, "Work with Ajith"));
 
-  /* 1a — Credentials orbit the portrait in 3D */
+  /* 1a - Credentials orbit the portrait in 3D */
   function HfOrbit() {
     const t = useT();
     const [ref, p, on] = usePtr();
@@ -21447,14 +22689,14 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
         font: 'var(--text-body-lg)',
         color: 'var(--fg-2)'
       }
-    }, "In 2020 he founded the N\u2019kisi Institute of Training \u2014 now N\u2019kisi Global Consulting \u2014 and has worked with over 12,000+ individuals through workshops, consulting and capability-building programs across India."), /*#__PURE__*/React.createElement(Ctas, {
+    }, "In 2020 he founded the N\u2019kisi Institute of Training - now N\u2019kisi Global Consulting - and has worked with over 12,000+ individuals through workshops, consulting and capability-building programs across India."), /*#__PURE__*/React.createElement(Ctas, {
       onMore: onMore,
       onWork: onWork
     })));
   }
 
-  /* 1b — Journey as rising 3D steps */
-  const STEPS = [['school', 'Alumnus', 'PSG College of Technology'], ['graduation-cap', 'MBA, Finance & Marketing', 'Knowledge Business School'], ['briefcase', 'Industry experience', 'NLC India, Ninjacart, JSW Steels, Innovalus, CII, City Union Bank, Amazon India'], ['flag', '2020 · Founded', 'N’kisi Institute of Training'], ['trophy', '2023 · Title Winner', 'Tamil Nadu Startup Award'], ['sparkles', 'Today', 'N’kisi Global Consulting — 12,000+ individuals reached']];
+  /* 1b - Journey as rising 3D steps */
+  const STEPS = [['school', 'Alumnus', 'PSG College of Technology'], ['graduation-cap', 'MBA, Finance & Marketing', 'Knowledge Business School'], ['briefcase', 'Industry experience', 'NLC India, Ninjacart, JSW Steels, Innovalus, CII, City Union Bank, Amazon India'], ['flag', '2020 · Founded', 'N’kisi Institute of Training'], ['trophy', '2023 · Title Winner', 'Tamil Nadu Startup Award'], ['sparkles', 'Today', 'N’kisi Global Consulting - 12,000+ individuals reached']];
   function HfCube({
     x,
     y,
@@ -21699,7 +22941,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "Hover a step \xB7 each level is a milestone")));
   }
 
-  /* 1c — Layered 3D portrait card + depth quote */
+  /* 1c - Layered 3D portrait card + depth quote */
   function HfDepth() {
     const [ref, p, on] = usePtr();
     const [k, setK] = React.useState(0);
@@ -21861,7 +23103,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "An internationally certified trainer in Design & Facilitation of Experiential Learning (IIPE, Canada) and a certified GOAL facilitator. He founded N\u2019kisi in 2020 to help people and organizations perform at their highest potential."), /*#__PURE__*/React.createElement(Ctas, null)));
   }
 
-  /* 1d v2 — Credential hand: cards deal out in a 3D arc over the portrait */
+  /* 1d v2 - Credential hand: cards deal out in a 3D arc over the portrait */
   const FAN_A = [-34, -17, 0, 17, 34];
   function HfFan({
     fluid,
@@ -22192,9 +23434,189 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "Experience with NLC India, Ninjacart, JSW Steels, Innovalus, CII, City Union Bank and Amazon India. Founded N\u2019kisi in 2020."), /*#__PURE__*/React.createElement(Ctas, null)));
   }
   window.HfFan = HfFan;
-  window.HOME_FOUNDER_VARIANTS = [['1a', 'Credential orbit', HfOrbit, 'Five credentials orbit the portrait on a tilted 3D ellipse, passing in front of and behind it; the scene tilts with the cursor.'], ['1b', 'Journey steps', HfSteps, 'His journey — PSG → MBA → industry → founded 2020 → award 2023 → today — as rising 3D steps. Auto-advances; hover a step.'], ['1c', 'Depth portrait', HfDepth, 'A layered 3D portrait card (name plate, award, reach badges at different depths) tilts with the cursor beside a depth-staggered quote.'], ['1d', 'Credential hand', HfFan, 'Five credential cards deal out of the portrait into a 3D arc like a hand of cards. The active one lifts with glow and glare and drives the spotlight panel; auto-cycles, hover a card to pick, scene tilts with the cursor.']];
+  window.HOME_FOUNDER_VARIANTS = [['1a', 'Credential orbit', HfOrbit, 'Five credentials orbit the portrait on a tilted 3D ellipse, passing in front of and behind it; the scene tilts with the cursor.'], ['1b', 'Journey steps', HfSteps, 'His journey - PSG → MBA → industry → founded 2020 → award 2023 → today - as rising 3D steps. Auto-advances; hover a step.'], ['1c', 'Depth portrait', HfDepth, 'A layered 3D portrait card (name plate, award, reach badges at different depths) tilts with the cursor beside a depth-staggered quote.'], ['1d', 'Credential hand', HfFan, 'Five credential cards deal out of the portrait into a 3D arc like a hand of cards. The active one lifts with glow and glare and drives the spotlight panel; auto-cycles, hover a card to pick, scene tilts with the cursor.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeFounderVariants.jsx", error: String((e && e.message) || e) }); }
+
+// ui_kits/website/HomeMobileSections.js
+try { (() => {
+/* N'kisi - Home · Founder + Latest works, phone layouts of the desktop designs. Needs gsap. */
+(() => {
+  const CSS = `.nkm{position:relative;overflow:hidden;padding:64px 20px 56px;border-bottom:1px solid var(--border-1);box-sizing:border-box}
+.nkm .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
+.nkm h2{margin:0;font:var(--text-display);font-size:clamp(38px,11vw,52px);line-height:1.02;color:var(--fg-1)}
+.nkm .btn{flex:1;display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 14px;font:600 15px/1 var(--font-sans);text-decoration:none;border:0;cursor:pointer}
+.nkm .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}.nkm .btn.s{background:none;border:1px solid var(--border-2);color:var(--fg-1)}
+.nkm .ctas{display:flex;gap:10px;margin-top:24px}
+#fdm{background:radial-gradient(ellipse 90% 45% at 50% 30%,#0D2629,#030809 72%)}
+#fdm .ph{position:relative;height:380px;margin:0 -20px 8px;overflow:hidden}#fdm .ph img{position:absolute;left:50%;bottom:0;height:100%;transform:translateX(-50%);filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+#fdm .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#030809 2%,transparent 40%)}
+#fdm .rg{position:absolute;left:50%;top:40px;width:300px;height:300px;margin-left:-150px;border:1px solid rgba(68,224,226,.25);border-radius:50%}
+#fdm .ttl{display:flex;flex-direction:column;gap:10px}#fdm .rl{font:700 12px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}
+#fdm blockquote{margin:22px 0 0;font:italic 500 clamp(24px,7vw,30px)/1.3 'Zilla Slab',Georgia,serif;color:var(--fg-1);display:flex;flex-wrap:wrap;gap:0 .28em}#fdm blockquote span{display:inline-block}#fdm blockquote .k{color:#44E0E2}
+#fdm .bio{margin:16px 0 0;color:var(--fg-2);font-size:15.5px;line-height:1.6}
+#pjm{background:#061012}
+#pjm .tr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:28px -20px 0;padding:0 20px 8px;scrollbar-width:none}#pjm .tr::-webkit-scrollbar{display:none}
+#pjm .c{position:relative;flex:0 0 82%;height:380px;scroll-snap-align:center;overflow:hidden;background:#071314;border:1px solid var(--border-1)}
+#pjm .c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#pjm .c:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,8,9,.94) 10%,rgba(3,8,9,.1) 60%)}
+#pjm .c .k{position:absolute;left:14px;top:14px;z-index:2;padding:6px 9px;background:rgba(3,8,9,.75);color:#44E0E2;font:700 10px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase}
+#pjm .c .ct{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;display:flex;flex-direction:column;gap:8px}#pjm .c .n{font:700 12px/1 var(--font-mono);color:#44E0E2}#pjm .c b{font:600 22px/1.15 'Zilla Slab',Georgia,serif;color:#fff}#pjm .c p{margin:0;color:rgba(255,255,255,.78);font-size:14px;line-height:1.45}
+#pjm .c .st{display:flex;align-items:baseline;gap:6px;color:#44E0E2;font:700 26px/1 var(--font-mono)}#pjm .c .st small{font:600 12px/1 var(--font-sans);color:var(--fg-2)}
+#pjm .dots{display:flex;gap:5px;margin-top:16px}#pjm .dots i{flex:1;height:2px;background:rgba(255,255,255,.14);transition:background .4s}#pjm .dots i.on{background:#44E0E2}
+#pjm .sub{margin:12px 0 0;color:var(--fg-2);font-size:15.5px}`;
+  const ensure = () => {
+    if (!document.getElementById('nkm-css')) {
+      const s = document.createElement('style');
+      s.id = 'nkm-css';
+      s.textContent = CSS;
+      document.head.appendChild(s);
+    }
+  };
+  const RM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const st = el => window.ScrollTrigger ? {
+    trigger: el,
+    start: 'top 80%',
+    end: 'bottom 20%',
+    toggleActions: 'restart reset restart reset'
+  } : undefined;
+  function founder(el, {
+    onMore,
+    onWork
+  }) {
+    const QW = ['Clarity', 'in', 'thinking', 'creates', 'excellence', 'in', 'execution.'];
+    el.innerHTML = `<div class="ph"><i class="rg"></i><img src="${window.NK_ASSET_BASE || ''}assets/founder-ajith-cutout.png" alt="Ajith Selvaraju"></div><div class="ttl"><span class="eb">About the founder</span><h2>Ajith Selvaraju</h2><span class="rl">Founder &amp; CEO</span></div>
+<blockquote>${QW.map(w => `<span class="${/Clarity|excellence/.test(w) ? 'k' : ''}">${w}</span>`).join('')}</blockquote><p class="bio">Internationally certified trainer in Design &amp; Facilitation of Experiential Learning (IIPE, Canada), certified “GOAL” facilitator and Tamil Nadu Startup Award 2023 title winner.</p>
+<div class="ctas"><button type="button" class="btn p m">Founder’s profile</button><button type="button" class="btn s w">Work with us</button></div>`;
+    el.querySelector('.m').onclick = () => onMore && onMore();
+    el.querySelector('.w').onclick = () => onWork && onWork();
+    if (RM()) return;
+    const q = s => [...el.querySelectorAll(s)];
+    const tl = gsap.timeline({
+      paused: true
+    });
+    let seen = false;
+    const io = new IntersectionObserver(es => {
+      const e = es[0];
+      if (e.isIntersecting && e.intersectionRatio >= .2) {
+        if (!seen) {
+          seen = true;
+          tl.restart(true);
+        }
+      } else if (!e.isIntersecting && seen) {
+        seen = false;
+        tl.pause(0);
+      }
+    }, {
+      threshold: [0, .2]
+    });
+    io.observe(el);
+    tl.from(el.querySelector('.ph img'), {
+      y: 60,
+      opacity: 0,
+      duration: 1.3,
+      ease: 'expo.out'
+    }).from(el.querySelector('.rg'), {
+      scale: .4,
+      opacity: 0,
+      duration: 1.2,
+      ease: 'expo.out'
+    }, 0).from(q('.ttl>*'), {
+      opacity: 0,
+      y: 20,
+      duration: .7,
+      stagger: .08,
+      ease: 'expo.out'
+    }, .4).from(q('blockquote span'), {
+      opacity: 0,
+      y: 24,
+      rotationX: -60,
+      duration: .7,
+      stagger: .06,
+      ease: 'expo.out'
+    }, .7).from(q('.bio,.ctas'), {
+      opacity: 0,
+      y: 16,
+      duration: .6,
+      stagger: .1
+    }, 1.1);
+    gsap.to(el.querySelector('.rg'), {
+      scale: 1.06,
+      duration: 3,
+      ease: 'sine.inOut',
+      yoyo: true,
+      repeat: -1
+    });
+  }
+  function projects(el, {
+    onAll
+  }) {
+    const PJ = window.NK_PJ || [];
+    const src = id => 'https://drive.google.com/thumbnail?id=' + id + '&sz=w1600';
+    el.innerHTML = `<span class="eb">About projects</span><h2 style="margin-top:12px">Our Latest Works</h2><p class="sub">${PJ.length} projects · corporate &amp; academic partners across India</p>
+<div class="tr">${PJ.map((p, i) => `<article class="c"><img src="${src(p[3])}" alt="" referrerpolicy="no-referrer" loading="lazy"><span class="k">${p[2]}</span><div class="ct"><span class="n">${String(i + 1).padStart(2, '0')}</span><b>${p[0]}</b><p>${p[1]}</p>${p[4] ? `<span class="st">${p[4]}<small>${p[5] || ''}</small></span>` : ''}</div></article>`).join('')}</div>
+<div class="dots">${PJ.map((_, i) => `<i${i ? '' : ' class="on"'}></i>`).join('')}</div><div class="ctas"><button type="button" class="btn p a">View all projects →</button></div>`;
+    el.querySelector('.a').onclick = () => onAll ? onAll() : location.href = 'projects.html';
+    const tr = el.querySelector('.tr'),
+      cs = [...el.querySelectorAll('.c')],
+      ds = [...el.querySelectorAll('.dots i')];
+    const upd = () => {
+      const mid = tr.scrollLeft + tr.clientWidth / 2;
+      let b = 0,
+        bd = 1e9;
+      cs.forEach((c, i) => {
+        const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
+        if (d < bd) {
+          bd = d;
+          b = i;
+        }
+        const k = Math.min(1, d / c.offsetWidth);
+        c.style.transform = `scale(${1 - k * .08})`;
+        c.style.opacity = 1 - k * .45;
+      });
+      ds.forEach((x, i) => x.classList.toggle('on', i === b));
+    };
+    tr.addEventListener('scroll', () => requestAnimationFrame(upd), {
+      passive: true
+    });
+    upd();
+    if (RM()) return;
+    gsap.from(cs.slice(0, 3), {
+      opacity: 0,
+      x: 80,
+      duration: 1.1,
+      stagger: .1,
+      ease: 'expo.out',
+      scrollTrigger: st(el)
+    });
+    gsap.from([...el.children].slice(0, 3), {
+      opacity: 0,
+      y: 20,
+      duration: .8,
+      stagger: .08,
+      ease: 'expo.out',
+      scrollTrigger: st(el)
+    });
+  }
+  const mk = (id, fn) => function (props) {
+    const ref = React.useRef(null);
+    React.useEffect(() => {
+      const el = ref.current;
+      if (!el || el.__m || !window.gsap) return;
+      el.__m = 1;
+      window.ScrollTrigger && gsap.registerPlugin(ScrollTrigger);
+      ensure();
+      fn(el, props);
+    }, []);
+    return React.createElement('section', {
+      ref,
+      id,
+      className: 'nkm'
+    });
+  };
+  window.FounderMobile = mk('fdm', founder);
+  window.ProjectsMobile = mk('pjm', projects);
+})();
+})(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeMobileSections.js", error: String((e && e.message) || e) }); }
 
 // ui_kits/website/HomeProjectsVariants.jsx
 try { (() => {
@@ -22300,7 +23722,7 @@ try { (() => {
     tone: k === 'Corporate' ? 'accent' : 'neutral'
   }, k);
 
-  /* 1a — Warp tunnel: projects fly toward you */
+  /* 1a - Warp tunnel: projects fly toward you */
   const LANES = [[-400, -150], [400, -110], [-360, 170], [380, 180]];
   function HpWarp() {
     const t = useT();
@@ -22467,7 +23889,7 @@ try { (() => {
     }, "Hover a card to stop the stream"));
   }
 
-  /* 1b — Flip board: rows are 3D prisms that roll to the next project */
+  /* 1b - Flip board: rows are 3D prisms that roll to the next project */
   const ROWS = 6,
     RH = 68;
   function HpBoard() {
@@ -22610,7 +24032,7 @@ try { (() => {
     font: '600 18px var(--font-sans)'
   };
 
-  /* 1c — Isometric slab stack: active project slides out */
+  /* 1c - Isometric slab stack: active project slides out */
   const STACK = PJ.slice(0, 6);
   function HpSlab({
     i,
@@ -22854,7 +24276,7 @@ try { (() => {
     }, p[1]))));
   }
 
-  /* 1d — Tilted infinite wall of projects */
+  /* 1d - Tilted infinite wall of projects */
   function HpWall({
     fluid,
     onAll
@@ -22971,7 +24393,7 @@ try { (() => {
     }, "Hover a row to pause \xB7 tiles lift on hover"));
   }
   window.HpWall = HpWall;
-  window.HOME_PROJECTS_VARIANTS = [['1a', 'Warp tunnel', HpWarp, 'All 17 projects stream toward you through a 3D tunnel in four lanes; the nearest one is captioned. Hover a card to slow the stream to a stop.'], ['1b', 'Flip board', HpBoard, 'A departure-board table whose rows are 3D prisms — every few seconds they roll in a cascade to the next set of projects.'], ['1c', 'Slab stack', HpStack, 'Six headline projects as an isometric stack of slabs; the active one slides out glowing teal. Hover the list to pick.'], ['1d', 'Tilted wall', HpWall, 'An endless, tilted 3D wall of project tiles drifting in alternating directions behind the heading; corporate work highlighted in teal.']];
+  window.HOME_PROJECTS_VARIANTS = [['1a', 'Warp tunnel', HpWarp, 'All 17 projects stream toward you through a 3D tunnel in four lanes; the nearest one is captioned. Hover a card to slow the stream to a stop.'], ['1b', 'Flip board', HpBoard, 'A departure-board table whose rows are 3D prisms - every few seconds they roll in a cascade to the next set of projects.'], ['1c', 'Slab stack', HpStack, 'Six headline projects as an isometric stack of slabs; the active one slides out glowing teal. Hover the list to pick.'], ['1d', 'Tilted wall', HpWall, 'An endless, tilted 3D wall of project tiles drifting in alternating directions behind the heading; corporate work highlighted in teal.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeProjectsVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -23122,7 +24544,7 @@ try { (() => {
     style: h2s
   }, "Our Services")), right);
 
-  /* 1a — 3D cylinder carousel */
+  /* 1a - 3D cylinder carousel */
   function HsCarousel() {
     const R = 430,
       STEP = 360 / N;
@@ -23388,7 +24810,7 @@ try { (() => {
     font: '600 18px var(--font-sans)'
   };
 
-  /* 1b — Folding 3D accordion panels */
+  /* 1b - Folding 3D accordion panels */
   function HsPanels() {
     const [hov, setHov] = React.useState(false);
     const [a, setA] = useAuto(N, 4200, hov);
@@ -23544,7 +24966,7 @@ try { (() => {
     })));
   }
 
-  /* 1c — Depth tilt cards with glare; click to flip */
+  /* 1c - Depth tilt cards with glare; click to flip */
   function HsTiltCard({
     v,
     i
@@ -23769,7 +25191,7 @@ try { (() => {
     }))));
   }
 
-  /* 1d — Six services, six faces of a 3D cube */
+  /* 1d - Six services, six faces of a 3D cube */
   const CUBE = 360,
     HALF = CUBE / 2;
   const FACES = ['rotateY(0deg)', 'rotateY(90deg)', 'rotateY(180deg)', 'rotateY(-90deg)', 'rotateX(90deg)', 'rotateX(-90deg)'];
@@ -24027,45 +25449,75 @@ try { (() => {
     }, "Enquire about ", SV[a].t))));
   }
   window.HsCube = HsCube;
-  window.HOME_SERVICES_VARIANTS = [['1a', '3D ring carousel', HsCarousel, 'Six service cards on a rotating 3D cylinder. Auto-spins; drag, arrows or click a card. The front card drives the details on the left.'], ['1b', 'Folding panels', HsPanels, 'Six image panels fold in 3D like an accordion; the active one opens wide with its story. Auto-cycles, hover to take over.'], ['1c', 'Depth tilt cards', HsTilt, 'Cards rise in with a 3D flip, tilt with the cursor in layered depth with glare, and flip over on click to reveal details.'], ['1d', 'Service cube', HsCube, 'Six services on six faces of a 3D cube — it rolls to each face as the list advances. Hover the list to choose; the cube tilts with the cursor.']];
+  window.HOME_SERVICES_VARIANTS = [['1a', '3D ring carousel', HsCarousel, 'Six service cards on a rotating 3D cylinder. Auto-spins; drag, arrows or click a card. The front card drives the details on the left.'], ['1b', 'Folding panels', HsPanels, 'Six image panels fold in 3D like an accordion; the active one opens wide with its story. Auto-cycles, hover to take over.'], ['1c', 'Depth tilt cards', HsTilt, 'Cards rise in with a 3D flip, tilt with the cursor in layered depth with glare, and flip over on click to reveal details.'], ['1d', 'Service cube', HsCube, 'Six services on six faces of a 3D cube - it rolls to each face as the list advances. Hover the list to choose; the cube tilts with the cursor.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/HomeServicesVariants.jsx", error: String((e && e.message) || e) }); }
 
 // ui_kits/website/ImpactFx.js
 try { (() => {
-/* N'kisi — Our impact (animated). Mounted by Impact() in Site.jsx when present. Needs gsap (+ ScrollTrigger optional). */
+/* N'kisi - Our impact v2 (bento, data-true visuals). Mounted by Impact() in Site.jsx when present. Needs gsap (+ ScrollTrigger optional). */
 (() => {
-  const S = [['160', '+', 'Institutions & organizations served', 'building-2', .8], ['30,000', '+', 'Lives touched since Jan 21', 'users', 1], ['40', '+', 'Industry experts associated', 'briefcase', .6], ['4.6', '/5', 'Client satisfaction rating', 'star', .92]];
-  const CSS = `#imx{position:relative;overflow:hidden;background:radial-gradient(900px 420px at 15% 0%,rgba(68,224,226,.08),transparent 70%),#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}
-#imx .in{max-width:var(--container,1280px);margin:0 auto;padding:104px var(--gutter,24px) 96px;box-sizing:border-box;display:flex;flex-direction:column;gap:48px}
+  const CSS = `#imx{position:relative;overflow:hidden;background:radial-gradient(900px 460px at 12% 0%,rgba(68,224,226,.08),transparent 70%),#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}
+#imx .in{max-width:var(--container,1280px);margin:0 auto;padding:104px var(--gutter,24px) 96px;box-sizing:border-box;display:flex;flex-direction:column;gap:44px}
 #imx .tp{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}#imx .tp>div{display:flex;flex-direction:column;gap:14px}
 #imx .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
-#imx h2{margin:0;font:800 clamp(36px,4.4vw,64px)/1 var(--font-sans);letter-spacing:-.045em;color:var(--fg-1)}#imx h2 .m{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.12em}#imx h2 .m>span{display:block}#imx h2 em{font:italic 400 1.04em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:#44E0E2}
-#imx .cta{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;background:#44E0E2;color:#04191A;font:600 15px/1 var(--font-sans);text-decoration:none;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%);transition:background .25s}#imx .cta:hover{background:#7FF0F1}#imx .cta span{transition:transform .3s}#imx .cta:hover span{transform:translate(3px,-3px)}
-#imx .gd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));perspective:1400px}
-#imx .c{position:relative;display:flex;flex-direction:column;gap:18px;padding:36px 28px 32px;border-left:1px solid var(--border-1);transform-style:preserve-3d;transition:background .4s}#imx .c:last-child{border-right:1px solid var(--border-1)}
-#imx .c:hover{background:linear-gradient(180deg,rgba(68,224,226,.07),transparent 70%)}
-#imx .gl{position:absolute;inset:0;pointer-events:none;background:radial-gradient(360px circle at var(--gx,50%) var(--gy,0%),rgba(68,224,226,.12),transparent 60%);opacity:0;transition:opacity .4s}#imx .c:hover .gl{opacity:1}
-#imx .tl{position:absolute;left:0;right:0;top:0;height:2px;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 14px rgba(68,224,226,.5)}
-#imx .hd{display:flex;justify-content:space-between;align-items:center}#imx .ic{width:48px;height:48px;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#imx .ic svg{width:22px;height:22px}
-#imx .no{font:700 12px/1 var(--font-mono);letter-spacing:.14em;color:var(--fg-3)}
-#imx .nb{display:flex;align-items:baseline;gap:4px;font:700 clamp(44px,4.6vw,76px)/1 var(--font-mono);letter-spacing:-.05em;color:var(--fg-1);font-variant-numeric:tabular-nums;transform:translateZ(30px)}
+#imx h2{margin:0;font:800 clamp(36px,4.4vw,64px)/1 var(--font-sans);letter-spacing:-.045em;color:var(--fg-1)}#imx h2 .m{display:block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.14em}#imx h2 .m>span{display:block}#imx h2 em{font:italic 400 1.04em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:#44E0E2}
+#imx .cta{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;background:#44E0E2;color:#04191A;font:600 15px/1 var(--font-sans);text-decoration:none;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%);transition:background .25s}#imx .cta:hover{background:#7FF0F1;color:#04191A}#imx .cta span{transition:transform .3s}#imx .cta:hover span{transform:translate(3px,-3px)}
+#imx .bn{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:14px;perspective:1400px}
+#imx .c{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:16px;padding:30px;box-sizing:border-box;background:linear-gradient(160deg,#112427,#0A1517 70%);border:1px solid var(--border-1);transition:border-color .4s,box-shadow .4s}
+#imx .c:hover{border-color:rgba(68,224,226,.5);box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 50px rgba(68,224,226,.08)}
+#imx .c.f{grid-row:1/3;padding:40px}#imx .c.r{grid-column:2/4}
+#imx .gl{position:absolute;inset:0;pointer-events:none;background:radial-gradient(380px circle at var(--gx,50%) var(--gy,0%),rgba(68,224,226,.12),transparent 60%);opacity:0;transition:opacity .4s}#imx .c:hover .gl{opacity:1}
+#imx .hd{display:flex;justify-content:space-between;align-items:center;position:relative}#imx .ic{width:44px;height:44px;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#imx .ic svg{width:20px;height:20px}
+#imx .no{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}
+#imx .nb{position:relative;display:flex;align-items:baseline;gap:4px;font:700 clamp(44px,4.4vw,68px)/1 var(--font-mono);letter-spacing:-.05em;color:var(--fg-1);font-variant-numeric:tabular-nums}#imx .f .nb{font-size:clamp(64px,7.4vw,124px)}
 #imx .dg{display:inline-block;height:1em;overflow:hidden;vertical-align:bottom}#imx .dg>span{display:flex;flex-direction:column}#imx .dg>span>i{font-style:normal;height:1em;line-height:1}
-#imx .sf{font:italic 500 .5em/1 'Zilla Slab',Georgia,serif;color:#44E0E2;letter-spacing:0;align-self:flex-start;margin-top:.15em}
-#imx .lb{margin:0;font:500 16px/1.5 var(--font-sans);color:var(--fg-2);min-height:3em;transform:translateZ(16px)}
-#imx .pr{margin-top:auto;display:flex;flex-direction:column;gap:10px}#imx .bar{position:relative;height:2px;background:rgba(255,255,255,.1)}#imx .bar b{position:absolute;left:0;top:0;bottom:0;width:100%;background:#44E0E2;transform-origin:0 50%}#imx .bar i{position:absolute;top:-3px;width:8px;height:8px;margin-left:-4px;background:#44E0E2;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 10px #44E0E2}
-#imx .pv{display:flex;justify-content:space-between;font:700 11px/1 var(--font-mono);letter-spacing:.14em;color:var(--fg-3)}#imx .pv b{color:#44E0E2;font-weight:700}
-@media(max-width:960px){#imx .gd{grid-template-columns:1fr 1fr}#imx .c{border-bottom:1px solid var(--border-1)}#imx .c:nth-child(2n){border-right:1px solid var(--border-1)}}
-@media(max-width:560px){#imx .gd{grid-template-columns:minmax(0,1fr)}#imx .c{border-right:1px solid var(--border-1)}}`;
+#imx .sf{font:italic 500 .5em/1 'Zilla Slab',Georgia,serif;color:#44E0E2;letter-spacing:0;align-self:flex-start;margin-top:.12em}
+#imx .lb{position:relative;margin:0;font:500 16px/1.5 var(--font-sans);color:var(--fg-2)}#imx .f .lb{font:600 clamp(20px,1.8vw,26px)/1.3 'Zilla Slab',Georgia,serif;color:var(--fg-1);max-width:340px}
+#imx .vz{position:relative;margin-top:auto}
+#imx .wave{display:flex;align-items:flex-end;gap:3px;height:120px}#imx .wave i{flex:1;height:100%;background:linear-gradient(180deg,#44E0E2,rgba(68,224,226,.15));transform-origin:50% 100%;opacity:.85}
+#imx .wm{display:flex;justify-content:space-between;margin-top:12px}
+#imx .sq{display:grid;grid-template-columns:repeat(20,1fr);gap:3px}#imx .sq i{aspect-ratio:1;background:rgba(255,255,255,.08)}#imx .sq i.on{background:#44E0E2;box-shadow:0 0 6px rgba(68,224,226,.6)}
+#imx .ex{position:relative;width:100%;max-width:150px;aspect-ratio:1;margin:0 auto}#imx .exr{position:absolute;inset:0}#imx .ex i{position:absolute;width:7px;height:7px;margin:-3.5px;background:rgba(255,255,255,.12);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}#imx .ex i.on{background:#44E0E2;box-shadow:0 0 8px #44E0E2}#imx .ex b{position:absolute;inset:34%;display:grid;place-items:center;border:1px dashed rgba(68,224,226,.3);border-radius:50%;font:700 10px/1 var(--font-mono);letter-spacing:.14em;color:var(--fg-3)}
+#imx .r{flex-direction:row;align-items:center;gap:32px;flex-wrap:wrap}#imx .r .lft{display:flex;flex-direction:column;gap:14px;min-width:220px}
+#imx .stars{position:relative;display:flex;gap:10px;margin-left:auto}#imx .stars .row{display:flex;gap:10px}#imx .stars .fg{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;width:0}
+#imx .stars svg{width:clamp(36px,3.6vw,52px);height:clamp(36px,3.6vw,52px);flex:none}#imx .stars .bg svg{color:rgba(255,255,255,.12)}#imx .stars .fg svg{color:#44E0E2;filter:drop-shadow(0 0 10px rgba(68,224,226,.5))}
+#imx .bgw{position:absolute;right:-1vw;bottom:-3vw;font:800 clamp(140px,18vw,300px)/.8 var(--font-sans);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.05);pointer-events:none;white-space:nowrap}
+@media(max-width:960px){#imx .bn{grid-template-columns:1fr 1fr}#imx .c.f{grid-row:auto;grid-column:1/3}#imx .c.r{grid-column:1/3}}
+@media(max-width:560px){#imx .in{padding:72px 20px 64px;gap:28px}#imx .tp .cta{width:100%;justify-content:center}#imx .bn{grid-template-columns:minmax(0,1fr)}#imx .c.f,#imx .c.r{grid-column:auto}#imx .c{padding:24px}#imx .wave{height:80px}#imx .stars{margin-left:0}#imx .bgw{display:none}}`;
+  const STAR = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>';
   const digits = v => [...v].map(ch => /\d/.test(ch) ? `<span class="dg" data-t="${ch}"><span>${Array.from({
     length: 20
   }, (_, k) => `<i>${k % 10}</i>`).join('')}</span></span>` : `<span>${ch}</span>`).join('');
   function build(el) {
-    el.innerHTML = `<div class="in"><div class="tp"><div><span class="eb">Our impact</span><h2><span class="m"><span>Numbers that</span></span><span class="m"><span><em>keep growing.</em></span></span></h2></div><a class="cta" href="work-with-us.html">Work with us <span>↗</span></a></div>
-<div class="gd">${S.map(([v, sf, l, ic, p], i) => `<div class="c"><i class="tl"></i><i class="gl"></i><div class="hd"><span class="ic"><i data-lucide="${ic}"></i></span><span class="no">0${i + 1}</span></div><div class="nb">${digits(v)}<span class="sf">${sf}</span></div><p class="lb">${l}</p><div class="pr"><div class="bar" data-p="${p}"><b></b><i></i></div><div class="pv"><span>Progress</span><b>${Math.round(p * 100)}%</b></div></div></div>`).join('')}</div></div>`;
+    const BARS = 48,
+      EX = 40;
+    const exDots = Array.from({
+      length: EX
+    }, (_, i) => {
+      const a = i / EX * Math.PI * 2 - Math.PI / 2,
+        r = i % 2 ? 44 : 48;
+      return `<i style="left:${50 + r * Math.cos(a)}%;top:${50 + r * Math.sin(a)}%"></i>`;
+    }).join('');
+    el.innerHTML = `<span class="bgw" aria-hidden="true">Impact</span><div class="in"><div class="tp"><div><span class="eb">Our impact</span><h2><span class="m"><span>Numbers that</span></span><span class="m"><span><em>keep growing.</em></span></span></h2></div><a class="cta" href="work-with-us.html">Work with us <span>↗</span></a></div>
+<div class="bn">
+<article class="c f"><i class="gl"></i><div class="hd"><span class="ic"><i data-lucide="users"></i></span><span class="no">Since Jan 2021</span></div><div class="nb">${digits('30,000')}<span class="sf">+</span></div><p class="lb">Lives touched through workshops, trainings and programmes.</p><div class="vz"><div class="wave">${'<i></i>'.repeat(BARS)}</div><div class="wm"><span class="no">2021</span><span class="no">Today</span></div></div></article>
+<article class="c"><i class="gl"></i><div class="hd"><span class="ic"><i data-lucide="building-2"></i></span><span class="no">02</span></div><div class="nb">${digits('160')}<span class="sf">+</span></div><p class="lb">Institutions &amp; organizations served</p><div class="vz"><div class="sq">${'<i></i>'.repeat(160)}</div></div></article>
+<article class="c"><i class="gl"></i><div class="hd"><span class="ic"><i data-lucide="briefcase"></i></span><span class="no">03</span></div><div class="nb">${digits('40')}<span class="sf">+</span></div><p class="lb">Industry experts associated</p><div class="vz"><div class="ex"><div class="exr">${exDots}</div><b>40+</b></div></div></article>
+<article class="c r"><i class="gl"></i><div class="lft"><div class="hd"><span class="ic"><i data-lucide="star"></i></span><span class="no">04 · Client rating</span></div><div class="nb">${digits('4.6')}<span class="sf">/5</span></div><p class="lb">Average client satisfaction rating</p></div><div class="stars" aria-label="4.6 out of 5"><div class="row bg">${STAR.repeat(5)}</div><div class="row fg">${STAR.repeat(5)}</div></div></article>
+</div></div>`;
     window.lucide && lucide.createIcons();
-    const RM = matchMedia('(prefers-reduced-motion: reduce)').matches,
-      $$ = q => [...el.querySelectorAll(q)];
+    const $ = q => el.querySelector(q),
+      $$ = q => [...el.querySelectorAll(q)],
+      RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const bars = $$('.wave i'),
+      H = bars.map((_, i) => {
+        const t = i / (bars.length - 1);
+        return .12 + .88 * Math.pow(t, 1.6) + Math.sin(i * 1.7) * .04;
+      });
+    const sq = $$('.sq i'),
+      exd = $$('.ex i'),
+      fg = $('.stars .fg');
     const setD = (d, instant) => {
       const t = +d.dataset.t,
         col = d.firstChild,
@@ -24079,39 +25531,26 @@ try { (() => {
         ease: 'expo.out'
       });
     };
-    const bars = $$('.bar');
-    const setBar = (b, instant) => {
-      const p = +b.dataset.p;
-      gsap[instant ? 'set' : 'to']($('b', b), {
-        scaleX: p,
-        duration: 1.8,
-        ease: 'expo.inOut'
-      });
-      gsap[instant ? 'set' : 'to']($('i', b), {
-        left: p * 100 + '%',
-        duration: 1.8,
-        ease: 'expo.inOut'
-      });
+    const final = () => {
+      $$('.dg').forEach(d => setD(d, 1));
+      bars.forEach((b, i) => gsap.set(b, {
+        scaleY: H[i]
+      }));
+      sq.forEach(s => s.classList.add('on'));
+      exd.forEach(s => s.classList.add('on'));
+      fg.style.width = '92%';
     };
-    function $(q, r) {
-      return r.querySelector(q);
-    }
-    if (!window.gsap || RM) {
-      if (window.gsap) {
-        $$('.dg').forEach(d => setD(d, 1));
-        bars.forEach(b => setBar(b, 1));
-      }
+    if (!window.gsap) return;
+    if (RM) {
+      final();
       return;
     }
-    gsap.set($$('.bar b'), {
-      scaleX: 0
-    });
-    gsap.set($$('.bar i'), {
-      left: '0%'
+    gsap.set(bars, {
+      scaleY: 0
     });
     const st = window.ScrollTrigger ? {
       trigger: el,
-      start: 'top 75%',
+      start: 'top 72%',
       once: true
     } : undefined;
     const tl = gsap.timeline({
@@ -24130,32 +25569,55 @@ try { (() => {
     }, .1).from($$('.c'), {
       opacity: 0,
       y: 60,
-      rotationX: -25,
+      rotationX: -20,
       transformOrigin: '50% 0',
       duration: 1.1,
       stagger: .1,
       ease: 'expo.out'
-    }, .3).from($$('.tl'), {
-      scaleX: 0,
-      duration: 1.2,
-      stagger: .1,
-      ease: 'expo.inOut'
-    }, .5).from($$('.ic'), {
+    }, .25).from($$('.ic'), {
       scale: 0,
       rotation: -90,
       duration: .7,
-      stagger: .1,
+      stagger: .08,
       ease: 'back.out(2)'
-    }, .7).from($$('.sf,.lb,.pv'), {
+    }, .6).from($$('.sf,.lb,.no'), {
       opacity: 0,
       y: 10,
       duration: .6,
-      stagger: .04
-    }, .9).add(() => {
-      $$('.dg').forEach(d => setD(d));
-      bars.forEach((b, i) => gsap.delayedCall(i * .1, () => setBar(b)));
-    }, .7);
+      stagger: .03
+    }, .8).add(() => $$('.dg').forEach(d => setD(d)), .6).to(bars, {
+      scaleY: i => H[i],
+      duration: 1.4,
+      stagger: .018,
+      ease: 'expo.out'
+    }, .8).add(() => {
+      const order = sq.map((_, i) => i).sort((a, b) => a % 20 + Math.floor(a / 20) - (b % 20 + Math.floor(b / 20)));
+      order.forEach((k, j) => gsap.delayedCall(.9 + j * .006, () => sq[k].classList.add('on')));
+    }, .6).add(() => exd.forEach((d, i) => gsap.delayedCall(i * .035, () => d.classList.add('on'))), 1).to(fg, {
+      width: '92%',
+      duration: 1.8,
+      ease: 'expo.inOut'
+    }, 1);
+    if (window.ScrollTrigger) gsap.to($('.bgw'), {
+      xPercent: -12,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: el,
+        start: 'top bottom',
+        end: 'bottom top',
+        scrub: 1
+      }
+    });
+    gsap.to($('.exr'), {
+      rotation: 360,
+      duration: 80,
+      ease: 'none',
+      repeat: -1
+    });
     $$('.c').forEach(c => {
+      gsap.set(c, {
+        transformPerspective: 1200
+      });
       const rx = gsap.quickTo(c, 'rotationX', {
           duration: .7,
           ease: 'power3'
@@ -24168,8 +25630,8 @@ try { (() => {
         const r = c.getBoundingClientRect(),
           x = (e.clientX - r.left) / r.width,
           y = (e.clientY - r.top) / r.height;
-        rx((.5 - y) * 8);
-        ry((x - .5) * 10);
+        rx((.5 - y) * 5);
+        ry((x - .5) * 7);
         c.style.setProperty('--gx', x * 100 + '%');
         c.style.setProperty('--gy', y * 100 + '%');
       });
@@ -24178,6 +25640,14 @@ try { (() => {
         ry(0);
       });
     });
+    $('.f').addEventListener('pointerenter', () => gsap.to(bars, {
+      scaleY: i => Math.min(1, H[i] * 1.12),
+      duration: .5,
+      stagger: .006,
+      ease: 'power3.out',
+      yoyo: true,
+      repeat: 1
+    }));
     addEventListener('resize', () => $$('.dg').forEach(d => setD(d, 1)));
   }
   function ImpactFx() {
@@ -24192,6 +25662,10 @@ try { (() => {
         s.id = 'imx-css';
         s.textContent = CSS;
         document.head.appendChild(s);
+        const f = document.createElement('link');
+        f.rel = 'stylesheet';
+        f.href = 'https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,600;1,400;1,500&family=Manrope:wght@800&display=swap';
+        document.head.appendChild(f);
       }
       build(el);
       setTimeout(() => window.ScrollTrigger && ScrollTrigger.refresh(), 200);
@@ -24208,7 +25682,7 @@ try { (() => {
 
 // ui_kits/website/ImpactReel.js
 try { (() => {
-/* N'kisi — About · Our impact (horizontal reel). Mounted by window.ImpactReel. */
+/* N'kisi - About · Our impact (horizontal reel). Mounted by window.ImpactReel. */
 (() => {
   const CSS = ".nkir{position:relative;height:100vh;overflow:hidden;background:var(--ink-950,#061012);border-bottom:1px solid rgba(255,255,255,.06);color:var(--fg-1);font-family:var(--font-sans)}\n.nkir .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n.nkir .h2{margin:0;font:var(--text-display);font-size:clamp(32px,4vw,50px);line-height:1.04;color:var(--fg-1);text-wrap:balance}\n.nkir .mono{font:700 12px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n.nkir .disp{font-family:var(--font-display,serif);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}\n.nkir .glow{position:absolute;width:60vw;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(68,224,226,.08),transparent 70%);pointer-events:none}\n.nkir .gg-bgw{position:absolute;top:50%;left:0;transform:translateY(-50%);white-space:nowrap;font-family:var(--font-display,serif);font-weight:700;font-size:38vh;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.08);pointer-events:none}\n.nkir .gg-tr{position:absolute;top:0;left:0;height:100%;display:flex;align-items:center;gap:3.4vw;padding:6vh 12vw 0 8vw;box-sizing:border-box;will-change:transform}\n.nkir .gg-intro{flex:none;width:min(40vw,560px);display:flex;flex-direction:column;gap:22px}\n.nkir .gg-intro .h2{font-size:clamp(44px,6vw,92px);text-transform:uppercase;letter-spacing:-.01em}\n.nkir .gg-intro p{margin:0;color:var(--fg-2);font-size:17px;line-height:1.55;max-width:440px;text-wrap:pretty}\n.nkir .gg-cta{align-self:flex-start;text-decoration:none;font:600 15px/1 var(--font-sans);padding:16px 22px;background:#44E0E2;color:#04191A!important;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}\n.nkir .gg-cta:hover{background:#7FF0F1}\n.nkir .gg-p{position:relative;width:min(80vw,1180px);height:66vh;flex:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);background:#081315;border:1px solid var(--border-1);clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,28px 100%,0 calc(100% - 28px));overflow:hidden}\n.nkir .gg-ghost{position:absolute;left:46%;top:-4vh;font-family:var(--font-display,serif);font-weight:700;font-size:30vh;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.05);pointer-events:none;z-index:0}\n.nkir .gg-lft{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:space-between;gap:2vh;padding:clamp(22px,3vw,44px);min-width:0}\n.nkir .gg-nw{overflow:hidden;padding-bottom:.04em}\n.nkir .gg-n{font-size:min(8.6vw,19vh);display:flex;align-items:baseline;white-space:nowrap;transform-origin:left bottom}\n.nkir .gg-n em{font-style:normal;color:var(--fg-accent);font-size:.42em;margin-left:.06em}\n.nkir .gg-lw{overflow:hidden}\n.nkir .gg-l{display:block;font:var(--text-display);font-size:clamp(20px,2vw,30px);line-height:1.15;color:var(--fg-1);text-transform:uppercase;text-wrap:balance}\n.nkir .gg-pf{display:flex;flex-direction:column;border-top:1px solid var(--border-1)}\n.nkir .gg-pf div{display:grid;grid-template-columns:12px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--border-1);color:var(--fg-2);font-size:14px;line-height:1.4}\n.nkir .gg-pf div:before{content:\"\";width:6px;height:6px;background:#44E0E2;transform:rotate(45deg) translateY(-2px)}\n.nkir .gg-pf b{color:var(--fg-1);font-weight:600}\n.nkir .gg-tk{height:3px;background:rgba(255,255,255,.08)}\n.nkir .gg-tk i{display:block;height:100%;background:#44E0E2;transform:scaleX(0);transform-origin:left}\n.nkir .gg-stars{position:relative;font-size:26px;letter-spacing:6px;line-height:1;color:rgba(255,255,255,.12);align-self:flex-start}\n.nkir .gg-stars span{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:#44E0E2;width:0}\n.nkir .gg-img{position:relative;overflow:hidden;clip-path:inset(0 0 0 100%)}\n.nkir .gg-img img{position:absolute;inset:0;width:118%;height:100%;object-fit:cover}\n.nkir .gg-img:after{content:\"\";position:absolute;inset:0;background:linear-gradient(90deg,#081315 0%,rgba(8,19,21,.2) 30%,rgba(8,19,21,0) 60%),linear-gradient(0deg,rgba(4,25,26,.85),rgba(4,25,26,0) 45%)}\n.nkir .gg-cap{position:absolute;left:24px;right:24px;bottom:22px;z-index:1;display:flex;flex-direction:column;gap:8px}\n.nkir .gg-cap b{font:600 16px/1.3 var(--font-sans);color:var(--fg-1)}\n.nkir .gg-end{flex:none;width:min(44vw,600px);display:flex;flex-direction:column;gap:22px}\n.nkir .gg-hud{position:absolute;left:8vw;right:8vw;top:9vh;display:flex;justify-content:space-between;align-items:center;gap:24px;z-index:2}\n.nkir .gg-pg{flex:1;max-width:360px;height:2px;background:rgba(255,255,255,.1)}\n.nkir .gg-pg i{display:block;height:100%;background:#44E0E2;transform:scaleX(0);transform-origin:left}\n.nkir .gg-dots{position:absolute;left:8vw;bottom:5vh;display:flex;gap:10px;z-index:2}\n.nkir .gg-dots i{width:28px;height:3px;background:rgba(255,255,255,.14);transition:background .3s,width .3s}\n.nkir .gg-dots i.on{background:#44E0E2;width:56px}\n.nkir .gg-n .col{display:inline-block;height:1em;overflow:hidden;line-height:1}\n.nkir .gg-n .strip{display:flex;flex-direction:column}\n.nkir .gg-n .strip span{height:1em;display:block}\n.nkir .gg-ch{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}\n.nkir .gg-ch span{display:inline-block}\n.nkir .gg-p:before{content:\"\";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(360px circle at var(--mx,-999px) var(--my,-999px),rgba(68,224,226,.12),transparent 70%)}\n.nkir .gg-pf div{position:relative}\n.nkir .gg-grain{position:absolute;inset:-50%;z-index:3;pointer-events:none;opacity:.06;background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E\")}\n.nkir .gg-al{position:relative;height:1.2em;overflow:hidden;min-width:260px;text-align:right;font:600 14px/1.2 var(--font-sans);color:var(--fg-2)}\n.nkir .gg-al span{position:absolute;right:0;top:0;white-space:nowrap}\n.nkir .gg-hr{display:flex;align-items:center;gap:18px}\n.nkir .gg-fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}\n.nkir .gg-rail{position:absolute;left:0;right:0;top:15vh;height:1px;background:rgba(255,255,255,.08);pointer-events:none}\n.nkir .gg-rail>i{position:absolute;left:0;top:0;height:1px;width:100%;background:linear-gradient(90deg,rgba(68,224,226,0),#44E0E2);transform:scaleX(0);transform-origin:left}\n.nkir .gg-node{position:absolute;top:-6px;width:13px;height:13px;margin-left:-6px;transform:rotate(45deg);background:#081315;border:1px solid rgba(255,255,255,.25);transition:background .4s,border-color .4s,box-shadow .4s}\n.nkir .gg-node.on{background:#44E0E2;border-color:#44E0E2;box-shadow:0 0 0 6px rgba(68,224,226,.15),0 0 24px rgba(68,224,226,.6)}\n.nkir .gg-p{transition:border-color .5s,box-shadow .5s}\n.nkir .gg-p.on{border-color:rgba(68,224,226,.45)!important;box-shadow:inset 0 0 80px rgba(68,224,226,.06)}\n.nkir .gg-sh{position:absolute;top:-20%;bottom:-20%;left:0;width:35%;z-index:1;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);transform:translateX(-150%) skewX(-12deg)}\n.nkir .gg-ring{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border:1px solid rgba(68,224,226,.7);border-radius:50%;z-index:5;pointer-events:none;display:flex;align-items:center;justify-content:center;font:700 9px/1 var(--font-mono);letter-spacing:.14em;color:#04191A;opacity:0}\n.nkir .gg-wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}\n.nkir .gg-wd span{display:inline-block}\n.nkir .gg-bgf{position:absolute;top:50%;left:0;transform:translateY(-50%);white-space:nowrap;font-family:var(--font-display,serif);font-weight:700;font-size:38vh;line-height:1;color:rgba(68,224,226,.07);pointer-events:none;clip-path:inset(0 100% 0 0)}\n.nkir .gg-dots i{cursor:pointer;pointer-events:auto;padding:8px 0;background-clip:content-box}\n.nkir .gg-dots i:hover{background-color:rgba(68,224,226,.6)}\n.nkir .gg-img{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}\n.nkir .gg-nw{cursor:pointer}\n.nkir .gg-key{position:absolute;right:8vw;bottom:5vh;z-index:2;display:flex;gap:8px;align-items:center}\n.nkir .gg-key button{all:unset;cursor:pointer;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border-2);color:var(--fg-1);font:600 16px var(--font-sans);transition:border-color .3s,color .3s,background .3s}\n.nkir .gg-key button:hover{border-color:#44E0E2;color:#04191A;background:#44E0E2}\n\n@property --ga{syntax:'<angle>';inherits:false;initial-value:0deg}\n\n@keyframes ggSpin{to{--ga:360deg}}\n\n@keyframes ggTw{0%,100%{opacity:1;filter:none}50%{opacity:.55;filter:drop-shadow(0 0 8px #44E0E2)}}\n.nkir .gg-bd{position:absolute;inset:0;z-index:2;pointer-events:none;padding:1px;background:conic-gradient(from var(--ga),transparent 0 70%,#44E0E2 85%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .6s}\n.nkir .gg-p.on .gg-bd{opacity:1;animation:ggSpin 4s linear infinite}\n.nkir .gg-rip{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border:1px solid #44E0E2;border-radius:50%;pointer-events:none;z-index:4}\n.nkir .gg-pf div{transition:padding-left .35s cubic-bezier(.2,.8,.2,1),color .3s,background .3s}\n.nkir .gg-pf div:hover{padding-left:10px;color:var(--fg-1);background:linear-gradient(90deg,rgba(68,224,226,.08),transparent)}\n.nkir .gg-pf div:before{transition:transform .4s}\n.nkir .gg-pf div:hover:before{transform:rotate(225deg) scale(1.4)}\n.nkir .gg-p.on .gg-stars span{animation:ggTw 1.8s ease-in-out infinite}\nhtml.lenis,html.lenis body{height:auto}\n.nkir .lenis.lenis-smooth{scroll-behavior:auto!important}\n.nkir .gg-p{will-change:transform,opacity}\n@media (max-width:820px){.nkir .gg-key{display:none}\n.nkir .gg-ring{display:none}\n.nkir .gg-al{display:none}\n.nkir .gg-p{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) 22vh;width:86vw;height:72vh}\n.nkir .gg-n{font-size:16vw}\n.nkir .gg-intro,.nkir .gg-end{width:80vw}\n.nkir .gg-pf div:nth-child(n+3){display:none}\n}\n\n";
   function mount(el) {
@@ -24271,7 +25745,7 @@ try { (() => {
     }];
     el.innerHTML = `<div class="glow" style="left:10%;top:-30%"></div><canvas class="gg-fx"></canvas><div class="gg-bgw">OUR IMPACT · OUR IMPACT · OUR IMPACT</div><div class="gg-bgf">OUR IMPACT · OUR IMPACT · OUR IMPACT</div><div class="gg-grain"></div><div class="gg-tr"><div class="gg-intro"><span class="eb">Since Jan 21</span><h2 class="h2">${[...'Our impact'].map(c => c === ' ' ? ' ' : `<span class="gg-ch"><span>${c}</span></span>`).join('')}</h2><p>We empower organizations, leaders, professionals, and institutions through strategic consulting, behavioral transformation, leadership development, and performance-driven learning solutions.</p><a class="gg-cta" href="contact.html">Work with us →</a></div>${S.map(([v, sfx, l, d, f], i) => {
       const g = G[i];
-      return `<div class="gg-p"><i class="gg-bd"></i><span class="gg-ghost">0${i + 1}</span><div class="gg-lft"><span class="mono">0${i + 1} / 04</span><div style="display:flex;flex-direction:column;gap:14px"><div class="gg-nw"><div class="gg-n disp">${odo(v, d)}<em>${sfx}</em></div></div><div class="gg-lw"><span class="gg-l">${l}</span></div></div><div style="display:flex;flex-direction:column;gap:16px">${g.stars ? '<div class="gg-stars">★★★★★<span>★★★★★</span></div>' : '<div class="gg-tk"><i></i></div>'}<div class="gg-pf">${g.pf.map(([a, b]) => `<div><span><b>${a}</b> — ${b}</span></div>`).join('')}</div></div></div><div class="gg-img"><i class="gg-sh"></i><img src="${g.img}" alt="" loading="eager"><div class="gg-cap"><span class="mono" style="color:#44E0E2">Proof</span><b>${g.cap}</b></div></div></div>`;
+      return `<div class="gg-p"><i class="gg-bd"></i><span class="gg-ghost">0${i + 1}</span><div class="gg-lft"><span class="mono">0${i + 1} / 04</span><div style="display:flex;flex-direction:column;gap:14px"><div class="gg-nw"><div class="gg-n disp">${odo(v, d)}<em>${sfx}</em></div></div><div class="gg-lw"><span class="gg-l">${l}</span></div></div><div style="display:flex;flex-direction:column;gap:16px">${g.stars ? '<div class="gg-stars">★★★★★<span>★★★★★</span></div>' : '<div class="gg-tk"><i></i></div>'}<div class="gg-pf">${g.pf.map(([a, b]) => `<div><span><b>${a}</b> - ${b}</span></div>`).join('')}</div></div></div><div class="gg-img"><i class="gg-sh"></i><img src="${g.img}" alt="" loading="eager"><div class="gg-cap"><span class="mono" style="color:#44E0E2">Proof</span><b>${g.cap}</b></div></div></div>`;
     }).join('')}<div class="gg-end"><span class="eb">Our services</span><h2 class="h2">${'Bringing the best version of the organization &amp; individuals'.split(' ').map(w => `<span class="gg-wd"><span>${w}</span></span>`).join(' ')}</h2><a class="gg-cta" href="contact.html">Work with us →</a></div></div><div class="gg-dots">${S.map(() => '<i></i>').join('')}</div><div class="gg-ring"></div><div class="gg-key"><span class="mono" style="margin-right:8px">← → keys</span><button class="gg-pv" aria-label="Previous">←</button><button class="gg-nx" aria-label="Next">→</button></div>`;
     const tr = $('.gg-tr', el),
       bg = $('.gg-bgw', el),
@@ -24760,16 +26234,16 @@ try { (() => {
 
 // ui_kits/website/LetsTalkBrief.js
 try { (() => {
-/* N'kisi — Let's Talk page (A · Brief builder). Needs gsap + ScrollTrigger + lucide. */
+/* N'kisi - Let's Talk page (A · Brief builder). Needs gsap + ScrollTrigger + lucide. */
 (() => {
-  const CSS = "#ta{position:relative;overflow:hidden;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#ta .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:72px var(--gutter) 88px;box-sizing:border-box}\n#ta .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#ta .mono{font:700 11px/1.2 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n#ta .h1{margin:0;font-family:var(--font-sans);font-weight:800;font-size:clamp(48px,6vw,96px);line-height:1;letter-spacing:-.045em;color:var(--fg-1)}\n#ta .m{display:block;overflow:hidden;padding-bottom:.2em;margin-bottom:-.18em}#ta .m>span{display:block}\n#ta .w2{font:italic 400 1.04em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:var(--fg-2)}#ta .acc{position:relative;display:inline-block;font-family:'Zilla Slab',Georgia,serif;font-weight:600;letter-spacing:-.02em;color:#44E0E2;padding-bottom:.08em}\n#ta .ul{position:absolute;left:0;right:.1em;bottom:0;height:.055em;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 16px rgba(68,224,226,.5)}\n#ta .lead{margin:0;color:var(--fg-2);font-size:17px;line-height:1.6;max-width:460px;text-wrap:pretty}\n#ta .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;border:0;cursor:pointer;transition:background .25s,border-color .25s,color .25s}#ta .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#ta .btn.p:hover{background:#7FF0F1}#ta .btn.s{background:none;border:1px solid var(--border-2);color:var(--fg-1)}#ta .btn.s:hover{border-color:#44E0E2;color:#44E0E2}#ta .btn .ar{display:inline-block;transition:transform .3s}#ta .btn:hover .ar{transform:translateX(4px)}#ta .btn:focus-visible,#ta button:focus-visible{outline:2px solid #44E0E2;outline-offset:2px}\n#ta .soc{display:flex;gap:8px}#ta .soc a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border-2);color:var(--fg-2);transition:border-color .25s,color .25s,background .25s}#ta .soc a:hover{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#ta .soc svg{width:18px;height:18px}\n#ta .f{position:relative}#ta .f input,#ta .f textarea{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid var(--border-2);padding:24px 0 10px;color:var(--fg-1);font:500 17px/1.4 var(--font-sans);outline:none;resize:none}\n#ta .f label{position:absolute;left:0;top:24px;color:var(--fg-3);font:500 17px/1.4 var(--font-sans);pointer-events:none;transform-origin:0 0;transition:transform .35s cubic-bezier(.2,.8,.2,1),color .3s}\n#ta .f input:focus+label,#ta .f input:not(:placeholder-shown)+label,#ta .f textarea:focus+label,#ta .f textarea:not(:placeholder-shown)+label{transform:translateY(-22px) scale(.72);color:#44E0E2}\n#ta .f .bar{position:absolute;left:0;right:0;bottom:0;height:1px;background:#44E0E2;transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}#ta .f:focus-within .bar{transform:scaleX(1)}\n#ta .g2{display:grid;grid-template-columns:1fr 1fr;gap:24px}\n#ta .chips{display:flex;flex-wrap:wrap;gap:8px}#ta .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;background:none;border:1px solid var(--border-2);color:var(--fg-2);font:500 14px/1.2 var(--font-sans);cursor:pointer;transition:border-color .25s,color .25s,background .25s}#ta .chip:hover{border-color:var(--fg-3);color:var(--fg-1)}#ta .chip.on{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#ta .chip svg{width:16px;height:16px}\n#ta .seg{position:relative;display:inline-flex;padding:4px;border:1px solid var(--border-2)}#ta .seg .pl{position:absolute;left:4px;top:4px;bottom:4px;width:0;background:#44E0E2}#ta .seg button{position:relative;z-index:1;background:none;border:0;padding:8px 16px;color:var(--fg-2);font:600 13px/1 var(--font-sans);cursor:pointer;transition:color .3s}#ta .seg button.on{color:#04191A}\n#ta .err{color:#FF8A80;min-height:1em}#ta [hidden]{display:none!important}#ta .ok{display:flex;flex-direction:column;gap:10px;padding:24px 0}#ta .ok b{font:600 40px/1.05 'Zilla Slab',Georgia,serif;color:#44E0E2}#ta .ok p{margin:0;color:var(--fg-2)}\n#ta iframe{width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg) contrast(.9)}\n.ghost{position:fixed;z-index:6000;pointer-events:none;padding:8px 12px;background:#44E0E2;color:#04191A;font:600 14px/1.2 var(--font-sans);white-space:nowrap;box-shadow:0 10px 30px rgba(68,224,226,.35)}\n#ta .h2{margin:0;font-family:var(--font-sans);font-weight:800;font-size:clamp(36px,3.6vw,56px);line-height:1;letter-spacing:-.04em;color:var(--fg-1)}\n#ta .lb{display:block;margin-bottom:10px}#ta .tel{color:var(--fg-3);text-decoration:none}#ta .tel:hover{color:#44E0E2}\n#ta .f select{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid var(--border-2);padding:24px 0 10px;color:var(--fg-1);font:500 17px/1.4 var(--font-sans);outline:none;appearance:none;cursor:pointer}#ta .f select option{background:#0A1517}\n#ta .f select:focus+label,#ta .f select.has+label{transform:translateY(-22px) scale(.72);color:#44E0E2}\n#ta .ic{width:44px;height:44px;flex:none;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#ta .ic svg{width:20px;height:20px}\n#ta .hd{display:flex;flex-direction:column;gap:20px;margin-bottom:64px;max-width:760px}\n#ta .gd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:start}\n#ta .sh{display:flex;justify-content:space-between;padding-bottom:14px}#ta .svl{display:flex;flex-direction:column;border-bottom:1px solid var(--border-1)}\n#ta .row{position:relative;display:grid;grid-template-columns:36px 44px minmax(0,1fr) auto 28px;gap:18px;align-items:center;padding:20px 0;background:none;border:0;text-align:left;cursor:pointer;color:var(--fg-1)}#ta .row .hl{position:absolute;left:0;right:0;top:0;height:1px;background:var(--border-1);transform-origin:0 50%}\n#ta .row .tt{display:flex;flex-direction:column;gap:6px;min-width:0}#ta .row b{font:600 clamp(19px,1.7vw,24px)/1.2 'Zilla Slab',Georgia,serif;transition:color .3s,transform .5s cubic-bezier(.2,.8,.2,1)}#ta .row .d{font-size:14px;line-height:1.5;color:var(--fg-3);max-height:0;opacity:0;overflow:hidden;transition:max-height .5s cubic-bezier(.2,.8,.2,1),opacity .4s}\n#ta .row:hover .d,#ta .row.on .d{max-height:60px;opacity:1}#ta .row:hover b{transform:translateX(6px)}#ta .row.on b{color:#44E0E2}#ta .row .k{color:var(--fg-3)}\n#ta .ck{width:24px;height:24px;display:grid;place-items:center;border:1px solid var(--border-2);color:transparent;transition:background .3s,border-color .3s,color .3s}#ta .ck svg{width:14px;height:14px}#ta .row.on .ck{background:#44E0E2;border-color:#44E0E2;color:#04191A}\n#ta .br{position:sticky;top:24px;display:flex;flex-direction:column;gap:22px;padding:32px;background:linear-gradient(160deg,#102225,#0A1517);border:1px solid var(--border-1);box-shadow:0 40px 90px rgba(0,0,0,.45)}#ta .bt{display:flex;justify-content:space-between}#ta .cnt{display:inline-block;color:#44E0E2}\n#ta .pk{min-height:52px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;padding:12px;border:1px dashed var(--border-2)}#ta .em{color:var(--fg-3);font-size:14px;align-self:center}\n#ta .pc{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;background:rgba(68,224,226,.1);border:1px solid #44E0E2;color:#44E0E2;font:600 13px/1.2 var(--font-sans);cursor:pointer}#ta .pc i{font-style:normal;opacity:.7}#ta .pc:hover i{opacity:1}\n#ta .sb{display:flex;justify-content:space-between;align-items:center;gap:16px}#ta .ol,#ta .szl{display:inline-block}\n#ta .rule{position:relative;display:flex;justify-content:space-between;gap:24px;padding:16px 0;margin-bottom:56px}#ta .rule .ln{position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--border-1);transform-origin:0 50%}\n#ta .row:before{content:\"\";position:absolute;left:-16px;right:-16px;top:0;bottom:0;background:rgba(68,224,226,.05);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.8,.2,1);pointer-events:none}#ta .row:hover:before{transform:scaleX(1)}#ta .row>*{position:relative}\n#ta .row:after{content:\"\";position:absolute;left:0;top:-1px;height:1px;width:100%;background:#44E0E2;transform:scaleX(0);transform-origin:0 50%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}#ta .row.on:after{transform:scaleX(1)}#ta .row.on .n{color:#44E0E2}\n#ta .meta{display:flex;justify-content:space-between}#ta .prog{display:flex;align-items:center;gap:10px}#ta .prog i{position:relative;width:96px;height:2px;background:rgba(255,255,255,.12);overflow:hidden}#ta .prog b{position:absolute;inset:0;background:#44E0E2;transform-origin:0 50%;transform:scaleX(0)}#ta .prog i.full b{box-shadow:0 0 10px #44E0E2}\n#ta .br{top:88px}#ta .ok b{font:600 40px/1.05 'Zilla Slab',Georgia,serif;color:#44E0E2}\n@media(max-width:900px){#ta .gd,#ta .br,#ta .row{grid-template-columns:28px minmax(0,1fr) 24px}#ta .row .ic,#ta .row .k{display:none}#ta .g2{grid-template-columns:minmax(0,1fr)}}\n#ta .wrap{padding-top:40px}";
+  const CSS = "#ta{position:relative;overflow:hidden;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#ta .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:72px var(--gutter) 88px;box-sizing:border-box}\n#ta .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#ta .mono{font:700 11px/1.2 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n#ta .h1{margin:0;font-family:var(--font-sans);font-weight:800;font-size:clamp(48px,6vw,96px);line-height:1;letter-spacing:-.045em;color:var(--fg-1)}\n#ta .m{display:block;overflow:hidden;padding-bottom:.2em;margin-bottom:-.18em}#ta .m>span{display:block}\n#ta .w2{font:italic 400 1.04em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:var(--fg-2)}#ta .acc{position:relative;display:inline-block;font-family:'Zilla Slab',Georgia,serif;font-weight:600;letter-spacing:-.02em;color:#44E0E2;padding-bottom:.08em}\n#ta .ul{position:absolute;left:0;right:.1em;bottom:0;height:.055em;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 16px rgba(68,224,226,.5)}\n#ta .lead{margin:0;color:var(--fg-2);font-size:17px;line-height:1.6;max-width:460px;text-wrap:pretty}\n#ta .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;border:0;cursor:pointer;transition:background .25s,border-color .25s,color .25s}#ta .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#ta .btn.p:hover{background:#7FF0F1}#ta .btn.s{background:none;border:1px solid var(--border-2);color:var(--fg-1)}#ta .btn.s:hover{border-color:#44E0E2;color:#44E0E2}#ta .btn .ar{display:inline-block;transition:transform .3s}#ta .btn:hover .ar{transform:translateX(4px)}#ta .btn:focus-visible,#ta button:focus-visible{outline:2px solid #44E0E2;outline-offset:2px}\n#ta .soc{display:flex;gap:8px}#ta .soc a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border-2);color:var(--fg-2);transition:border-color .25s,color .25s,background .25s}#ta .soc a:hover{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#ta .soc svg{width:18px;height:18px}\n#ta .f{position:relative}#ta .f input,#ta .f textarea{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid var(--border-2);padding:24px 0 10px;color:var(--fg-1);font:500 17px/1.4 var(--font-sans);outline:none;resize:none}\n#ta .f label{position:absolute;left:0;top:24px;color:var(--fg-3);font:500 17px/1.4 var(--font-sans);pointer-events:none;transform-origin:0 0;transition:transform .35s cubic-bezier(.2,.8,.2,1),color .3s}\n#ta .f input:focus+label,#ta .f input:not(:placeholder-shown)+label,#ta .f textarea:focus+label,#ta .f textarea:not(:placeholder-shown)+label{transform:translateY(-22px) scale(.72);color:#44E0E2}\n#ta .f .bar{position:absolute;left:0;right:0;bottom:0;height:1px;background:#44E0E2;transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}#ta .f:focus-within .bar{transform:scaleX(1)}\n#ta .g2{display:grid;grid-template-columns:1fr 1fr;gap:24px}\n#ta .chips{display:flex;flex-wrap:wrap;gap:8px}#ta .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;background:none;border:1px solid var(--border-2);color:var(--fg-2);font:500 14px/1.2 var(--font-sans);cursor:pointer;transition:border-color .25s,color .25s,background .25s}#ta .chip:hover{border-color:var(--fg-3);color:var(--fg-1)}#ta .chip.on{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#ta .chip svg{width:16px;height:16px}\n#ta .seg{position:relative;display:inline-flex;padding:4px;border:1px solid var(--border-2)}#ta .seg .pl{position:absolute;left:4px;top:4px;bottom:4px;width:0;background:#44E0E2}#ta .seg button{position:relative;z-index:1;background:none;border:0;padding:8px 16px;color:var(--fg-2);font:600 13px/1 var(--font-sans);cursor:pointer;transition:color .3s}#ta .seg button.on{color:#04191A}\n#ta .err{color:#FF8A80;min-height:1em}#ta [hidden]{display:none!important}#ta .ok{display:flex;flex-direction:column;gap:10px;padding:24px 0}#ta .ok b{font:600 40px/1.05 'Zilla Slab',Georgia,serif;color:#44E0E2}#ta .ok p{margin:0;color:var(--fg-2)}\n#ta iframe{width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg) contrast(.9)}\n.ghost{position:fixed;z-index:6000;pointer-events:none;padding:8px 12px;background:#44E0E2;color:#04191A;font:600 14px/1.2 var(--font-sans);white-space:nowrap;box-shadow:0 10px 30px rgba(68,224,226,.35)}\n#ta .h2{margin:0;font-family:var(--font-sans);font-weight:800;font-size:clamp(36px,3.6vw,56px);line-height:1;letter-spacing:-.04em;color:var(--fg-1)}\n#ta .lb{display:block;margin-bottom:10px}#ta .tel{color:var(--fg-3);text-decoration:none}#ta .tel:hover{color:#44E0E2}\n#ta .f select{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid var(--border-2);padding:24px 0 10px;color:var(--fg-1);font:500 17px/1.4 var(--font-sans);outline:none;appearance:none;cursor:pointer}#ta .f select option{background:#0A1517}\n#ta .f select:focus+label,#ta .f select.has+label{transform:translateY(-22px) scale(.72);color:#44E0E2}\n#ta .ic{width:44px;height:44px;flex:none;display:grid;place-items:center;background:rgba(68,224,226,.12);color:#44E0E2;clip-path:var(--clip-chamfer-sm)}#ta .ic svg{width:20px;height:20px}\n#ta .hd{display:flex;flex-direction:column;gap:20px;margin-bottom:64px;max-width:760px}\n#ta .gd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:start}\n#ta .sh{display:flex;justify-content:space-between;padding-bottom:14px}#ta .svl{display:flex;flex-direction:column;border-bottom:1px solid var(--border-1)}\n#ta .row{position:relative;display:grid;grid-template-columns:36px 44px minmax(0,1fr) auto 28px;gap:18px;align-items:center;padding:20px 0;background:none;border:0;text-align:left;cursor:pointer;color:var(--fg-1)}#ta .row .hl{position:absolute;left:0;right:0;top:0;height:1px;background:var(--border-1);transform-origin:0 50%}\n#ta .row .tt{display:flex;flex-direction:column;gap:6px;min-width:0}#ta .row b{font:600 clamp(19px,1.7vw,24px)/1.2 'Zilla Slab',Georgia,serif;transition:color .3s,transform .5s cubic-bezier(.2,.8,.2,1)}#ta .row .d{font-size:14px;line-height:1.5;color:var(--fg-3);max-height:0;opacity:0;overflow:hidden;transition:max-height .5s cubic-bezier(.2,.8,.2,1),opacity .4s}\n#ta .row:hover .d,#ta .row.on .d{max-height:60px;opacity:1}#ta .row:hover b{transform:translateX(6px)}#ta .row.on b{color:#44E0E2}#ta .row .k{color:var(--fg-3)}\n#ta .ck{width:24px;height:24px;display:grid;place-items:center;border:1px solid var(--border-2);color:transparent;transition:background .3s,border-color .3s,color .3s}#ta .ck svg{width:14px;height:14px}#ta .row.on .ck{background:#44E0E2;border-color:#44E0E2;color:#04191A}\n#ta .br{position:sticky;top:24px;display:flex;flex-direction:column;gap:22px;padding:32px;background:linear-gradient(160deg,#102225,#0A1517);border:1px solid var(--border-1);box-shadow:0 40px 90px rgba(0,0,0,.45)}#ta .bt{display:flex;justify-content:space-between}#ta .cnt{display:inline-block;color:#44E0E2}\n#ta .pk{min-height:52px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;padding:12px;border:1px dashed var(--border-2)}#ta .em{color:var(--fg-3);font-size:14px;align-self:center}\n#ta .pc{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;background:rgba(68,224,226,.1);border:1px solid #44E0E2;color:#44E0E2;font:600 13px/1.2 var(--font-sans);cursor:pointer}#ta .pc i{font-style:normal;opacity:.7}#ta .pc:hover i{opacity:1}\n#ta .sb{display:flex;justify-content:space-between;align-items:center;gap:16px}#ta .ol,#ta .szl{display:inline-block}\n#ta .rule{position:relative;display:flex;justify-content:space-between;gap:24px;padding:16px 0;margin-bottom:56px}#ta .rule .ln{position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--border-1);transform-origin:0 50%}\n#ta .row:before{content:\"\";position:absolute;left:-16px;right:-16px;top:0;bottom:0;background:rgba(68,224,226,.05);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.8,.2,1);pointer-events:none}#ta .row:hover:before{transform:scaleX(1)}#ta .row>*{position:relative}\n#ta .row:after{content:\"\";position:absolute;left:0;top:-1px;height:1px;width:100%;background:#44E0E2;transform:scaleX(0);transform-origin:0 50%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}#ta .row.on:after{transform:scaleX(1)}#ta .row.on .n{color:#44E0E2}\n#ta .meta{display:flex;justify-content:space-between}#ta .prog{display:flex;align-items:center;gap:10px}#ta .prog i{position:relative;width:96px;height:2px;background:rgba(255,255,255,.12);overflow:hidden}#ta .prog b{position:absolute;inset:0;background:#44E0E2;transform-origin:0 50%;transform:scaleX(0)}#ta .prog i.full b{box-shadow:0 0 10px #44E0E2}\n#ta .br{top:88px}#ta .ok b{font:600 40px/1.05 'Zilla Slab',Georgia,serif;color:#44E0E2}\n@media(max-width:900px){#ta .gd{grid-template-columns:minmax(0,1fr)}#ta .br{position:static}#ta .row{grid-template-columns:28px minmax(0,1fr) 24px}#ta .row .ic,#ta .row .k{display:none}#ta .g2{grid-template-columns:minmax(0,1fr)}}\n#ta .wrap{padding-top:40px}\n@media(max-width:900px){#ta .rule{margin-bottom:36px}#ta .rule .mono:nth-child(2){display:none}#ta .hd{margin-bottom:40px}#ta .h1{font-size:clamp(40px,11vw,56px)}#ta .br{padding:24px 20px}#ta .row{gap:12px;padding:16px 0}#ta .row .d{max-height:60px;opacity:1}#ta .sb{flex-direction:column;align-items:stretch}#ta .sb .btn{width:100%}#ta .seg{width:100%;box-sizing:border-box}#ta .seg button{flex:1;padding:8px 6px}}";
   const SV = [['HR Consulting', 'Consulting', 'Talent development, employee engagement, behavioural alignment and performance strategy.', 'users'], ['Business Consulting', 'Consulting', 'Operational efficiency, strategic direction, growth planning and organisational effectiveness.', 'briefcase'], ['Brand Strategy', 'Consulting', 'Brand positioning, communication strategy, perception management and audience engagement.', 'target'], ['Corporate Outbound Training', 'Training', 'Activity-based learning focused on leadership, collaboration, adaptability and execution.', 'mountain'], ['Leadership and Development', 'Training', 'Leadership capability, communication, execution excellence and team collaboration.', 'compass'], ['Organizational Transformation', 'Training', 'Industry-oriented workshops and capability-building for students, faculty and professionals.', 'graduation-cap']];
   const KD = {
     Corporate: ['Company', 'Company name', 'Team size', 'building-2', 'Teams, leaders and organisations'],
     Academic: ['Institution', 'College or university', 'Students', 'graduation-cap', 'Colleges, universities and faculty'],
     Individual: ['Profession', 'Your role', 'Team size', 'user', 'Professionals and founders']
   };
-  const SZ = ['Under 25', '25–100', '100–500', '500+'],
+  const SZ = ['Under 25', '25-100', '100-500', '500+'],
     PH = '+91-8012308008',
     PHH = 'tel:+918012308008',
     EM = 'born2manifestskills@gmail.com';
@@ -24830,11 +26304,11 @@ try { (() => {
     swapText(e, t);
   };
 
-  /* A — Brief builder */
+  /* A - Brief builder */
   function A(el) {
     el.innerHTML = `<div class="wrap"><div class="rule"><span class="mono">N’kisi Global Consulting · Work with us</span><span class="mono">Call us · ${PH}</span><i class="ln"></i></div><div class="hd"><span class="eb">Let’s talk · Work with us</span><h1 class="h1">${H1}</h1><p class="lead">${LEAD}</p></div>
 <div class="gd"><div class="svl"><div class="sh"><span class="mono">01 · What do you need?</span><span class="mono">Select any</span></div>${SV.map(([t, k, d, i], j) => `<button type="button" class="row" aria-pressed="false" data-j="${j}"><i class="hl"></i><span class="mono n">${nn(j)}</span><span class="ic"><i data-lucide="${i}"></i></span><span class="tt"><b>${t}</b><span class="d">${d}</span></span><span class="mono k">${k}</span><span class="ck"><i data-lucide="check"></i></span></button>`).join('')}</div>
-<aside class="br"><div class="bt"><span class="mono">02 · Your brief</span><span class="mono"><b class="cnt">00</b> services</span></div><div class="pk"><span class="em">Pick services on the left — they’ll land here.</span></div>
+<aside class="br"><div class="bt"><span class="mono">02 · Your brief</span><span class="mono"><b class="cnt">00</b> services</span></div><div class="pk"><span class="em">Pick services on the left - they’ll land here.</span></div>
 ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('email', 'Email address', 'email')}</div><div class="f"><input name="org" placeholder=" " autocomplete="off"><label class="ol">Company name</label><i class="bar"></i></div>
 <div><span class="mono lb"><span class="szl">Team size</span></span><div class="chips sz">${SZ.map(s => `<button type="button" class="chip" aria-pressed="false">${s}</button>`).join('')}</div></div>${fld('goals', 'Goals & timeline', null, 1)}
 <div class="meta"><span class="mono prog"><i><b></b></i><span class="pt">0 / 3 complete</span></span></div><div class="sb"><span class="err mono" role="alert"></span><button class="btn p" type="button">Send request <span class="ar">→</span></button></div><a class="tel mono" href="${PHH}">Or call ${PH}</a>
@@ -25071,7 +26545,7 @@ ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('e
 
 // ui_kits/website/LetsTalkVariants.js
 try { (() => {
-/* Let's Talk (Work with us) page iterations A–D. Needs gsap + ScrollTrigger + lucide. */
+/* Let's Talk (Work with us) page iterations A-D. Needs gsap + ScrollTrigger + lucide. */
 (() => {
   const SV = [['HR Consulting', 'Consulting', 'Talent development, employee engagement, behavioural alignment and performance strategy.', 'users'], ['Business Consulting', 'Consulting', 'Operational efficiency, strategic direction, growth planning and organisational effectiveness.', 'briefcase'], ['Brand Strategy', 'Consulting', 'Brand positioning, communication strategy, perception management and audience engagement.', 'target'], ['Corporate Outbound Training', 'Training', 'Activity-based learning focused on leadership, collaboration, adaptability and execution.', 'mountain'], ['Leadership and Development', 'Training', 'Leadership capability, communication, execution excellence and team collaboration.', 'compass'], ['Organizational Transformation', 'Training', 'Industry-oriented workshops and capability-building for students, faculty and professionals.', 'graduation-cap']];
   const KD = {
@@ -25079,7 +26553,7 @@ try { (() => {
     Academic: ['Institution', 'College or university', 'Students', 'graduation-cap', 'Colleges, universities and faculty'],
     Individual: ['Profession', 'Your role', 'Team size', 'user', 'Professionals and founders']
   };
-  const SZ = ['Under 25', '25–100', '100–500', '500+'],
+  const SZ = ['Under 25', '25-100', '100-500', '500+'],
     PH = '+91-8012308008',
     PHH = 'tel:+918012308008',
     EM = 'born2manifestskills@gmail.com';
@@ -25140,11 +26614,11 @@ try { (() => {
     swapText(e, t);
   };
 
-  /* A — Brief builder */
+  /* A - Brief builder */
   function A(el) {
     el.innerHTML = `<div class="wrap"><div class="rule"><span class="mono">N’kisi Global Consulting · Work with us</span><span class="mono">Call us · ${PH}</span><i class="ln"></i></div><div class="hd"><span class="eb">Let’s talk · Work with us</span><h1 class="h1">${H1}</h1><p class="lead">${LEAD}</p></div>
 <div class="gd"><div class="svl"><div class="sh"><span class="mono">01 · What do you need?</span><span class="mono">Select any</span></div>${SV.map(([t, k, d, i], j) => `<button type="button" class="row" aria-pressed="false" data-j="${j}"><i class="hl"></i><span class="mono n">${nn(j)}</span><span class="ic"><i data-lucide="${i}"></i></span><span class="tt"><b>${t}</b><span class="d">${d}</span></span><span class="mono k">${k}</span><span class="ck"><i data-lucide="check"></i></span></button>`).join('')}</div>
-<aside class="br"><div class="bt"><span class="mono">02 · Your brief</span><span class="mono"><b class="cnt">00</b> services</span></div><div class="pk"><span class="em">Pick services on the left — they’ll land here.</span></div>
+<aside class="br"><div class="bt"><span class="mono">02 · Your brief</span><span class="mono"><b class="cnt">00</b> services</span></div><div class="pk"><span class="em">Pick services on the left - they’ll land here.</span></div>
 ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('email', 'Email address', 'email')}</div><div class="f"><input name="org" placeholder=" " autocomplete="off"><label class="ol">Company name</label><i class="bar"></i></div>
 <div><span class="mono lb"><span class="szl">Team size</span></span><div class="chips sz">${SZ.map(s => `<button type="button" class="chip" aria-pressed="false">${s}</button>`).join('')}</div></div>${fld('goals', 'Goals & timeline', null, 1)}
 <div class="meta"><span class="mono prog"><i><b></b></i><span class="pt">0 / 3 complete</span></span></div><div class="sb"><span class="err mono" role="alert"></span><button class="btn p" type="button">Send request <span class="ar">→</span></button></div><a class="tel mono" href="${PHH}">Or call ${PH}</a>
@@ -25348,7 +26822,7 @@ ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('e
     }, 1);
   }
 
-  /* B — Step flow */
+  /* B - Step flow */
   function B(el) {
     const ST = ['What do you need?', 'Who are you?', 'How big is the group?', 'Where can we reach you?'];
     el.innerHTML = `<div class="wrap"><aside class="rl"><span class="eb">Let’s talk</span><h2 class="h2">${m('Build your')}${m('<span class="acc">programme.</span>')}</h2><ol class="sts">${ST.map((s, i) => `<li${i ? '' : ' class="on"'}><span class="mono">${nn(i)}</span><b>${s}</b><i class="ln"><b></b></i></li>`).join('')}</ol><a class="tel mono" href="${PHH}">${PH}</a></aside>
@@ -25558,12 +27032,12 @@ ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('e
     }, .9);
   }
 
-  /* C — Scroll story */
+  /* C - Scroll story */
   function C(el) {
     const W = 'Let’s transform your people & business.'.split(' ');
     el.innerHTML = `<div class="pin"><span class="eb">Let’s talk</span><h1 class="st">${W.map(w => `<span class="w${/people|business/.test(w) ? ' hi' : ''}">${w}</span>`).join(' ')}</h1><span class="mono cue">Scroll ↓</span></div>
 <div class="wrap"><div class="svh"><span class="mono">How we can help</span><span class="mono">06 services</span></div><div class="svr">${SV.map(([t, k, d, i], j) => `<button type="button" class="sv" aria-pressed="false"><span class="mono">${nn(j)} · ${k}</span><span class="ic"><i data-lucide="${i}"></i></span><b>${t}</b><span class="d">${d}</span><span class="add mono">+ Add</span></button>`).join('')}</div>
-<div class="fz"><div class="fl"><h2 class="h2">${m('Tell us about')}${m('<span class="w2">your team.</span>')}</h2><p class="lead">${LEAD}</p><div class="sel"><span class="mono">Selected</span><div class="chips"></div><span class="mono none">Nothing yet — add from above.</span></div><a class="tel mono" href="${PHH}">${PH}</a></div>
+<div class="fz"><div class="fl"><h2 class="h2">${m('Tell us about')}${m('<span class="w2">your team.</span>')}</h2><p class="lead">${LEAD}</p><div class="sel"><span class="mono">Selected</span><div class="chips"></div><span class="mono none">Nothing yet - add from above.</span></div><a class="tel mono" href="${PHH}">${PH}</a></div>
 <form class="fm" novalidate>${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('email', 'Email address', 'email')}</div><div class="g2"><div class="f"><input name="org" placeholder=" " autocomplete="off"><label class="ol">Company name</label><i class="bar"></i></div><div class="f"><select name="size"><option value="" disabled selected hidden></option>${SZ.map(s => `<option>${s}</option>`).join('')}</select><label class="szl">Team size</label><i class="bar"></i></div></div>${fld('goals', 'Goals & timeline', null, 1)}<div class="sb"><span class="err mono" role="alert"></span><button class="btn p" type="submit">Send request <span class="ar">→</span></button></div><div class="ok" hidden><span class="mono">Request sent</span><b>Thank you.</b><p>Our team will get back to you shortly.</p></div></form></div></div>`;
     const ws = $$('.st .w', el),
       svs = $$('.sv', el),
@@ -25719,7 +27193,7 @@ ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('e
     }, .4);
   }
 
-  /* D — Letter */
+  /* D - Letter */
   function D(el) {
     const d = new Intl.DateTimeFormat('en-IN', {
       day: 'numeric',
@@ -25733,7 +27207,7 @@ ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('e
 <div class="body"><p>Dear N’kisi team,</p><p>I’m ${iw('name', 'your name')}, ${iw('org', 'your role & organisation')}. We’re ${['Corporate', 'Academic', 'Individual'].map((k, i) => `<button type="button" class="tw kd${i ? '' : ' on'}" data-k="${k}">${k === 'Corporate' ? 'a company' : k === 'Academic' ? 'an institution' : 'an individual'}</button>`).join('<span class="sl">/</span>')} of about ${SZ.map((s, i) => `<button type="button" class="tw sz${i === 1 ? ' on' : ''}">${s}</button>`).join('<span class="sl">/</span>')} people.</p>
 <p>We’d love your help with ${SV.map(([t], j) => `<button type="button" class="tw svc" aria-pressed="false" data-j="${j}">${t}</button>`).join('<span class="cm">, </span>')}.</p>
 <p class="gl"><textarea name="goals" rows="2" placeholder="A few lines on our goals and timeline…"></textarea></p><p>You can reach me at ${iw('email', 'you@company.com', 'email')}.</p>
-<div class="sig"><span>Warm regards,</span><b class="sn">—</b></div></div>
+<div class="sig"><span>Warm regards,</span><b class="sn">-</b></div></div>
 <div class="act"><span class="err mono" role="alert"></span><span class="mono hint">Tap the underlined words to choose</span><button type="button" class="btn p send">Seal &amp; send <span class="ar">→</span></button></div></div>
 <div class="env" hidden><span class="ic"><i data-lucide="mail-check"></i></span><b>Your letter is on its way.</b><p>Our team will get back to you shortly. Prefer to talk now? <a href="${PHH}">${PH}</a></p><button type="button" class="btn s again">Write another</button></div></div></div>`;
     const pp = $('.paper', el),
@@ -25746,7 +27220,7 @@ ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('e
       fit();
     });
     $('[name=name]', el).addEventListener('input', e => {
-      sn.textContent = e.target.value.trim() || '—';
+      sn.textContent = e.target.value.trim() || '-';
     });
     const grp = c => $$('.tw.' + c, el).forEach(b => b.addEventListener('click', () => {
       $$('.tw.' + c, el).forEach(x => x.classList.toggle('on', x === b));
@@ -25833,7 +27307,7 @@ ${seg(Object.keys(KD), 'kd')}<div class="g2">${fld('name', 'Your name')}${fld('e
       $$('input,textarea', pp).forEach(i => i.value = '');
       $$('.iw input', el).forEach(i => i.size = i.placeholder.length);
       $$('.tw.svc', el).forEach(b => b.classList.remove('on'));
-      sn.textContent = '—';
+      sn.textContent = '-';
       if (!RM) gsap.from(pp, {
         y: 60,
         opacity: 0,
@@ -25956,7 +27430,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     color: 'var(--fg-accent)'
   };
   const MARK = () => (window.NK_ASSET_BASE || '') + 'assets/nkisi-mark.png';
-  const FACTS = [['950', 'Words', 'N’kisi had a vocabulary of about 950 words and used them in context, frequently in complete sentences.', 'message-square'], ['“flied”', 'Verb forms', 'He approximated verb forms to keep the correct tense — saying “flied” when he didn’t know the past tense of fly.', 'clock'], ['Photos', 'Image sense', 'He could name objects within his vocabulary appearing in a photograph.', 'image'], ['New', 'Invented terms', 'He invented new terms for things he didn’t know by combining other words.', 'sparkles'], ['30 yrs', 'Research', 'Studies by Irene Pepperberg with a grey parrot named Alex suggest parrots can use words meaningfully.', 'flask-conical']];
+  const FACTS = [['950', 'Words', 'N’kisi had a vocabulary of about 950 words and used them in context, frequently in complete sentences.', 'message-square'], ['“flied”', 'Verb forms', 'He approximated verb forms to keep the correct tense - saying “flied” when he didn’t know the past tense of fly.', 'clock'], ['Photos', 'Image sense', 'He could name objects within his vocabulary appearing in a photograph.', 'image'], ['New', 'Invented terms', 'He invented new terms for things he didn’t know by combining other words.', 'sparkles'], ['30 yrs', 'Research', 'Studies by Irene Pepperberg with a grey parrot named Alex suggest parrots can use words meaningfully.', 'flask-conical']];
   const N = FACTS.length;
   const icoC = {};
   const Ico = ({
@@ -26170,7 +27644,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   }, f[2]))));
 
-  /* 1a — Spinning medallion with real thickness */
+  /* 1a - Spinning medallion with real thickness */
   function LsCoin() {
     const t = useClock();
     const [ref, p, on] = usePtr();
@@ -26383,7 +27857,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "Hover to slow the spin \xB7 the back carries the trade-mark seal")));
   }
 
-  /* 1b — Hologram projector */
+  /* 1b - Hologram projector */
   function LsHolo() {
     const t = useClock();
     const [ref, p, on] = usePtr();
@@ -26633,7 +28107,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, /*#__PURE__*/React.createElement(Wiki, null))));
   }
 
-  /* 1c v3 — Extruded depth logo, anatomy leader lines, cursor light */
+  /* 1c v3 - Extruded depth logo, anatomy leader lines, cursor light */
   const PINS = [[-79, -136], [91, -79], [-113, 23], [79, 91], [-11, 170]];
   const LBL = [[-200, -190], [-200, -95], [-200, 0], [-200, 95], [-200, 190]];
   function LsDepth() {
@@ -27052,7 +28526,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, /*#__PURE__*/React.createElement(Wiki, null)))));
   }
 
-  /* 1d — Coverflow of facts behind the parrot */
+  /* 1d - Coverflow of facts behind the parrot */
   function LsFlow() {
     const t = useClock();
     const [hold, setHold] = React.useState(false);
@@ -27237,7 +28711,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     font: '600 18px var(--font-sans)'
   };
 
-  /* 2a — 950 words become the parrot */
+  /* 2a - 950 words become the parrot */
   const LS_WORDS = 'hello want grape banana cork tickle flied fly go out talk bird nut water box key shoe ball paper green blue red look see touch pretty good clever thinking feather wing sky tree home egg seed apple carrot bath hug kiss love friend you me what why where come here gone tired happy sorry please thanks yes no now later play peekaboo tiny big up down open close door window chair light dark sun moon rain music sing dance hungry juice tea cup spoon picture camera photo mirror colour shape square round three two one many more again stop wait ready leader team grow learn mind idea speak word sentence sound voice listen meaning context'.split(' ');
   function LsWords() {
     const root = React.useRef(),
@@ -27517,7 +28991,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "Hover the parrot to read its words")));
   }
 
-  /* 2b — Museum vitrine: glass case you can turn, facts etched on each pane */
+  /* 2b - Museum vitrine: glass case you can turn, facts etched on each pane */
   function LsVitrine() {
     const t = useClock();
     const [rot, setRot] = React.useState(-20);
@@ -27797,7 +29271,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, /*#__PURE__*/React.createElement(Wiki, null))));
   }
   window.LsDepth = LsDepth;
-  window.LOGO_STORY_VARIANTS = [['2a', '950 words parrot', LsWords, 'The parrot is drawn with exactly 950 tiny words — N’kisi’s vocabulary. They fly in from a sphere and lock into the logo as a live counter climbs to 950; the 3D word-parrot turns with the cursor and words near it enlarge so you can read them.'], ['2b', 'Museum vitrine', LsVitrine, 'The parrot on display inside a 3D glass case under a spotlight, on a trade-mark plinth. Turn the case (auto or drag) — each glass pane carries one fact; the parrot always faces you.'], ['1a', 'Spinning medallion', LsCoin, 'The parrot mark minted on a thick 3D coin that spins and floats; the back carries the trade-mark seal. Facts list on the left; hover slows the spin.'], ['1b', 'Hologram projector', LsHolo, 'The parrot projected as a flickering hologram above a glowing pedestal with orbit rings and a scan line; HUD labels for each fact link to it.'], ['1c', 'Depth logo + pins', LsDepth, 'v3 — deeper 16-slice extruded parrot on a faint grid, cursor-driven light sheen and tilt. Five anatomy-style leader lines run from points on the logo to always-visible labels; the active line pulses and a timed card tours the facts. Arrow keys work.'], ['1d', 'Fact coverflow', LsFlow, 'The five N’kisi facts as a 3D coverflow over a ghosted parrot — 950 words, “flied”, photos, new terms, 30 years of research.']];
+  window.LOGO_STORY_VARIANTS = [['2a', '950 words parrot', LsWords, 'The parrot is drawn with exactly 950 tiny words - N’kisi’s vocabulary. They fly in from a sphere and lock into the logo as a live counter climbs to 950; the 3D word-parrot turns with the cursor and words near it enlarge so you can read them.'], ['2b', 'Museum vitrine', LsVitrine, 'The parrot on display inside a 3D glass case under a spotlight, on a trade-mark plinth. Turn the case (auto or drag) - each glass pane carries one fact; the parrot always faces you.'], ['1a', 'Spinning medallion', LsCoin, 'The parrot mark minted on a thick 3D coin that spins and floats; the back carries the trade-mark seal. Facts list on the left; hover slows the spin.'], ['1b', 'Hologram projector', LsHolo, 'The parrot projected as a flickering hologram above a glowing pedestal with orbit rings and a scan line; HUD labels for each fact link to it.'], ['1c', 'Depth logo + pins', LsDepth, 'v3 - deeper 16-slice extruded parrot on a faint grid, cursor-driven light sheen and tilt. Five anatomy-style leader lines run from points on the logo to always-visible labels; the active line pulses and a timed card tours the facts. Arrow keys work.'], ['1d', 'Fact coverflow', LsFlow, 'The five N’kisi facts as a 3D coverflow over a ghosted parrot - 950 words, “flied”, photos, new terms, 30 years of research.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/LogoStoryVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -28291,7 +29765,7 @@ try { (() => {
   }
 
   /* Founder */
-  const CREDS = [['award', 'Design & Facilitation of Experiential Learning', 'International Institute for Professional Excellence (IIPE), Canada'], ['badge-check', 'Certified “GOAL” facilitator', 'Life Academy'], ['graduation-cap', 'MBA — Finance & Marketing', 'Knowledge Business School'], ['school', 'Alumnus', 'PSG College of Technology']];
+  const CREDS = [['award', 'Design & Facilitation of Experiential Learning', 'International Institute for Professional Excellence (IIPE), Canada'], ['badge-check', 'Certified “GOAL” facilitator', 'Life Academy'], ['graduation-cap', 'MBA - Finance & Marketing', 'Knowledge Business School'], ['school', 'Alumnus', 'PSG College of Technology']];
   const EXP = ['NLC India Ltd.', 'Ninjacart', 'JSW Steels Pvt. Ltd.', 'Innovalus Technologies', 'Confederation of Indian Industry', 'City Union Bank', 'Amazon India'];
   function FounderPage() {
     return /*#__PURE__*/React.createElement(Shell, null, /*#__PURE__*/React.createElement(PageHero, {
@@ -28365,7 +29839,7 @@ try { (() => {
       style: {
         margin: 0
       }
-    }, "He has gained internship and work experience with several global companies. Recently, he was awarded the ", /*#__PURE__*/React.createElement("strong", null, "Title Winner"), " in the ", /*#__PURE__*/React.createElement("strong", null, "Tamil Nadu Startup Award \u2013 2023"), "."), /*#__PURE__*/React.createElement("p", {
+    }, "He has gained internship and work experience with several global companies. Recently, he was awarded the ", /*#__PURE__*/React.createElement("strong", null, "Title Winner"), " in the ", /*#__PURE__*/React.createElement("strong", null, "Tamil Nadu Startup Award - 2023"), "."), /*#__PURE__*/React.createElement("p", {
       style: {
         margin: 0
       }
@@ -28596,7 +30070,7 @@ try { (() => {
   }
 
   /* Contact */
-  const NK_CONTACT = [['map-pin', 'Address', '61/62 A, Mettu Street, Idappadi, Salem – 637101, Tamil Nadu, India', null], ['phone', 'Phone', '+91-8012308008', 'tel:+918012308008'], ['mail', 'Email', 'born2manifestskills@gmail.com', 'mailto:born2manifestskills@gmail.com']];
+  const NK_CONTACT = [['map-pin', 'Address', '61/62 A, Mettu Street, Idappadi, Salem - 637101, Tamil Nadu, India', null], ['phone', 'Phone', '+91-8012308008', 'tel:+918012308008'], ['mail', 'Email', 'born2manifestskills@gmail.com', 'mailto:born2manifestskills@gmail.com']];
   function ContactPage() {
     if (window.ContactMap) return /*#__PURE__*/React.createElement(Shell, null, /*#__PURE__*/React.createElement(window.ContactMap, null));
     return /*#__PURE__*/React.createElement(Shell, null, /*#__PURE__*/React.createElement(PageHero, {
@@ -28611,7 +30085,7 @@ try { (() => {
         color: 'var(--fg-2)',
         maxWidth: 560
       }
-    }, "Reach us directly or send an enquiry \u2014 our team will get back to you shortly.")), /*#__PURE__*/React.createElement("section", {
+    }, "Reach us directly or send an enquiry - our team will get back to you shortly.")), /*#__PURE__*/React.createElement("section", {
       style: {
         ...wrap,
         padding: '72px var(--gutter)',
@@ -28880,7 +30354,7 @@ try { (() => {
       placeholder: kind === 'Academic' ? 'College or university' : kind === 'Corporate' ? 'Company name' : 'Your role'
     }), /*#__PURE__*/React.createElement(Select, {
       label: kind === 'Academic' ? 'Students' : 'Team size',
-      options: ['Under 25', '25–100', '100–500', '500+']
+      options: ['Under 25', '25-100', '100-500', '500+']
     })), /*#__PURE__*/React.createElement("label", {
       style: {
         display: 'flex',
@@ -29861,9 +31335,9 @@ try { (() => {
         textOverflow: 'ellipsis',
         maxWidth: 200
       }
-    }, "\u2014"))))));
+    }, "-"))))));
   }
-  window.PARTNERS_V2.push(['1d', 'Partner corridor v3', PCorridorV3, 'Cinematic fly-through, rebuilt properly: solid grid floor, ceiling and ribbed walls with light rails converging on a glowing portal that shows the total partner count. Logos ride the walls in glowing chamfered frames — institutions left, industry right — with live “Now passing” HUD readouts. Cursor steers, hover slows. GPU-driven for smooth motion.']);
+  window.PARTNERS_V2.push(['1d', 'Partner corridor v3', PCorridorV3, 'Cinematic fly-through, rebuilt properly: solid grid floor, ceiling and ribbed walls with light rails converging on a glowing portal that shows the total partner count. Logos ride the walls in glowing chamfered frames - institutions left, industry right - with live “Now passing” HUD readouts. Cursor steers, hover slows. GPU-driven for smooth motion.']);
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/PartnersCorridor.jsx", error: String((e && e.message) || e) }); }
 
@@ -29906,7 +31380,7 @@ try { (() => {
   const md = (x, n) => (x % n + n) % n;
   const hud = (left, n, lbl) => el(`position:absolute;bottom:36px;${left ? 'left' : 'right'}:56px;z-index:6;display:flex;flex-direction:column;gap:8px;align-items:${left ? 'flex-start' : 'flex-end'};padding:14px 18px;background:rgba(3,8,9,.9);border:1px solid rgba(68,224,226,.3);clip-path:var(--clip-chamfer-sm)`, `<span class="mono">${left ? '◀ INSTITUTIONS' : 'INDUSTRY ▶'}</span><div style="display:flex;align-items:baseline;gap:10px;flex-direction:${left ? 'row' : 'row-reverse'}"><span class="big" data-n>0</span><span class="big" style="color:var(--fg-3)">/ ${n}</span></div><span class="lbl" data-l>${lbl}</span>`);
 
-  /* 5a — Scroll corridor: scrolling drives the camera through the corridor */
+  /* 5a - Scroll corridor: scrolling drives the camera through the corridor */
   (() => {
     const s = document.getElementById('s5a'),
       F = frame(s);
@@ -29983,7 +31457,7 @@ try { (() => {
     }, .9);
   })();
 
-  /* 5b — Assemble: logos fly in from 3D space and lock into two grids */
+  /* 5b - Assemble: logos fly in from 3D space and lock into two grids */
   (() => {
     const s = document.getElementById('s5b'),
       F = frame(s);
@@ -30074,7 +31548,7 @@ try { (() => {
     }, 1.6);
   })();
 
-  /* 5c — Panorama scrub: two bands wrap around the viewer; scrolling turns them opposite ways */
+  /* 5c - Panorama scrub: two bands wrap around the viewer; scrolling turns them opposite ways */
   (() => {
     const s = document.getElementById('s5c'),
       F = frame(s);
@@ -30101,8 +31575,8 @@ try { (() => {
     view.appendChild(el('position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#030809,transparent 14%,transparent 86%,#030809)'));
     F.appendChild(el(`position:absolute;left:50%;top:150px;bottom:130px;width:${TW * 1.5}px;margin-left:${-TW * .75}px;border-left:1px solid rgba(68,224,226,.4);border-right:1px solid rgba(68,224,226,.4);background:linear-gradient(90deg,rgba(68,224,226,.07),transparent 30%,transparent 70%,rgba(68,224,226,.07));pointer-events:none`));
     F.appendChild(el('position:absolute;left:0;right:0;top:44px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;z-index:6', HEAD));
-    const ha = hud(true, A.length, 'In focus · —'),
-      hc = hud(false, C.length, 'In focus · —');
+    const ha = hud(true, A.length, 'In focus · -'),
+      hc = hud(false, C.length, 'In focus · -');
     F.appendChild(ha);
     F.appendChild(hc);
     const la = ha.querySelector('[data-l]'),
@@ -30307,7 +31781,7 @@ try { (() => {
     }
   }));
 
-  /* 2a — Split escalators v2: twin 3D conveyors with light rails, scanner beams and live readouts */
+  /* 2a - Split escalators v2: twin 3D conveyors with light rails, scanner beams and live readouts */
   const ETile = ({
     n,
     id,
@@ -30665,7 +32139,7 @@ try { (() => {
           textOverflow: 'ellipsis',
           minWidth: 0
         }
-      }, "\u2014"))));
+      }, "-"))));
     };
     return /*#__PURE__*/React.createElement("section", {
       ref: root,
@@ -30758,7 +32232,7 @@ try { (() => {
     }), /*#__PURE__*/React.createElement(Header, null));
   }
 
-  /* 2b — Curved twin tracks: two arcs of a giant 3D cylinder; institutions top track, industry bottom, moving opposite; the centre logo gets the spotlight */
+  /* 2b - Curved twin tracks: two arcs of a giant 3D cylinder; institutions top track, industry bottom, moving opposite; the centre logo gets the spotlight */
   function PTracks() {
     const S = React.useRef({
         a: 0,
@@ -30857,7 +32331,7 @@ try { (() => {
         font: '600 15px/1 var(--font-sans)',
         color: 'var(--fg-1)'
       }
-    }, "\u2014"));
+    }, "-"));
     return /*#__PURE__*/React.createElement("section", {
       ref: root,
       onPointerMove: onMove,
@@ -30957,7 +32431,7 @@ try { (() => {
       }
     }), label(232, 'Institutions', A.length, nA), label(690, 'Industry', C.length, nB), /*#__PURE__*/React.createElement(Header, null));
   }
-  window.PARTNERS_V2.push(['2a', 'Split escalators v2', PEscalators, 'Twin 3D conveyors with running light rails. A scanner beam crosses each belt — logos lift toward you and glow as they pass it, and the HUD names them live. Institutions rise left, industry descends right; hover a side to slow it.'], ['2b', 'Curved twin tracks', PTracks, 'Two arcs of a giant 3D cylinder: institutions on the top track, industry on the bottom, moving opposite ways. The logo passing the centre window scales up and is named live.']);
+  window.PARTNERS_V2.push(['2a', 'Split escalators v2', PEscalators, 'Twin 3D conveyors with running light rails. A scanner beam crosses each belt - logos lift toward you and glow as they pass it, and the HUD names them live. Institutions rise left, industry descends right; hover a side to slow it.'], ['2b', 'Curved twin tracks', PTracks, 'Two arcs of a giant 3D cylinder: institutions on the top track, industry on the bottom, moving opposite ways. The logo passing the centre window scales up and is named live.']);
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/PartnersSplit.jsx", error: String((e && e.message) || e) }); }
 
@@ -31126,7 +32600,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   }, l));
 
-  /* 2c — Twin helix: two DNA-like spirals of logos, institutions left, industry right */
+  /* 2c - Twin helix: two DNA-like spirals of logos, institutions left, industry right */
   function PHelix() {
     const S = React.useRef({
         a: 0,
@@ -31287,7 +32761,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }), /*#__PURE__*/React.createElement(Header, null));
   }
 
-  /* 2d — Split horizon: institutions glide across a 3D ceiling, industry across the floor, meeting at a glowing horizon */
+  /* 2d - Split horizon: institutions glide across a 3D ceiling, industry across the floor, meeting at a glowing horizon */
   function PHorizon() {
     const S = React.useRef({
         a: 0,
@@ -31511,7 +32985,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 2e — Twin card decks: two deep stacks; the front card of each flies out and the next steps forward, with a spotlight name */
+  /* 2e - Twin card decks: two deep stacks; the front card of each flies out and the next steps forward, with a spotlight name */
   function PDecks() {
     const S = React.useRef({
         a: 0,
@@ -31659,7 +33133,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
           color: 'var(--fg-1)',
           whiteSpace: 'nowrap'
         }
-      }, "\u2014")), /*#__PURE__*/React.createElement(Count, {
+      }, "-")), /*#__PURE__*/React.createElement(Count, {
         n: list.length,
         l: left ? 'Academic institutions' : 'Corporate clients',
         align: left ? 'left' : 'right'
@@ -31692,7 +33166,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     }), /*#__PURE__*/React.createElement(Header, null));
   }
-  window.PARTNERS_V2.push(['2c', 'Twin helix', PHelix, 'Two DNA-style spirals of logos twisting around glowing spines — institutions left, industry right, turning in opposite directions. Cursor tilts, hover slows.'], ['2d', 'Split horizon', PHorizon, 'Two infinite 3D planes meeting at a glowing horizon: institutions glide across the ceiling, industry across the floor, in opposite directions. Cursor shifts the vanishing point.'], ['2e', 'Twin card decks', PDecks, 'Two deep 3D card stacks. Every few seconds the front card of each deck flies out sideways and the next steps forward; the current partner is named under each deck.']);
+  window.PARTNERS_V2.push(['2c', 'Twin helix', PHelix, 'Two DNA-style spirals of logos twisting around glowing spines - institutions left, industry right, turning in opposite directions. Cursor tilts, hover slows.'], ['2d', 'Split horizon', PHorizon, 'Two infinite 3D planes meeting at a glowing horizon: institutions glide across the ceiling, industry across the floor, in opposite directions. Cursor shifts the vanishing point.'], ['2e', 'Twin card decks', PDecks, 'Two deep 3D card stacks. Every few seconds the front card of each deck flies out sideways and the next steps forward; the current partner is named under each deck.']);
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/PartnersSplit2.jsx", error: String((e && e.message) || e) }); }
 
@@ -31904,7 +33378,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   }));
   const md = (x, n) => (x % n + n) % n;
 
-  /* 2f — Rolling cube grid: each half is a 3×3 grid of 3D cubes that roll in a wave to reveal the next partners */
+  /* 2f - Rolling cube grid: each half is a 3×3 grid of 3D cubes that roll in a wave to reveal the next partners */
   function PCubes() {
     const [s, setS] = React.useState(0);
     const [hold, setHold] = React.useState(false);
@@ -32039,7 +33513,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 2g — Twin turntables: two tiered 3D platforms spinning opposite ways, logos standing on their rims */
+  /* 2g - Twin turntables: two tiered 3D platforms spinning opposite ways, logos standing on their rims */
   function PTurntables() {
     const S = React.useRef({
         a: 0,
@@ -32164,7 +33638,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 2h — Twin vortex: two portals side by side; logos spiral out of each toward the viewer */
+  /* 2h - Twin vortex: two portals side by side; logos spiral out of each toward the viewer */
   function PVortex() {
     const S = React.useRef({
         o: 0,
@@ -32319,7 +33793,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     md,
     CSS
   };
-  window.PARTNERS_V2.push(['2f', 'Rolling cube grid', PCubes, 'Each half is a 3×3 grid of solid 3D cubes. Every 3s they roll forward in a diagonal wave to reveal the next set of partners — institutions left, industry right. Hover pauses; cursor tilts.'], ['2g', 'Twin turntables', PTurntables, 'Two glowing two-tier platforms spinning in opposite directions, logos standing on their rims. Front logos scale up, back ones fade. Hover slows.'], ['2h', 'Twin vortex', PVortex, 'Two portals side by side. Logos spiral out of each one toward the viewer through moving light rings — institutions left, industry right, twisting opposite ways.']);
+  window.PARTNERS_V2.push(['2f', 'Rolling cube grid', PCubes, 'Each half is a 3×3 grid of solid 3D cubes. Every 3s they roll forward in a diagonal wave to reveal the next set of partners - institutions left, industry right. Hover pauses; cursor tilts.'], ['2g', 'Twin turntables', PTurntables, 'Two glowing two-tier platforms spinning in opposite directions, logos standing on their rims. Front logos scale up, back ones fade. Hover slows.'], ['2h', 'Twin vortex', PVortex, 'Two portals side by side. Logos spiral out of each one toward the viewer through moving light rings - institutions left, industry right, twisting opposite ways.']);
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/PartnersSplit3.jsx", error: String((e && e.message) || e) }); }
 
@@ -32345,7 +33819,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   const A = window.NK_ACAD,
     C = window.NK_CORP;
 
-  /* 3a — Split sphere: a globe of logos cut in two; each hemisphere rolls its own way, halves breathing apart */
+  /* 3a - Split sphere: a globe of logos cut in two; each hemisphere rolls its own way, halves breathing apart */
   const hemi = (n, side) => Array.from({
     length: n
   }, (_, i) => {
@@ -32483,7 +33957,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 3b — Isometric districts: two iso platforms of 3D blocks; a light wave lifts logo-topped blocks */
+  /* 3b - Isometric districts: two iso platforms of 3D blocks; a light wave lifts logo-topped blocks */
   function PIso() {
     const S = React.useRef({
         t: 0,
@@ -32669,7 +34143,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       n: C.length
     }));
   }
-  window.PARTNERS_V2.push(['3a', 'Split sphere', PSphere, 'A globe of logos cut in two: institutions form the left hemisphere, industry the right. Each half rolls its own way while the halves breathe apart around a light core. Cursor orbits the globe.'], ['3b', 'Isometric districts', PIso, 'Two isometric 3D districts — institutions and industry. Every logo sits on a solid block; a light wave rolls across each platform, lifting and outlining the blocks it passes.']);
+  window.PARTNERS_V2.push(['3a', 'Split sphere', PSphere, 'A globe of logos cut in two: institutions form the left hemisphere, industry the right. Each half rolls its own way while the halves breathe apart around a light core. Cursor orbits the globe.'], ['3b', 'Isometric districts', PIso, 'Two isometric 3D districts - institutions and industry. Every logo sits on a solid block; a light wave rolls across each platform, lifting and outlining the blocks it passes.']);
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/PartnersSplit4.jsx", error: String((e && e.message) || e) }); }
 
@@ -32733,9 +34207,9 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       overflow: 'hidden',
       textOverflow: 'ellipsis'
     }
-  }, "\u2014"));
+  }, "-"));
 
-  /* 4a — Night highway: open road to a glowing horizon; institutions approach on the left, industry recedes on the right */
+  /* 4a - Night highway: open road to a glowing horizon; institutions approach on the left, industry recedes on the right */
   function PHighway() {
     const S = React.useRef({
         d: 0,
@@ -32980,7 +34454,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))));
   }
 
-  /* 4b — Slot reels: two vertical 3D reels tick past a lit payline; institutions roll up, industry rolls down */
+  /* 4b - Slot reels: two vertical 3D reels tick past a lit payline; institutions roll up, industry rolls down */
   function PReels() {
     const S = React.useRef({
         t: 0,
@@ -33209,7 +34683,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, left ? 'Academic institutions' : 'Corporate clients')))));
   }
 
-  /* 4c — Inside panorama: the camera stands inside a 3D cylinder; institutions wrap the upper band, industry the lower, sweeping opposite ways */
+  /* 4c - Inside panorama: the camera stands inside a 3D cylinder; institutions wrap the upper band, industry the lower, sweeping opposite ways */
   function PPanorama() {
     const S = React.useRef({
         a: 0,
@@ -33460,7 +34934,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   const A = window.NK_ACAD,
     C = window.NK_CORP;
 
-  /* 1a — Twin orbits: academic inner ring + corporate outer ring, counter-rotating in 3D */
+  /* 1a - Twin orbits: academic inner ring + corporate outer ring, counter-rotating in 3D */
   function PTwinOrbit() {
     const [v, t, hold] = useClock();
     const [m, ph] = usePtr();
@@ -33591,7 +35065,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "Inner \xB7 Institutions \xA0/\xA0 Outer \xB7 Industry")));
   }
 
-  /* 1b — Flip wall: every tile has an institution on the front and a company on the back; waves flip the wall */
+  /* 1b - Flip wall: every tile has an institution on the front and a company on the back; waves flip the wall */
   function PFlipWall() {
     const [m, ph] = usePtr();
     const [side, setSide] = React.useState(0);
@@ -33770,7 +35244,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   const A = window.NK_ACAD,
     C = window.NK_CORP;
 
-  /* 1c — Twin towers: two vertical 3D drums, institutions left, industry right, spinning opposite */
+  /* 1c - Twin towers: two vertical 3D drums, institutions left, industry right, spinning opposite */
   function PTowers() {
     const [v, t, hold] = useClock();
     const [m, ph] = usePtr();
@@ -33905,7 +35379,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }), tower(A, 330, 1, 'Academic institutions', 0), tower(C, 950, -1, 'Corporate clients', 1));
   }
 
-  /* 1d — Partner corridor v2: lit hyper-corridor with wall panels, light rails, speed streaks and a portal */
+  /* 1d - Partner corridor v2: lit hyper-corridor with wall panels, light rails, speed streaks and a portal */
   const STREAKS = Array.from({
     length: 40
   }, (_, i) => ({
@@ -34225,7 +35699,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     }, "HOVER TO SLOW \xB7 MOVE TO STEER")));
   }
-  window.PARTNERS_V2 = [['1c', 'Twin towers', PTowers, 'Two spinning 3D logo towers side by side — institutions left, industry right — with stacked rows rotating at offset angles. Hover a tower to spotlight it.']];
+  window.PARTNERS_V2 = [['1c', 'Twin towers', PTowers, 'Two spinning 3D logo towers side by side - institutions left, industry right - with stacked rows rotating at offset angles. Hover a tower to spotlight it.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/PartnersVariants2.jsx", error: String((e && e.message) || e) }); }
 
@@ -34233,7 +35707,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 try { (() => {
 (() => {
   gsap.registerPlugin(ScrollTrigger);
-  const AW = [['Title Winner – Best Institute', 'Tamil Nadu Startup Award – 2023', 'https://nkisi.in/wp-content/uploads/2024/07/tn.png'], ['The Grand Entrepreneur Award 2023', 'By Crayonz Entertainment Pvt Ltd', 'https://nkisi.in/wp-content/uploads/2024/07/cr-e1721898580738.png'], ['Afternoon English Daily Magazine', 'Kongu Institutions, Erode', 'https://nkisi.in/wp-content/uploads/2024/07/BR.png'], ['Inaugurated 15th Batch of MBA', 'At Selvam College of Technology', 'https://nkisi.in/wp-content/uploads/2024/07/SE.png']];
+  const AW = [['Title Winner - Best Institute', 'Tamil Nadu Startup Award - 2023', 'https://nkisi.in/wp-content/uploads/2024/07/tn.png'], ['The Grand Entrepreneur Award 2023', 'By Crayonz Entertainment Pvt Ltd', 'https://nkisi.in/wp-content/uploads/2024/07/cr-e1721898580738.png'], ['Afternoon English Daily Magazine', 'Kongu Institutions, Erode', 'https://nkisi.in/wp-content/uploads/2024/07/BR.png'], ['Inaugurated 15th Batch of MBA', 'At Selvam College of Technology', 'https://nkisi.in/wp-content/uploads/2024/07/SE.png']];
   const N = AW.length;
   const el = (css, html, tag = 'div') => {
     const e = document.createElement(tag);
@@ -34260,7 +35734,7 @@ try { (() => {
   };
   const bg = F => F.appendChild(el('position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 55%,#0B2628,transparent 72%);pointer-events:none'));
 
-  /* 6a — Coverflow rail */
+  /* 6a - Coverflow rail */
   (() => {
     const s = document.getElementById('s6a'),
       F = frame(s);
@@ -34309,7 +35783,7 @@ try { (() => {
     }, 0);
   })();
 
-  /* 6b — Stacking deck */
+  /* 6b - Stacking deck */
   (() => {
     const s = document.getElementById('s6b'),
       F = frame(s);
@@ -34356,7 +35830,7 @@ try { (() => {
     });
   })();
 
-  /* 6c — Split index + clip reveal */
+  /* 6c - Split index + clip reveal */
   (() => {
     const s = document.getElementById('s6c'),
       F = frame(s);
@@ -34425,7 +35899,7 @@ try { (() => {
     });
   })();
 
-  /* 6d — Depth flight */
+  /* 6d - Depth flight */
   (() => {
     const s = document.getElementById('s6d'),
       F = frame(s);
@@ -34466,7 +35940,7 @@ try { (() => {
     }, .92);
   })();
 
-  /* 6e — Folding panels v3 (premium): editorial split, passe-partout panels, soft light */
+  /* 6e - Folding panels v3 (premium): editorial split, passe-partout panels, soft light */
   (() => {
     const s = document.getElementById('s6e'),
       F = frame(s);
@@ -34674,7 +36148,7 @@ try { (() => {
     });
   })();
 
-  /* 6f — Scatter to wall: cards fly in spinning and pin onto a board */
+  /* 6f - Scatter to wall: cards fly in spinning and pin onto a board */
   (() => {
     const s = document.getElementById('s6f'),
       F = frame(s);
@@ -34735,7 +36209,7 @@ try { (() => {
     }, '>');
   })();
 
-  /* 6g — Film strip: horizontal strip with inner image parallax and a giant counter-scrolling title */
+  /* 6g - Film strip: horizontal strip with inner image parallax and a giant counter-scrolling title */
   (() => {
     const s = document.getElementById('s6g'),
       F = frame(s);
@@ -35018,7 +36492,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   })))));
 
-  /* 9a v2 — Film reel: diagonal wipe transitions, layered parallax, word-by-word titles, stat, filmstrip with live progress */
+  /* 9a v2 - Film reel: diagonal wipe transitions, layered parallax, word-by-word titles, stat, filmstrip with live progress */
   function P9Reel({
     onAll
   } = {}) {
@@ -35413,7 +36887,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 9b — 3D card stack: photos stacked in depth; the front card flies off and recycles to the back */
+  /* 9b - 3D card stack: photos stacked in depth; the front card flies off and recycles to the back */
   function P9Stack() {
     const SHOT = 3800;
     const {
@@ -35573,7 +37047,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     })));
   }
 
-  /* 9c — Split shutters: the photo assembles from vertical 3D shutters that turn to reveal each project */
+  /* 9c - Split shutters: the photo assembles from vertical 3D shutters that turn to reveal each project */
   const SL = 8;
   function P9Shutter() {
     const SHOT = 4600;
@@ -35731,7 +37205,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, p[1]))));
   }
 
-  /* 9d — Gallery corridor: four framed photos on a 3D wall; the camera dollies along and focuses each */
+  /* 9d - Gallery corridor: four framed photos on a 3D wall; the camera dollies along and focuses each */
   function P9Gallery() {
     const SHOT = 4200;
     const {
@@ -35885,6 +37359,36 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     }, p[5]))));
   }
+  const mobStack = (w, W, H, bg, id, ref, el) => /*#__PURE__*/React.createElement("section", {
+    id: id,
+    ref: ref,
+    style: {
+      position: 'relative',
+      width: '100%',
+      background: bg,
+      overflow: 'hidden'
+    }
+  }, [[56, 540], [540, 740]].map(([x, cw], k) => {
+    const s = w / cw;
+    return /*#__PURE__*/React.createElement("div", {
+      key: k,
+      style: {
+        position: 'relative',
+        height: Math.round(H * s),
+        overflow: 'hidden'
+      }
+    }, /*#__PURE__*/React.createElement("div", {
+      style: {
+        position: 'absolute',
+        left: 0,
+        top: 0,
+        width: W,
+        height: H,
+        transform: 'scale(' + s + ') translateX(' + -x + 'px)',
+        transformOrigin: '0 0'
+      }
+    }, el));
+  }));
   function ReelHome(props) {
     const ref = React.useRef();
     const [w, setW] = React.useState(1280);
@@ -35895,14 +37399,13 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       setW(el.clientWidth);
       return () => ro.disconnect();
     }, []);
-    if (w < 900 && window.HpWall) return /*#__PURE__*/React.createElement("div", {
+    if (w < 900 && window.ProjectsMobile) return /*#__PURE__*/React.createElement("div", {
       ref: ref,
+      id: "projects",
       style: {
         width: '100%'
       }
-    }, /*#__PURE__*/React.createElement(window.HpWall, _extends({
-      fluid: true
-    }, props)));
+    }, /*#__PURE__*/React.createElement(window.ProjectsMobile, props));
     const sc = Math.min(1.25, w / W);
     return /*#__PURE__*/React.createElement("section", {
       id: "projects",
@@ -35928,13 +37431,13 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, /*#__PURE__*/React.createElement(P9Reel, props)));
   }
   window.ReelHome = ReelHome;
-  window.PROJECTS_VARIANTS = [['9a', 'Film reel v3', P9Reel, 'Letterbox opens; each project arrives with a glowing diagonal wipe and a rack-focus pull, the camera drifts in subtle 3D, a warm-teal light leak sweeps across, and a cursor spotlight + “PAUSED” ring follow the pointer. Titles settle word-by-word with a colour split; filmstrip tilts on hover and shows live progress.'], ['9b', '3D card stack', P9Stack, 'Session photos stacked in 3D depth — the front card flies off to the left and recycles to the back, while details and the headline stat update alongside.'], ['9c', 'Split shutters', P9Shutter, 'The photo turns over in eight 3D shutters to reveal each project, with a giant outlined index number and staged details.'], ['9d', 'Gallery corridor', P9Gallery, 'Four framed photos hang on a 3D gallery wall; the camera dollies along and focuses each one in turn, with a spotlight above.']];
+  window.PROJECTS_VARIANTS = [['9a', 'Film reel v3', P9Reel, 'Letterbox opens; each project arrives with a glowing diagonal wipe and a rack-focus pull, the camera drifts in subtle 3D, a warm-teal light leak sweeps across, and a cursor spotlight + “PAUSED” ring follow the pointer. Titles settle word-by-word with a colour split; filmstrip tilts on hover and shows live progress.'], ['9b', '3D card stack', P9Stack, 'Session photos stacked in 3D depth - the front card flies off to the left and recycles to the back, while details and the headline stat update alongside.'], ['9c', 'Split shutters', P9Shutter, 'The photo turns over in eight 3D shutters to reveal each project, with a giant outlined index number and staged details.'], ['9d', 'Gallery corridor', P9Gallery, 'Four framed photos hang on a 3D gallery wall; the camera dollies along and focuses each one in turn, with a spotlight above.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/ProjectsCinematicVariants.jsx", error: String((e && e.message) || e) }); }
 
 // ui_kits/website/ProjectsDeck.jsx
 try { (() => {
-/* Projects page — "Card deck" scroll section (1c from ProjectsGridIterations.html). Needs gsap + ScrollTrigger. */
+/* Projects page - "Card deck" scroll section (1c from ProjectsGridIterations.html). Needs gsap + ScrollTrigger. */
 (() => {
   const CSS_HOT = ".stk .pc.hot{border-color:rgba(68,224,226,.7)!important;box-shadow:0 0 0 1px rgba(68,224,226,.4),0 0 30px rgba(68,224,226,.25)!important}";
   const CSS0 = ".pc{position:relative;overflow:hidden;background:var(--surface-1);border:1px solid var(--border-1);display:flex;flex-direction:column;gap:14px;padding:24px;min-height:200px;box-sizing:border-box}\n.pc .tp{display:flex;justify-content:space-between;align-items:center}.pc .n{font:700 14px/1 var(--font-mono);color:var(--fg-accent)}\n.pc .k{padding:5px 10px;font:700 11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--surface-2,#1A2A2C);color:var(--fg-2)}.pc .k.c{color:#44E0E2;background:rgba(68,224,226,.1)}\n.pc .t{font:var(--text-h3);color:var(--fg-1);text-wrap:balance}.pc .d{margin:0;font-size:15px;line-height:1.5;color:var(--fg-2);text-wrap:pretty}.pc .o{margin-top:auto;padding-top:14px;border-top:1px solid var(--border-1);color:var(--fg-3);font-size:13px;display:flex;justify-content:space-between;gap:10px}.pc .o span:first-child{font:700 11px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-accent)}\n.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}.w>span{display:inline-block}\n/* 1c */\n.stk{position:relative;z-index:1;height:calc(100vh - 64px);overflow:hidden;background:var(--ink-950);border-top:1px solid #23302F;border-bottom:1px solid #23302F;perspective:1400px}\n.stk .pc{position:absolute;left:58%;top:50%;width:min(520px,86vw);height:320px;margin:-160px 0 0 calc(min(520px,86vw)/-2);box-shadow:0 40px 80px rgba(0,0,0,.5);transform-origin:50% 100%}.stk .pc .t{font-size:30px}.stk .pc .d{font-size:16px}.stk .pc .n{font-size:16px}\n.stk .side{position:absolute;left:clamp(24px,5vw,64px);top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:12px;width:220px}\n.stk .cw{height:76px;overflow:hidden}.stk .side b{display:block;font:700 76px/1 var(--font-display,serif);color:#44E0E2}.stk .of{font:700 12px var(--font-mono);letter-spacing:.12em;color:var(--fg-3)}\n.stk .pv{width:2px;height:120px;background:var(--border-1);position:relative}.stk .pv i{position:absolute;inset:0;background:#44E0E2;transform-origin:top;transform:scaleY(0);box-shadow:0 0 10px rgba(68,224,226,.6)}\n.stk .cur{display:flex;flex-direction:column;gap:6px}.stk .ck{font:700 11px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:#44E0E2}.stk .co{font:600 15px/1.35 var(--font-sans);color:var(--fg-2)}\n.stk .bgw{position:absolute;left:58%;top:50%;transform:translate(-50%,-50%);font:700 clamp(120px,18vw,260px)/1 var(--font-display,serif);color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.1);white-space:nowrap;pointer-events:none}.stk .bgw span{display:inline-block}\n.stk .glw{position:absolute;left:58%;top:50%;width:700px;height:700px;margin:-350px;border-radius:50%;background:radial-gradient(closest-side,rgba(68,224,226,.14),transparent 70%);pointer-events:none}\n@media(max-width:1100px){.stk .pc{left:62%!important}.stk .bgw,.stk .glw{left:62%}}@media(max-width:760px){.stk .side{display:none}.stk .pc{left:50%!important}}";
@@ -36230,7 +37733,7 @@ try { (() => {
 
 // ui_kits/website/ProjectsGridFx.js
 try { (() => {
-/* Projects grid — GSAP scroll reveals, column parallax, 3D hover tilt + spotlight, Flip on filter. */
+/* Projects grid - GSAP scroll reveals, column parallax, 3D hover tilt + spotlight, Flip on filter. */
 (() => {
   const css = `#projects .pj-card{position:relative;overflow:hidden;transform-style:preserve-3d;will-change:transform;transition:border-color .3s}
 #projects .pj-card:hover{border-color:rgba(68,224,226,.55)!important}
@@ -36472,7 +37975,7 @@ try { (() => {
 
 // ui_kits/website/ProjectsHero1d.jsx
 try { (() => {
-/* Projects page hero — 1d "Sphere" (from ProjectsHeroIterations.html). Needs gsap + ScrollTrigger globally. */
+/* Projects page hero - 1d "Sphere" (from ProjectsHeroIterations.html). Needs gsap + ScrollTrigger globally. */
 (() => {
   const IMG = ['https://nkisi.in/wp-content/uploads/elementor/thumbs/pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg', 'https://nkisi.in/wp-content/uploads/elementor/thumbs/people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg', 'https://nkisi.in/wp-content/uploads/elementor/thumbs/0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp', 'https://nkisi.in/wp-content/uploads/elementor/thumbs/pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg', 'https://nkisi.in/wp-content/uploads/elementor/thumbs/a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg', 'https://nkisi.in/wp-content/uploads/elementor/thumbs/g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
   const P = [['Confederation of Indian Industry (CII)', 'Team building · 12+ companies', 'Corporate'], ['Christ University, Bengaluru', 'Branding workshop', 'Academic'], ['Kongu Business School, Erode', 'Ad-strategies workshop', 'Academic'], ['SRM University, Chennai', 'Branding workshop', 'Academic'], ['One School of Business', 'Marketing workshop', 'Academic'], ['Milton Roy India Pvt Ltd', 'Team building · 120 employees', 'Corporate'], ['New Horizon College of Engineering', 'Outbound training · 180 students', 'Academic'], ['Knowledge Institute of Technology', 'Freshers induction · 550+', 'Academic'], ['Velalar College of Engineering', 'Branding workshop', 'Academic'], ['Sri Krishna College of Engineering', 'Guest lecture', 'Academic'], ['Shri Shanmugha College of Engineering', 'Freshers induction', 'Academic'], ['Nandha College of Engineering', 'Guest lecture', 'Academic'], ['Gnanamani College of Technology', 'Soft skill training', 'Academic'], ['Muthayammal Engineering College', 'Workshop', 'Academic'], ["Idhaya Women's College", 'Guest lecture', 'Academic'], ['St. Francis College, Bengaluru', 'Guest lecture', 'Academic'], ['National College', 'Guest lecture', 'Academic']];
@@ -36859,7 +38362,7 @@ ${X}.dinfo .k{font:700 11px var(--font-mono);letter-spacing:.1em;text-transform:
 
 // ui_kits/website/ProjectsScrollVariants.js
 try { (() => {
-/* Work page — "Project by project" GSAP scroll iterations A–D. Needs gsap + ScrollTrigger. */
+/* Work page - "Project by project" GSAP scroll iterations A-D. Needs gsap + ScrollTrigger. */
 (() => {
   const P = [['Confederation of Indian Industry (CII)', 'Corporate Team Building Activity for 12+ companies around Tamil Nadu', 'Corporate'], ['Christ University, Bengaluru', 'Branding workshop for Graduates', 'Academic'], ['Kongu Business School, Erode', 'Ad-Strategies Workshop', 'Academic'], ['SRM University, Chennai', 'Branding Workshop', 'Academic'], ['One School of Business', 'Marketing Workshop', 'Academic'], ['Milton Roy India Pvt Ltd, Chennai', 'Corporate Team Building Activity for 120 Employees', 'Corporate'], ['New Horizon College of Engineering, Bengaluru', 'Outbound Training for 180 students', 'Academic'], ['Knowledge Institute of Technology, Salem', 'Freshers Induction Program for 550+ students', 'Academic'], ['Velalar College of Engineering & Technology', 'Branding workshop', 'Academic'], ['Sri Krishna College of Engineering', 'Guest Lecture', 'Academic'], ['Shri Shanmugha College of Engineering', 'Freshers Induction Program', 'Academic'], ['Nandha College of Engineering, Erode', 'Guest Lecture', 'Academic'], ['Gnanamani College of Technology', 'Soft skill Training', 'Academic'], ['Muthayammal Engineering College, Namakkal', 'Workshop', 'Academic'], ["Idhaya Women's College", 'Guest Lecture', 'Academic'], ['St. Francis College, Bengaluru', 'Guest Lecture', 'Academic'], ['National College', 'Guest Lecture', 'Academic']];
   const N = P.length,
@@ -36912,7 +38415,7 @@ try { (() => {
     };
   }
 
-  /* A — Horizontal rail: pinned, cards travel right→left; centre card lifts, giant category word parallaxes */
+  /* A - Horizontal rail: pinned, cards travel right→left; centre card lifts, giant category word parallaxes */
   function A(root) {
     root.innerHTML = `<div class="bgw"><span>Corporate</span></div>${hud()}<div class="trk">${P.map((p, i) => card(p, i)).join('')}</div>`;
     const trk = $('.trk', root),
@@ -36975,7 +38478,7 @@ try { (() => {
     render();
   }
 
-  /* B — Spotlight index: scrubbed name list on the left, active card wipes up on the right */
+  /* B - Spotlight index: scrubbed name list on the left, active card wipes up on the right */
   function B(root) {
     root.innerHTML = `<div class="lst"><div class="lw">${P.map((p, i) => `<div class="li"><span>${nn(i)}</span>${split(p[0])[0]}</div>`).join('')}</div></div><div class="stg">${P.map((p, i) => card(p, i)).join('')}</div><div class="big"><b class="bn">01</b><span>/${N}</span></div>`;
     const lw = $('.lw', root),
@@ -37039,7 +38542,7 @@ try { (() => {
     li[0].classList.add('on');
   }
 
-  /* C — Stacking panels: each project pins full-width, the next slides over and pushes the last back */
+  /* C - Stacking panels: each project pins full-width, the next slides over and pushes the last back */
   function C(root) {
     root.innerHTML = P.map((p, i) => {
       const [nm, pl] = split(p[0]);
@@ -37083,7 +38586,7 @@ try { (() => {
     });
   }
 
-  /* D — Depth tunnel: cards fly out of the distance, alternating sides, past the viewer */
+  /* D - Depth tunnel: cards fly out of the distance, alternating sides, past the viewer */
   function D(root) {
     root.innerHTML = `${hud()}<div class="tun">${P.map((p, i) => card(p, i)).join('')}</div>`;
     const cs = $$('.pc', root),
@@ -37155,9 +38658,9 @@ try { (() => {
 
 // ui_kits/website/ProjectsStickySplit.js
 try { (() => {
-/* Work page — "Project by project" · E Sticky split (v9). Needs gsap + ScrollTrigger. */
+/* Work page - "Project by project" · E Sticky split (v9). Needs gsap + ScrollTrigger. */
 (() => {
-  const CSS = "#pjss .cue{font:700 12px/1 var(--font-mono);letter-spacing:.2em;color:var(--fg-3)}\n#pjss .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#pjss .h2{margin:0;font:var(--text-display);font-size:clamp(34px,4.4vw,60px);line-height:1.04;color:var(--fg-1);text-wrap:balance}\n#pjss .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase;white-space:nowrap}\n#pjss .tag{font:700 10px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;padding:6px 8px;border:1px solid var(--border-2);color:var(--fg-2);white-space:nowrap}#pjss .tag.c{border-color:#44E0E2;color:#44E0E2}\n#pjss .ty{font:700 10px/1 var(--font-mono);letter-spacing:.14em;color:#44E0E2;text-transform:uppercase}\n#pjss .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}\n#pjss .sec{position:relative;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#pjss .shd{display:flex;flex-direction:column;gap:14px;max-width:1280px;margin:0 auto;padding:88px var(--gutter,32px) 40px;box-sizing:border-box}\n#pjss .ln{display:block;overflow:hidden}#pjss .ln>span{display:block}\n\n#pjss .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6vw;max-width:1280px;margin:0 auto;padding:0 var(--gutter,32px);box-sizing:border-box}\n#pjss .vis{position:sticky;top:64px;height:calc(100vh - 64px);display:flex;align-items:center}#pjss .ctr{perspective:900px}\n#pjss .frame{position:relative;width:100%;height:min(74vh,680px);overflow:hidden;background:radial-gradient(120% 90% at 50% 45%,#0c1d20,#050c0d 70%);border:1px solid var(--border-1);transition:box-shadow .8s,border-color .8s}\n#pjss .frame.corp{border-color:rgba(68,224,226,.45);box-shadow:0 0 70px rgba(68,224,226,.12)}\n#pjss .ctr{position:absolute;inset:0;display:grid;place-items:center}#pjss .ctr>*{grid-area:1/1}\n#pjss .arc{width:min(78%,440px);aspect-ratio:1;overflow:visible}#pjss .arc circle{fill:none}#pjss .arc .tr{stroke:rgba(68,224,226,.12);stroke-width:1}#pjss .arc .pg{stroke:#44E0E2;stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(68,224,226,.7))}#pjss .arc .dt{fill:rgba(255,255,255,.25);transition:fill .4s}#pjss .arc .dt.on{fill:#44E0E2}#pjss .arc .dt.done{fill:rgba(68,224,226,.55)}\n#pjss .frame:before{content:\"\";position:absolute;inset:0;background-image:radial-gradient(rgba(68,224,226,.14) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask:radial-gradient(70% 60% at 50% 48%,#000 20%,transparent 75%);mask:radial-gradient(70% 60% at 50% 48%,#000 20%,transparent 75%);pointer-events:none}\n#pjss .crn{position:absolute;width:16px;height:16px;z-index:3;border:0 solid rgba(68,224,226,.7)}#pjss .crn.a{left:10px;top:10px;border-left-width:1px;border-top-width:1px}#pjss .crn.b{right:10px;top:10px;border-right-width:1px;border-top-width:1px}#pjss .crn.c{left:10px;bottom:10px;border-left-width:1px;border-bottom-width:1px}#pjss .crn.d{right:10px;bottom:10px;border-right-width:1px;border-bottom-width:1px}\n#pjss .tks{width:min(92%,520px);aspect-ratio:1;overflow:visible}#pjss .tks line{stroke:rgba(68,224,226,.22);stroke-width:1}#pjss .tks line.mj{stroke:rgba(68,224,226,.5)}\n#pjss .arc .tail{stroke:#fff;stroke-width:2.5;stroke-linecap:round;filter:drop-shadow(0 0 8px #44E0E2)}#pjss .arc .sat{fill:#fff;filter:drop-shadow(0 0 6px #44E0E2) drop-shadow(0 0 14px #44E0E2)}\n#pjss .lgw{position:relative;width:100%}#pjss .shn{position:absolute;inset:0;pointer-events:none;-webkit-mask:url(../../assets/nkisi-mark.png) center/contain no-repeat;mask:url(../../assets/nkisi-mark.png) center/contain no-repeat;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.95) 50%,transparent 65%) no-repeat;background-size:250% 100%;background-position:150% 0}\n#pjss .ring2{width:min(58%,330px);aspect-ratio:1;border:1px dashed rgba(68,224,226,.18);border-radius:50%}\n#pjss .halo{width:min(46%,260px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(68,224,226,.22),transparent 65%)}\n#pjss .pulse{width:min(46%,260px);aspect-ratio:1;border-radius:50%;border:1px solid #44E0E2;opacity:0}\n#pjss .lg{width:min(34%,190px)}#pjss .lg img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 24px rgba(68,224,226,.3))}\n#pjss .cap{position:absolute;left:24px;right:24px;top:22px;z-index:3;display:flex;justify-content:space-between;gap:12px}\n#pjss .cap .sw{height:12px;overflow:hidden;display:block}#pjss .cap .sw>span{display:flex;flex-direction:column}#pjss .cap .sw>span>span{height:12px;font:700 11px/12px var(--font-mono);letter-spacing:.16em;color:var(--fg-2);text-transform:uppercase;white-space:nowrap}\n#pjss .big{position:absolute;left:24px;bottom:20px;z-index:3;display:flex;align-items:flex-end;gap:10px;font:700 clamp(56px,6.4vw,96px)/1 var(--font-mono);color:#fff}\n#pjss .big .roll{height:1em;overflow:hidden;display:block}#pjss .big .roll>span{display:flex;flex-direction:column}#pjss .big small{font-size:14px;color:var(--fg-3);padding-bottom:10px;letter-spacing:.14em}\n#pjss .nx{position:absolute;right:24px;bottom:26px;z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:6px;max-width:44%;text-align:right}#pjss .nx b{font:600 14px/1.3 var(--font-sans);color:#fff}\n#pjss .lst{padding:24vh 0 22vh}\n#pjss .it{position:relative;min-height:56vh;display:flex;flex-direction:column;justify-content:center;gap:18px;cursor:pointer;padding-left:28px}\n#pjss .it:before{content:\"\";position:absolute;left:0;top:50%;width:1px;height:0;background:#44E0E2;transform:translateY(-50%);transition:height .9s cubic-bezier(.2,.8,.2,1)}#pjss .it.on:before{height:72%}\n#pjss .it .t{transition:color .5s}#pjss .it:not(.on) .t{color:rgba(255,255,255,.34)}#pjss .it:not(.on):hover .t{color:rgba(255,255,255,.55)}\n#pjss .it .rv{display:flex;flex-direction:column;gap:18px}\n#pjss .lgt{position:relative;z-index:3;height:14px;overflow:hidden;display:block;flex:none}#pjss .lg{display:flex;flex-direction:column;align-items:center;gap:16px}#pjss .lg img{will-change:transform}#pjss .lgt>span{display:flex;flex-direction:column;align-items:center}#pjss .lgt>span>span{height:14px;font:700 11px/14px var(--font-mono);letter-spacing:.2em;color:#44E0E2;text-transform:uppercase;white-space:nowrap}\n#pjss .it .n{display:flex;align-items:center;gap:12px;font:700 12px/1 var(--font-mono);letter-spacing:.16em;color:#44E0E2;text-transform:uppercase}#pjss .it .n:after{content:\"\";height:1px;flex:0 0 40px;background:currentColor;opacity:.5}\n#pjss .it .t{font:var(--text-display);font-size:clamp(30px,3.4vw,50px);line-height:1.05;color:#fff;text-wrap:balance}\n#pjss .it .t .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}#pjss .it .t .w>span{display:inline-block}\n#pjss .it p{margin:0;color:var(--fg-2);font-size:17px;line-height:1.65;max-width:460px;text-wrap:pretty}\n#pjss .it .fx{display:flex;gap:8px;flex-wrap:wrap}#pjss .it .fx span{padding:7px 10px;border:1px solid var(--border-1);font:600 12px/1 var(--font-sans);color:var(--fg-2)}\n#pjss .it .ft{display:flex;gap:28px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border-1);max-width:460px}#pjss .it .ft div{display:flex;flex-direction:column;gap:6px}#pjss .it .ft b{font:600 15px/1.2 var(--font-sans);color:#fff}\n#pjss .fin{min-height:56vh;display:flex;flex-direction:column;justify-content:center;gap:20px}#pjss .fin p{margin:0;color:var(--fg-2);font-size:17px;line-height:1.6;max-width:440px}\n#pjss .fin a{align-self:flex-start;display:inline-flex;align-items:center;height:52px;padding:0 24px;background:#44E0E2;color:#04191A;text-decoration:none;font:600 15px var(--font-sans);transition:box-shadow .3s}#pjss .fin a:hover{box-shadow:0 0 0 5px rgba(68,224,226,.2)}\n#pjss .shd .lead{margin:0;color:var(--fg-2);font-size:17px;line-height:1.6;max-width:560px;text-wrap:pretty}#pjss .shd .lgd{display:flex;gap:20px;flex-wrap:wrap;font:700 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--fg-3)}#pjss .shd .lgd b{color:#44E0E2;margin-right:6px}#pjss .shd kbd{font:inherit;padding:3px 6px;border:1px solid var(--border-2);color:var(--fg-2)}\n.pjss-rail{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .4s}.pjss-rail.show{opacity:1;pointer-events:auto}\n.pjss-rail button{all:unset;cursor:pointer;position:relative;display:flex;align-items:center;justify-content:flex-end;height:18px;width:40px}.pjss-rail i{display:block;height:1px;width:12px;background:rgba(255,255,255,.3);transition:width .4s cubic-bezier(.2,.8,.2,1),background .4s}.pjss-rail button.done i{background:rgba(68,224,226,.5)}.pjss-rail button.on i{width:32px;height:2px;background:#44E0E2}.pjss-rail button:hover i{width:24px;background:#fff}.pjss-rail button:focus-visible i{outline:1px solid #44E0E2;outline-offset:4px}\n.pjss-rail span{position:absolute;right:48px;white-space:nowrap;padding:7px 10px;background:rgba(3,8,9,.94);border:1px solid var(--border-1);font:600 12px/1 var(--font-sans);color:var(--fg-1);opacity:0;transform:translateX(6px);transition:opacity .25s,transform .25s;pointer-events:none}.pjss-rail button:hover span,.pjss-rail button:focus-visible span{opacity:1;transform:none}\n@media (min-width:861px){#pjss .split{padding-right:calc(var(--gutter,32px) + 64px)}}\n@media (max-width:860px){.pjss-rail{display:none}#pjss .split{grid-template-columns:1fr;gap:0}#pjss .vis{top:56px;height:46vh;z-index:2;background:#061012}#pjss .frame{height:42vh}#pjss .lst{padding:6vh 0 20vh}#pjss .it{min-height:56vh}}\n\n";
+  const CSS = "#pjss .cue{font:700 12px/1 var(--font-mono);letter-spacing:.2em;color:var(--fg-3)}\n#pjss .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#pjss .h2{margin:0;font:var(--text-display);font-size:clamp(34px,4.4vw,60px);line-height:1.04;color:var(--fg-1);text-wrap:balance}\n#pjss .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase;white-space:nowrap}\n#pjss .tag{font:700 10px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;padding:6px 8px;border:1px solid var(--border-2);color:var(--fg-2);white-space:nowrap}#pjss .tag.c{border-color:#44E0E2;color:#44E0E2}\n#pjss .ty{font:700 10px/1 var(--font-mono);letter-spacing:.14em;color:#44E0E2;text-transform:uppercase}\n#pjss .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}\n#pjss .sec{position:relative;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#pjss .shd{display:flex;flex-direction:column;gap:14px;max-width:1280px;margin:0 auto;padding:88px var(--gutter,32px) 40px;box-sizing:border-box}\n#pjss .ln{display:block;overflow:hidden}#pjss .ln>span{display:block}\n\n#pjss .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6vw;max-width:1280px;margin:0 auto;padding:0 var(--gutter,32px);box-sizing:border-box}\n#pjss .vis{position:sticky;top:64px;height:calc(100vh - 64px);display:flex;align-items:center}#pjss .ctr{perspective:900px}\n#pjss .frame{position:relative;width:100%;height:min(74vh,680px);overflow:hidden;background:radial-gradient(120% 90% at 50% 45%,#0c1d20,#050c0d 70%);border:1px solid var(--border-1);transition:box-shadow .8s,border-color .8s}\n#pjss .frame.corp{border-color:rgba(68,224,226,.45);box-shadow:0 0 70px rgba(68,224,226,.12)}\n#pjss .ctr{position:absolute;inset:0;display:grid;place-items:center}#pjss .ctr>*{grid-area:1/1}\n#pjss .arc{width:min(78%,440px);aspect-ratio:1;overflow:visible}#pjss .arc circle{fill:none}#pjss .arc .tr{stroke:rgba(68,224,226,.12);stroke-width:1}#pjss .arc .pg{stroke:#44E0E2;stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(68,224,226,.7))}#pjss .arc .dt{fill:rgba(255,255,255,.25);transition:fill .4s}#pjss .arc .dt.on{fill:#44E0E2}#pjss .arc .dt.done{fill:rgba(68,224,226,.55)}\n#pjss .frame:before{content:\"\";position:absolute;inset:0;background-image:radial-gradient(rgba(68,224,226,.14) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask:radial-gradient(70% 60% at 50% 48%,#000 20%,transparent 75%);mask:radial-gradient(70% 60% at 50% 48%,#000 20%,transparent 75%);pointer-events:none}\n#pjss .crn{position:absolute;width:16px;height:16px;z-index:3;border:0 solid rgba(68,224,226,.7)}#pjss .crn.a{left:10px;top:10px;border-left-width:1px;border-top-width:1px}#pjss .crn.b{right:10px;top:10px;border-right-width:1px;border-top-width:1px}#pjss .crn.c{left:10px;bottom:10px;border-left-width:1px;border-bottom-width:1px}#pjss .crn.d{right:10px;bottom:10px;border-right-width:1px;border-bottom-width:1px}\n#pjss .tks{width:min(92%,520px);aspect-ratio:1;overflow:visible}#pjss .tks line{stroke:rgba(68,224,226,.22);stroke-width:1}#pjss .tks line.mj{stroke:rgba(68,224,226,.5)}\n#pjss .arc .tail{stroke:#fff;stroke-width:2.5;stroke-linecap:round;filter:drop-shadow(0 0 8px #44E0E2)}#pjss .arc .sat{fill:#fff;filter:drop-shadow(0 0 6px #44E0E2) drop-shadow(0 0 14px #44E0E2)}\n#pjss .lgw{position:relative;width:100%}#pjss .shn{position:absolute;inset:0;pointer-events:none;-webkit-mask:url(../../assets/nkisi-mark.png) center/contain no-repeat;mask:url(../../assets/nkisi-mark.png) center/contain no-repeat;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.95) 50%,transparent 65%) no-repeat;background-size:250% 100%;background-position:150% 0}\n#pjss .ring2{width:min(58%,330px);aspect-ratio:1;border:1px dashed rgba(68,224,226,.18);border-radius:50%}\n#pjss .halo{width:min(46%,260px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(68,224,226,.22),transparent 65%)}\n#pjss .pulse{width:min(46%,260px);aspect-ratio:1;border-radius:50%;border:1px solid #44E0E2;opacity:0}\n#pjss .lg{width:min(34%,190px)}#pjss .lg img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 24px rgba(68,224,226,.3))}\n#pjss .cap{position:absolute;left:24px;right:24px;top:22px;z-index:3;display:flex;justify-content:space-between;gap:12px}\n#pjss .cap .sw{height:12px;overflow:hidden;display:block}#pjss .cap .sw>span{display:flex;flex-direction:column}#pjss .cap .sw>span>span{height:12px;font:700 11px/12px var(--font-mono);letter-spacing:.16em;color:var(--fg-2);text-transform:uppercase;white-space:nowrap}\n#pjss .big{position:absolute;left:24px;bottom:20px;z-index:3;display:flex;align-items:flex-end;gap:10px;font:700 clamp(56px,6.4vw,96px)/1 var(--font-mono);color:#fff}\n#pjss .big .roll{height:1em;overflow:hidden;display:block}#pjss .big .roll>span{display:flex;flex-direction:column}#pjss .big small{font-size:14px;color:var(--fg-3);padding-bottom:10px;letter-spacing:.14em}\n#pjss .nx{position:absolute;right:24px;bottom:26px;z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:6px;max-width:44%;text-align:right}#pjss .nx b{font:600 14px/1.3 var(--font-sans);color:#fff}\n#pjss .lst{padding:24vh 0 22vh}\n#pjss .it{position:relative;min-height:56vh;display:flex;flex-direction:column;justify-content:center;gap:18px;cursor:pointer;padding-left:28px}\n#pjss .it:before{content:\"\";position:absolute;left:0;top:50%;width:1px;height:0;background:#44E0E2;transform:translateY(-50%);transition:height .9s cubic-bezier(.2,.8,.2,1)}#pjss .it.on:before{height:72%}\n#pjss .it .t{transition:color .5s}#pjss .it:not(.on) .t{color:rgba(255,255,255,.34)}#pjss .it:not(.on):hover .t{color:rgba(255,255,255,.55)}\n#pjss .it .rv{display:flex;flex-direction:column;gap:18px}\n#pjss .lgt{position:relative;z-index:3;height:14px;overflow:hidden;display:block;flex:none}#pjss .lg{display:flex;flex-direction:column;align-items:center;gap:16px}#pjss .lg img{will-change:transform}#pjss .lgt>span{display:flex;flex-direction:column;align-items:center}#pjss .lgt>span>span{height:14px;font:700 11px/14px var(--font-mono);letter-spacing:.2em;color:#44E0E2;text-transform:uppercase;white-space:nowrap}\n#pjss .it .n{display:flex;align-items:center;gap:12px;font:700 12px/1 var(--font-mono);letter-spacing:.16em;color:#44E0E2;text-transform:uppercase}#pjss .it .n:after{content:\"\";height:1px;flex:0 0 40px;background:currentColor;opacity:.5}\n#pjss .it .t{font:var(--text-display);font-size:clamp(30px,3.4vw,50px);line-height:1.05;color:#fff;text-wrap:balance}\n#pjss .it .t .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}#pjss .it .t .w>span{display:inline-block}\n#pjss .it p{margin:0;color:var(--fg-2);font-size:17px;line-height:1.65;max-width:460px;text-wrap:pretty}\n#pjss .it .fx{display:flex;gap:8px;flex-wrap:wrap}#pjss .it .fx span{padding:7px 10px;border:1px solid var(--border-1);font:600 12px/1 var(--font-sans);color:var(--fg-2)}\n#pjss .it .ft{display:flex;gap:28px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border-1);max-width:460px}#pjss .it .ft div{display:flex;flex-direction:column;gap:6px}#pjss .it .ft b{font:600 15px/1.2 var(--font-sans);color:#fff}\n#pjss .fin{min-height:56vh;display:flex;flex-direction:column;justify-content:center;gap:20px}#pjss .fin p{margin:0;color:var(--fg-2);font-size:17px;line-height:1.6;max-width:440px}\n#pjss .fin a{align-self:flex-start;display:inline-flex;align-items:center;height:52px;padding:0 24px;background:#44E0E2;color:#04191A;text-decoration:none;font:600 15px var(--font-sans);transition:box-shadow .3s}#pjss .fin a:hover{box-shadow:0 0 0 5px rgba(68,224,226,.2)}\n#pjss .shd .lead{margin:0;color:var(--fg-2);font-size:17px;line-height:1.6;max-width:560px;text-wrap:pretty}#pjss .shd .lgd{display:flex;gap:20px;flex-wrap:wrap;font:700 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--fg-3)}#pjss .shd .lgd b{color:#44E0E2;margin-right:6px}#pjss .shd kbd{font:inherit;padding:3px 6px;border:1px solid var(--border-2);color:var(--fg-2)}\n.pjss-rail{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .4s}.pjss-rail.show{opacity:1;pointer-events:auto}\n.pjss-rail button{all:unset;cursor:pointer;position:relative;display:flex;align-items:center;justify-content:flex-end;height:18px;width:40px}.pjss-rail i{display:block;height:1px;width:12px;background:rgba(255,255,255,.3);transition:width .4s cubic-bezier(.2,.8,.2,1),background .4s}.pjss-rail button.done i{background:rgba(68,224,226,.5)}.pjss-rail button.on i{width:32px;height:2px;background:#44E0E2}.pjss-rail button:hover i{width:24px;background:#fff}.pjss-rail button:focus-visible i{outline:1px solid #44E0E2;outline-offset:4px}\n.pjss-rail span{position:absolute;right:48px;white-space:nowrap;padding:7px 10px;background:rgba(3,8,9,.94);border:1px solid var(--border-1);font:600 12px/1 var(--font-sans);color:var(--fg-1);opacity:0;transform:translateX(6px);transition:opacity .25s,transform .25s;pointer-events:none}.pjss-rail button:hover span,.pjss-rail button:focus-visible span{opacity:1;transform:none}\n@media (min-width:861px){#pjss .split{padding-right:calc(var(--gutter,32px) + 64px)}}\n@media (max-width:860px){.pjss-rail{display:none}#pjss .split{grid-template-columns:1fr;gap:0}#pjss .vis{top:64px;height:42vh;z-index:2;background:#061012}#pjss .frame{height:38vh}#pjss .lst{padding:6vh 0 20vh}#pjss .it{min-height:56vh}}\n\n";
   let LN = null;
   const initLN = () => {
     if (LN) return;
@@ -37235,14 +38738,14 @@ try { (() => {
   /* C */
   window.__pjssInit = el => {
     const CP = {
-      'Team Building': ['Experiential activities that build trust, communication and collaboration across teams — learning by doing, not by lecture.', ['Collaboration', 'Trust', 'Communication']],
+      'Team Building': ['Experiential activities that build trust, communication and collaboration across teams - learning by doing, not by lecture.', ['Collaboration', 'Trust', 'Communication']],
       'Outbound Training': ['Outdoor experiential learning that develops leadership, resilience and team spirit beyond the classroom.', ['Leadership', 'Resilience', 'Teamwork']],
       'Induction Program': ['A structured welcome that helps freshers settle in, set clear goals and build campus-ready skills from day one.', ['Orientation', 'Goal setting', 'Confidence']],
       'Guest Lecture': ['An interactive session that connects classroom learning with real industry practice and career thinking.', ['Industry insight', 'Career readiness']],
       'Soft-skill Training': ['Practical training in communication, presentation and interpersonal skills for professional life.', ['Communication', 'Presentation', 'Interpersonal']],
       'Workshop': ['A hands-on, experiential workshop focused on applied skills that participants can use immediately.', ['Applied skills', 'Hands-on']]
     };
-    const WK = w => /brand/i.test(w) ? ['A hands-on workshop on positioning, personal presence and storytelling — how to build a brand people remember.', ['Positioning', 'Storytelling', 'Presence']] : /ad-strateg/i.test(w) ? ['Practical sessions on planning, creating and measuring advertising campaigns that deliver results.', ['Campaign planning', 'Creative', 'Measurement']] : /marketing/i.test(w) ? ['Core marketing thinking applied to real cases — audience, offer and message.', ['Audience', 'Offer', 'Messaging']] : CP.Workshop;
+    const WK = w => /brand/i.test(w) ? ['A hands-on workshop on positioning, personal presence and storytelling - how to build a brand people remember.', ['Positioning', 'Storytelling', 'Presence']] : /ad-strateg/i.test(w) ? ['Practical sessions on planning, creating and measuring advertising campaigns that deliver results.', ['Campaign planning', 'Creative', 'Measurement']] : /marketing/i.test(w) ? ['Core marketing thinking applied to real cases - audience, offer and message.', ['Audience', 'Offer', 'Messaging']] : CP.Workshop;
     const cp = p => typ(p[1]) === 'Workshop' ? WK(p[1]) : CP[typ(p[1])];
     const SC = w => {
       const m = w.match(/(\d+\+?)\s*(companies|employees|students)/i);
@@ -37267,7 +38770,7 @@ try { (() => {
       const [d, f] = cp(p),
         s = SC(p[1]);
       return `<article class="it" data-k="${i}"><span class="n">${nn(i)} · ${typ(p[1])}</span><h3 class="t" style="margin:0">${p[0].split(' ').map(w => `<span class="w"><span>${w}</span></span>`).join(' ')}</h3><div class="rv"><p>${d}</p><div class="fx">${f.map(x => `<span>${x}</span>`).join('')}</div><div class="ft"><div><span class="mono">Programme</span><b>${p[1]}</b></div><div><span class="mono">Location</span><b>${LOC(p[0])}</b></div>${s ? `<div><span class="mono">Scale</span><b>${s}</b></div>` : ''}</div></div></article>`;
-    }).join('')}<div class="fin"><span class="mono">${N} programmes · Corporate &amp; Academic</span><h3 class="h2" style="font-size:clamp(30px,3.4vw,48px)">Your programme could be next.</h3><p>Experiential training for students and teams — designed around your goals.</p><a href="mailto:born2manifestskills@gmail.com?subject=New%20programme%20enquiry">Work with us →</a></div></div></div>`;
+    }).join('')}<div class="fin"><span class="mono">${N} programmes · Corporate &amp; Academic</span><h3 class="h2" style="font-size:clamp(30px,3.4vw,48px)">Your programme could be next.</h3><p>Experiential training for students and teams - designed around your goals.</p><a href="mailto:born2manifestskills@gmail.com?subject=New%20programme%20enquiry">Work with us →</a></div></div></div>`;
     revealHead(el);
     const its = $$('.it', el),
       roll = $('.roll>span', el),
@@ -37949,7 +39452,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   });
 
-  /* 2a — Cinema coverflow v2: staggered fly-in, depth-of-field, spotlight, glossy floor, drag + progress */
+  /* 2a - Cinema coverflow v2: staggered fly-in, depth-of-field, spotlight, glossy floor, drag + progress */
   const DUSTF = Array.from({
     length: 40
   }, (_, i) => {
@@ -38276,7 +39779,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))))));
   }
 
-  /* 2b — Zoom-through: full-bleed scenes stacked in depth; the camera flies through each */
+  /* 2b - Zoom-through: full-bleed scenes stacked in depth; the camera flies through each */
   function S2Zoom() {
     const [hold, setHold] = React.useState(false);
     const {
@@ -38439,7 +39942,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     })))));
   }
 
-  /* 2c — Venetian flip: the image panel turns over in 3D slats to reveal the next service */
+  /* 2c - Venetian flip: the image panel turns over in 3D slats to reveal the next service */
   const SL = 10,
     PW = 640,
     PH = 500;
@@ -38690,7 +40193,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, SV[shown].d)))));
   }
 
-  /* 2d — Helix: services climb a 3D spiral that turns and descends */
+  /* 2d - Helix: services climb a 3D spiral that turns and descends */
   function S2Helix() {
     const [hold, setHold] = React.useState(false);
     const {
@@ -38867,6 +40370,36 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       next: next
     }))));
   }
+  const mobStack = (w, W, H, bg, id, ref, el) => /*#__PURE__*/React.createElement("section", {
+    id: id,
+    ref: ref,
+    style: {
+      position: 'relative',
+      width: '100%',
+      background: bg,
+      overflow: 'hidden'
+    }
+  }, [[56, 540], [540, 740]].map(([x, cw], k) => {
+    const s = w / cw;
+    return /*#__PURE__*/React.createElement("div", {
+      key: k,
+      style: {
+        position: 'relative',
+        height: Math.round(H * s),
+        overflow: 'hidden'
+      }
+    }, /*#__PURE__*/React.createElement("div", {
+      style: {
+        position: 'absolute',
+        left: 0,
+        top: 0,
+        width: W,
+        height: H,
+        transform: 'scale(' + s + ') translateX(' + -x + 'px)',
+        transformOrigin: '0 0'
+      }
+    }, el));
+  }));
   function FlowHome(props) {
     const ref = React.useRef();
     const [w, setW] = React.useState(1280);
@@ -38877,14 +40410,13 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       setW(el.clientWidth);
       return () => ro.disconnect();
     }, []);
-    if (w < 900 && window.HsCube) return /*#__PURE__*/React.createElement("div", {
+    if (w < 900 && window.FlowMobile) return /*#__PURE__*/React.createElement("div", {
       ref: ref,
+      id: "services",
       style: {
         width: '100%'
       }
-    }, /*#__PURE__*/React.createElement(window.HsCube, _extends({
-      fluid: true
-    }, props)));
+    }, /*#__PURE__*/React.createElement(window.FlowMobile, props));
     const sc = Math.min(1.25, w / W);
     return /*#__PURE__*/React.createElement("section", {
       id: "services",
@@ -38911,7 +40443,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   }
   window.FlowHome = FlowHome;
   window.NK_SV = SV;
-  window.SERVICES_CINEMATIC_VARIANTS = [['2a', 'Cinema coverflow v2', S2Flow, 'Cards fly in from depth in a staggered wave onto a spotlit 3D stage with drifting dust, depth-of-field blur, glossy floor reflections and a light glint on the focused card. Drag/swipe, arrows or click to pick; hover pauses; progress bar on the active card.'], ['2b', 'Zoom-through', S2Zoom, 'Full-bleed service scenes stacked in depth — the camera flies through each one into the next, with giant outlined numerals. Click a service on the right to jump.'], ['2c', 'Venetian flip', S2Blinds, 'The image panel turns over in ten 3D slats with a teal light-bar sweeping across to reveal the next service; titles rise from masks.'], ['2d', 'Helix', S2Helix, 'Service cards spiral on a 3D helix that turns and descends to bring each one forward; details update alongside.']];
+  window.SERVICES_CINEMATIC_VARIANTS = [['2a', 'Cinema coverflow v2', S2Flow, 'Cards fly in from depth in a staggered wave onto a spotlit 3D stage with drifting dust, depth-of-field blur, glossy floor reflections and a light glint on the focused card. Drag/swipe, arrows or click to pick; hover pauses; progress bar on the active card.'], ['2b', 'Zoom-through', S2Zoom, 'Full-bleed service scenes stacked in depth - the camera flies through each one into the next, with giant outlined numerals. Click a service on the right to jump.'], ['2c', 'Venetian flip', S2Blinds, 'The image panel turns over in ten 3D slats with a teal light-bar sweeping across to reveal the next service; titles rise from masks.'], ['2d', 'Helix', S2Helix, 'Service cards spiral on a 3D helix that turns and descends to bring each one forward; details update alongside.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/ServicesCinematicVariants.jsx", error: String((e && e.message) || e) }); }
 
@@ -39116,7 +40648,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }
   })));
 
-  /* 3a — Trailer: letterbox, push-in, flash cuts, expanding title cards, light leak, grain */
+  /* 3a - Trailer: letterbox, push-in, flash cuts, expanding title cards, light leak, grain */
   function C3Trailer() {
     const SHOT = 4200;
     const {
@@ -39186,7 +40718,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
         color: 'var(--teal-300)',
         whiteSpace: 'nowrap'
       }
-    }, pad2(idx), " \u2014 ", v.k.toUpperCase()), /*#__PURE__*/React.createElement("span", {
+    }, pad2(idx), " - ", v.k.toUpperCase()), /*#__PURE__*/React.createElement("span", {
       style: {
         font: `800 ${Math.min(84, Math.round(1700 / v.t.length))}px/1 var(--font-display, serif)`,
         letterSpacing: `${-.02 + (1 - tIn) * .12 + push * .02}em`,
@@ -39257,7 +40789,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, "Enquire now")));
   }
 
-  /* 3b — Rack focus: focus pulls from the giant foreground title to the scene behind */
+  /* 3b - Rack focus: focus pulls from the giant foreground title to the scene behind */
   function C3Rack() {
     const SHOT = 4600;
     const {
@@ -39415,7 +40947,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     })));
   }
 
-  /* 3c — Anamorphic flare: a lens streak sweeps the dark stage and lights each card; RGB-split titles settle */
+  /* 3c - Anamorphic flare: a lens streak sweeps the dark stage and lights each card; RGB-split titles settle */
   function C3Flare() {
     const SHOT = 3800;
     const {
@@ -39574,7 +41106,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }), /*#__PURE__*/React.createElement(Vignette, null));
   }
 
-  /* 3d — Credits crawl: services roll up a tilted 3D plane like film credits; backdrop crossfades */
+  /* 3d - Credits crawl: services roll up a tilted 3D plane like film credits; backdrop crossfades */
   function C3Crawl() {
     const t = useT();
     const c = React.useRef({
@@ -39740,13 +41272,230 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       }
     }, "Hover to pause \xB7 click a title"), /*#__PURE__*/React.createElement(Button, null, "Enquire now")));
   }
-  window.SERVICES_CINEMATIC_VARIANTS_R2 = [['3a', 'Trailer', C3Trailer, 'Movie-trailer cut: letterbox bars, film grain, slow push-in, camera-shake flash cuts and title cards whose tracking tightens into focus, with a light leak sweeping each shot.'], ['3b', 'Rack focus', C3Rack, 'A camera focus pull: a giant outlined word sits sharp in the foreground, then focus racks to the scene behind as the service details resolve.'], ['3c', 'Anamorphic flare', C3Flare, 'A dark stage — a horizontal lens flare streaks across and lights each service card in 3D; the title lands with an RGB-split that settles.'], ['3d', 'Credits crawl', C3Crawl, 'Services roll up a tilted 3D plane like film credits while backdrops crossfade behind. Hover pauses; click a title.']];
+  window.SERVICES_CINEMATIC_VARIANTS_R2 = [['3a', 'Trailer', C3Trailer, 'Movie-trailer cut: letterbox bars, film grain, slow push-in, camera-shake flash cuts and title cards whose tracking tightens into focus, with a light leak sweeping each shot.'], ['3b', 'Rack focus', C3Rack, 'A camera focus pull: a giant outlined word sits sharp in the foreground, then focus racks to the scene behind as the service details resolve.'], ['3c', 'Anamorphic flare', C3Flare, 'A dark stage - a horizontal lens flare streaks across and lights each service card in 3D; the title lands with an RGB-split that settles.'], ['3d', 'Credits crawl', C3Crawl, 'Services roll up a tilted 3D plane like film credits while backdrops crossfade behind. Hover pauses; click a title.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/ServicesCinematicVariants2.jsx", error: String((e && e.message) || e) }); }
 
+// ui_kits/website/ServicesFlowMobile.js
+try { (() => {
+/* N'kisi - Home · Our Services, phone layout of the desktop "Cinema coverflow" (same cards, stage, motion). Needs gsap. */
+(() => {
+  const CSS = `#svm{position:relative;overflow:hidden;background:radial-gradient(ellipse 90% 50% at 50% 46%,#0C2426 0%,#061012 72%);padding:64px 0 56px;border-bottom:1px solid var(--border-1)}
+#svm .hd{padding:0 20px;display:flex;flex-direction:column;gap:14px;position:relative;z-index:3}
+#svm .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}
+#svm h2{margin:0;font:var(--text-display);font-size:clamp(36px,10vw,48px);line-height:1.04;color:var(--fg-1)}
+#svm .lead{margin:0;color:var(--fg-2);font-size:16px;line-height:1.6}
+#svm .cone{position:absolute;left:50%;top:120px;width:340px;height:560px;margin-left:-170px;background:conic-gradient(from 166deg at 50% 0%,transparent 0deg,rgba(140,237,237,.09) 12deg,rgba(140,237,237,.14) 14deg,rgba(140,237,237,.09) 16deg,transparent 28deg);pointer-events:none;z-index:1}
+#svm .dust i{position:absolute;width:3px;height:3px;border-radius:50%;background:#8CEDED;opacity:.2;pointer-events:none}
+#svm .stg{position:relative;height:330px;margin-top:36px;perspective:1100px;z-index:2;touch-action:pan-y}
+#svm .cd{position:absolute;left:50%;top:10px;width:270px;height:300px;margin-left:-135px;overflow:hidden;background:#071314;border:1px solid var(--border-1);box-shadow:0 30px 70px rgba(0,0,0,.6);will-change:transform;cursor:pointer}
+#svm .cd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#svm .cd:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,8,9,.92) 8%,rgba(3,8,9,.15) 60%)}
+#svm .cd.on{border-color:#44E0E2;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 40px rgba(68,224,226,.25)}
+#svm .tg{position:absolute;left:14px;top:14px;z-index:2;display:flex;gap:6px;align-items:center;padding:6px 9px;background:rgba(3,8,9,.75);color:#44E0E2;font:700 10px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase}
+#svm .ct{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;display:flex;flex-direction:column;gap:8px}
+#svm .ct .n{font:700 12px/1 var(--font-mono);color:#44E0E2}#svm .ct b{font:600 22px/1.15 'Zilla Slab',Georgia,serif;color:#fff;text-wrap:balance}
+#svm .gl{position:absolute;top:0;bottom:0;width:40%;left:-60%;z-index:3;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);pointer-events:none}
+#svm .flr{position:absolute;left:50%;top:300px;width:300px;height:40px;margin-left:-150px;background:radial-gradient(closest-side,rgba(68,224,226,.25),transparent);filter:blur(8px)}
+#svm .info{padding:24px 20px 0;display:flex;flex-direction:column;gap:12px;position:relative;z-index:3;min-height:120px}
+#svm .info p{margin:0;color:var(--fg-2);font-size:15.5px;line-height:1.6}
+#svm .bar{display:flex;gap:5px}#svm .bar i{flex:1;height:2px;background:rgba(255,255,255,.14);overflow:hidden}#svm .bar b{display:block;height:100%;background:#44E0E2;transform-origin:0 50%;transform:scaleX(0)}
+#svm .nv{padding:20px 20px 0;display:flex;align-items:center;gap:10px;position:relative;z-index:3}
+#svm .nv .c{font:700 13px/1 var(--font-mono);color:var(--fg-3);margin-right:auto}#svm .nv .c b{color:#44E0E2}
+#svm .nv button{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border-2);color:var(--fg-1);font:600 16px/1 var(--font-sans)}#svm .nv button:active{background:rgba(68,224,226,.12)}
+#svm .ctas{padding:20px 20px 0;display:flex;gap:10px;position:relative;z-index:3}
+#svm .btn{flex:1;display:inline-flex;align-items:center;justify-content:center;height:48px;font:600 15px/1 var(--font-sans);text-decoration:none;border:0;cursor:pointer}
+#svm .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#svm .btn.s{background:none;border:1px solid var(--border-2);color:var(--fg-1)}`;
+  function build(el, {
+    onEnquire,
+    onAll
+  }) {
+    const SV = window.NK_SV || [];
+    const N = SV.length;
+    if (!N) return;
+    el.innerHTML = `<i class="cone"></i><div class="dust">${Array.from({
+      length: 16
+    }, (_, i) => `<i style="left:${i * 61 % 100}%;top:${i * 37 % 100}%"></i>`).join('')}</div>
+<div class="hd"><span class="eb">Our expertise</span><h2>Our Services</h2><p class="lead">Consulting and training programmes for people, performance and organizational excellence.</p></div>
+<div class="stg"><i class="flr"></i>${SV.map((v, i) => `<article class="cd" data-i="${i}"><img src="${v.img}" alt="" referrerpolicy="no-referrer" loading="lazy"><span class="tg">${v.k}</span><div class="ct"><span class="n">${String(i + 1).padStart(2, '0')}</span><b>${v.t}</b></div><i class="gl"></i></article>`).join('')}</div>
+<div class="info"><div class="bar">${SV.map(() => '<i><b></b></i>').join('')}</div><p class="ds"></p></div>
+<div class="nv"><span class="c"><b class="ci">01</b> / ${String(N).padStart(2, '0')}</span><button type="button" class="pv" aria-label="Previous service">←</button><button type="button" class="nx" aria-label="Next service">→</button></div>
+<div class="ctas"><button type="button" class="btn s al">All services</button><button type="button" class="btn p en">Enquire now</button></div>`;
+    const $ = q => el.querySelector(q),
+      $$ = q => [...el.querySelectorAll(q)],
+      cds = $$('.cd'),
+      bb = $$('.bar b'),
+      ds = $('.ds'),
+      ci = $('.ci');
+    let cur = 0,
+      tm = null,
+      live = false;
+    const RM = matchMedia('(prefers-reduced-motion: reduce)').matches,
+      D = RM ? 0 : .9;
+    const lay = anim => cds.forEach((c, i) => {
+      let o = i - cur;
+      if (o > N / 2) o -= N;
+      if (o < -N / 2) o += N;
+      const a = Math.abs(o);
+      gsap.to(c, {
+        x: o * 150,
+        z: -a * 180,
+        rotationY: o * -34,
+        scale: a ? .86 : 1,
+        opacity: a > 2 ? 0 : 1 - a * .25,
+        filter: a ? `blur(${Math.min(3, a * 1.6)}px) brightness(.6)` : 'blur(0px) brightness(1)',
+        zIndex: 10 - a,
+        duration: anim ? D : 0,
+        ease: 'expo.out'
+      });
+      c.classList.toggle('on', !a);
+    });
+    const prog = () => {
+      gsap.killTweensOf(bb);
+      bb.forEach((b, j) => gsap.set(b, {
+        scaleX: j < cur ? 1 : 0
+      }));
+      if (live && !RM) gsap.fromTo(bb[cur], {
+        scaleX: 0
+      }, {
+        scaleX: 1,
+        duration: 3.6,
+        ease: 'none',
+        onComplete: () => go(cur + 1)
+      });
+    };
+    const go = i => {
+      cur = (i + N) % N;
+      lay(true);
+      ci.textContent = String(cur + 1).padStart(2, '0');
+      gsap.fromTo(ds, {
+        opacity: 0,
+        y: 10
+      }, {
+        opacity: 1,
+        y: 0,
+        duration: .5,
+        ease: 'power3.out'
+      });
+      ds.textContent = SV[cur].d;
+      if (!RM) gsap.fromTo($('.gl', cds[cur]), {
+        left: '-60%'
+      }, {
+        left: '120%',
+        duration: 1.1,
+        delay: .4,
+        ease: 'power2.inOut'
+      });
+      prog();
+    };
+    cds.forEach((c, i) => c.addEventListener('click', () => {
+      if (i !== cur) go(i);
+    }));
+    $('.pv').addEventListener('click', () => go(cur - 1));
+    $('.nx').addEventListener('click', () => go(cur + 1));
+    $('.al').addEventListener('click', () => onAll && onAll());
+    $('.en').addEventListener('click', () => onEnquire && onEnquire());
+    let sx = null;
+    const st = $('.stg');
+    st.addEventListener('pointerdown', e => sx = e.clientX);
+    st.addEventListener('pointerup', e => {
+      if (sx !== null) {
+        const d = e.clientX - sx;
+        if (Math.abs(d) > 40) go(cur + (d < 0 ? 1 : -1));
+      }
+      sx = null;
+    });
+    lay(false);
+    ds.textContent = SV[0].d;
+    const io = new IntersectionObserver(es => {
+      live = es[0].isIntersecting;
+      prog();
+    }, {
+      threshold: .3
+    });
+    io.observe(el);
+    if (!RM) {
+      $$('.dust i').forEach((d, i) => gsap.to(d, {
+        y: -60 - i * 4,
+        x: '+=12',
+        duration: 6 + i % 5,
+        ease: 'sine.inOut',
+        yoyo: true,
+        repeat: -1
+      }));
+      gsap.from($$('.hd>*'), {
+        opacity: 0,
+        y: 20,
+        duration: .8,
+        stagger: .1,
+        ease: 'expo.out',
+        scrollTrigger: window.ScrollTrigger ? {
+          trigger: el,
+          start: 'top 80%'
+        } : undefined
+      });
+      gsap.from(cds, {
+        opacity: 0,
+        z: -500,
+        duration: 1.2,
+        stagger: .06,
+        ease: 'expo.out',
+        scrollTrigger: window.ScrollTrigger ? {
+          trigger: $('.stg'),
+          start: 'top 85%'
+        } : undefined
+      });
+    }
+  }
+  function FlowMobile(props) {
+    const ref = React.useRef(null);
+    React.useEffect(() => {
+      const el = ref.current;
+      if (!el || el.__m || !window.gsap) return;
+      el.__m = 1;
+      window.ScrollTrigger && gsap.registerPlugin(ScrollTrigger);
+      if (!document.getElementById('svm-css')) {
+        const s = document.createElement('style');
+        s.id = 'svm-css';
+        s.textContent = CSS;
+        document.head.appendChild(s);
+      }
+      build(el, props);
+    }, []);
+    return React.createElement('section', {
+      ref,
+      id: 'services',
+      className: 'svm-host'
+    }, React.createElement('div', {
+      id: 'svm'
+    }));
+  }
+  window.FlowMobile = function (props) {
+    const ref = React.useRef(null);
+    React.useEffect(() => {
+      const host = ref.current;
+      if (!host || host.__m || !window.gsap) return;
+      host.__m = 1;
+      window.ScrollTrigger && gsap.registerPlugin(ScrollTrigger);
+      if (!document.getElementById('svm-css')) {
+        const s = document.createElement('style');
+        s.id = 'svm-css';
+        s.textContent = CSS;
+        document.head.appendChild(s);
+      }
+      build(host, props);
+    }, []);
+    return React.createElement('section', {
+      ref,
+      id: 'svm'
+    });
+  };
+})();
+})(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/ServicesFlowMobile.js", error: String((e && e.message) || e) }); }
+
 // ui_kits/website/ServicesScroll.jsx
 try { (() => {
-/* Services page — full GSAP scroll experience: pinned hero scrub, horizontal pinned service track, reveal-on-scroll for the rest. */
+/* Services page - full GSAP scroll experience: pinned hero scrub, horizontal pinned service track, reveal-on-scroll for the rest. */
 (() => {
   const SS_CSS = `
 .ss-prog{position:fixed;left:0;top:0;height:3px;width:100%;background:#44E0E2;transform-origin:left;transform:scaleX(0);z-index:60;box-shadow:0 0 12px rgba(68,224,226,.6)}
@@ -40932,15 +42681,27 @@ const {
   Toast,
   Tooltip
 } = window.NKisiDesignSystem_ca5d07;
+const icoSvg = (n, s) => {
+  const L = window.lucide;
+  if (!L || !L.icons) return '';
+  const k = n.split('-').map(x => x[0].toUpperCase() + x.slice(1)).join('');
+  const node = L.icons[k] || L.icons[n];
+  if (!node) return '';
+  const kids = (Array.isArray(node[2]) ? node[2] : Array.isArray(node) ? node : []).map(([t, at]) => '<' + t + ' ' + Object.entries(at).map(([x, y]) => x + '="' + y + '"').join(' ') + '/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + kids + '</svg>';
+};
 const Ico = ({
   n,
   s = 16
-}) => /*#__PURE__*/React.createElement("i", {
-  "data-lucide": n,
+}) => /*#__PURE__*/React.createElement("span", {
+  "aria-hidden": "true",
   style: {
     width: s,
     height: s,
     display: 'inline-flex'
+  },
+  dangerouslySetInnerHTML: {
+    __html: icoSvg(n, s)
   }
 });
 const wrap = {
@@ -40965,8 +42726,8 @@ const NK_PAGES = {
   about: 'about.html',
   services: 'services.html',
   projects: 'projects.html',
-  founder: 'founder.html',
-  clients: 'clients.html',
+  founder: 'about.html#founder',
+  clients: 'projects.html#clients',
   contact: 'contact.html',
   work: 'work-with-us.html'
 };
@@ -41434,7 +43195,7 @@ function Impact() {
   })))))));
 }
 const MISSION = ['To drive organizational growth through innovative consulting and performance-driven learning solutions.', 'To develop leaders, teams, and professionals with the mindset, skills, and execution capabilities required for the modern business world.', 'To bridge the gap between knowledge, strategy, and real-world execution through transformational interventions.', 'To create sustainable impact by enabling people and organizations to perform at their highest potential.'];
-const AWARDS = [['Title Winner – Best Institute', 'Tamil Nadu Startup Award – 2023', 'https://nkisi.in/wp-content/uploads/2024/07/tn.png'], ['The Grand Entrepreneur Award 2023', 'By Crayonz Entertainment Pvt Ltd', 'https://nkisi.in/wp-content/uploads/2024/07/cr-e1721898580738.png'], ['Afternoon English Daily Magazine', 'Kongu Institutions, Erode', 'https://nkisi.in/wp-content/uploads/2024/07/BR.png'], ['Inaugurated 15th Batch of MBA', 'At Selvam College of Technology', 'https://nkisi.in/wp-content/uploads/2024/07/SE.png']];
+const AWARDS = [['Title Winner - Best Institute', 'Tamil Nadu Startup Award - 2023', 'https://nkisi.in/wp-content/uploads/2024/07/tn.png'], ['The Grand Entrepreneur Award 2023', 'By Crayonz Entertainment Pvt Ltd', 'https://nkisi.in/wp-content/uploads/2024/07/cr-e1721898580738.png'], ['Afternoon English Daily Magazine', 'Kongu Institutions, Erode', 'https://nkisi.in/wp-content/uploads/2024/07/BR.png'], ['Inaugurated 15th Batch of MBA', 'At Selvam College of Technology', 'https://nkisi.in/wp-content/uploads/2024/07/SE.png']];
 function About({
   full,
   rest
@@ -41483,7 +43244,7 @@ function About({
     }
   }, "We are a leading consulting firm in India under startups"), /*#__PURE__*/React.createElement("img", {
     src: "https://nkisi.in/wp-content/uploads/2024/07/NKISI_Trans-WhiteText-1024x1024.png",
-    alt: "N'kisi \u2014 African grey parrot",
+    alt: "N'kisi - African grey parrot",
     style: {
       width: 'min(100%,240px)',
       marginTop: 8
@@ -41631,7 +43392,7 @@ function About({
       font: 'var(--text-label)',
       color: 'var(--fg-3)'
     }
-  }, d)))))), window.LsDepth ? /*#__PURE__*/React.createElement(LogoFit, null) : /*#__PURE__*/React.createElement("div", {
+  }, d)))))), window.LsDepth && window.innerWidth >= 900 ? /*#__PURE__*/React.createElement(LogoFit, null) : /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'grid',
       gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,340px),1fr))',
@@ -41679,7 +43440,7 @@ function About({
       ...p,
       color: 'var(--fg-3)'
     }
-  }, "N\u2019kisi was shown as being supposedly capable of understanding photographic images, naming objects (within his vocabulary) appearing in a photo and inventing new terms for things he does not know words for by combining other words. There is controversy about whether parrots are capable of using language, or merely mimic what they hear. Some scientific studies\u2014for example those conducted over a 30-year period by Irene Pepperberg with a grey parrot named Alex and other parrots, covered in stories on network television on numerous occasions\u2014have suggested that these parrots are capable of using words meaningfully in linguistic tasks.")))));
+  }, "N\u2019kisi was shown as being supposedly capable of understanding photographic images, naming objects (within his vocabulary) appearing in a photo and inventing new terms for things he does not know words for by combining other words. There is controversy about whether parrots are capable of using language, or merely mimic what they hear. Some scientific studies-for example those conducted over a 30-year period by Irene Pepperberg with a grey parrot named Alex and other parrots, covered in stories on network television on numerous occasions-have suggested that these parrots are capable of using words meaningfully in linguistic tasks.")))));
 }
 function LogoFit() {
   const r = React.useRef();
@@ -41975,7 +43736,7 @@ function Founder() {
     style: {
       margin: 0
     }
-  }, "He has gained internship and work experience with several global companies, including NLC India Ltd., Ninjacart, JSW Steels Pvt. Ltd., Innovalus Technologies, the Confederation of Indian Industry, City Union Bank, and Amazon India. Recently, he was awarded the ", /*#__PURE__*/React.createElement("strong", null, "Title Winner"), " in the ", /*#__PURE__*/React.createElement("strong", null, "Tamil Nadu Startup Award \u2013 2023"), "."), /*#__PURE__*/React.createElement("p", {
+  }, "He has gained internship and work experience with several global companies, including NLC India Ltd., Ninjacart, JSW Steels Pvt. Ltd., Innovalus Technologies, the Confederation of Indian Industry, City Union Bank, and Amazon India. Recently, he was awarded the ", /*#__PURE__*/React.createElement("strong", null, "Title Winner"), " in the ", /*#__PURE__*/React.createElement("strong", null, "Tamil Nadu Startup Award - 2023"), "."), /*#__PURE__*/React.createElement("p", {
     style: {
       margin: 0
     }
@@ -45544,7 +47305,7 @@ function CorpFlow() {
       overflow: 'hidden',
       textOverflow: 'ellipsis'
     }
-  }, "\u2014"))), /*#__PURE__*/React.createElement("div", {
+  }, "-"))), /*#__PURE__*/React.createElement("div", {
     style: {
       height: 3,
       background: 'var(--border-1)',
@@ -46025,7 +47786,7 @@ function CorpWall() {
       textOverflow: 'ellipsis',
       minWidth: 0
     }
-  }, "\u2014")))))), /*#__PURE__*/React.createElement("div", {
+  }, "-")))))), /*#__PURE__*/React.createElement("div", {
     ref: band,
     className: "nk-corp",
     onPointerMove: e => {
@@ -46994,7 +48755,7 @@ function AcadDrum() {
       overflow: 'hidden',
       textOverflow: 'ellipsis'
     }
-  }, "\u2014"))), /*#__PURE__*/React.createElement("div", {
+  }, "-"))), /*#__PURE__*/React.createElement("div", {
     style: {
       height: 3,
       background: 'var(--border-1)',
@@ -47515,7 +49276,7 @@ function ClientsV1() {
       textOverflow: 'ellipsis',
       minWidth: 0
     }
-  }, "\u2014"))), /*#__PURE__*/React.createElement("div", {
+  }, "-"))), /*#__PURE__*/React.createElement("div", {
     className: "nk-wallg",
     onPointerMove: move,
     onPointerLeave: leave,
@@ -47923,7 +49684,7 @@ function Footer() {
     style: col
   }, /*#__PURE__*/React.createElement("span", {
     style: head
-  }, "Company"), [['Home', 'index.html'], ['About us', 'about.html'], ['Founder', 'founder.html'], ['Projects', 'projects.html'], ['Clients', 'clients.html']].map(([l, h]) => /*#__PURE__*/React.createElement("a", {
+  }, "Company"), [['Home', 'index.html'], ['About us', 'about.html'], ['Expertise', 'services.html'], ['Our work', 'projects.html'], ['Contact', 'contact.html'], ['Let’s Talk', 'work-with-us.html']].map(([l, h]) => /*#__PURE__*/React.createElement("a", {
     key: h,
     href: h,
     style: lk
@@ -47949,7 +49710,7 @@ function Footer() {
   }, /*#__PURE__*/React.createElement(Ico, {
     n: "map-pin",
     s: 16
-  }), /*#__PURE__*/React.createElement("span", null, "61/62 A, Mettu Street, Idappadi, Salem \u2013 637101, Tamil Nadu")), /*#__PURE__*/React.createElement("a", {
+  }), /*#__PURE__*/React.createElement("span", null, "61/62 A, Mettu Street, Idappadi, Salem - 637101, Tamil Nadu")), /*#__PURE__*/React.createElement("a", {
     href: "tel:+918012308008",
     style: {
       ...lk,
@@ -48027,7 +49788,9 @@ function Site() {
   }, [toast]);
   return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Header, {
     onStart: () => go('work')
-  }), /*#__PURE__*/React.createElement(window.HeroPremium, null), /*#__PURE__*/React.createElement(window.MosaicHome, {
+  }), /*#__PURE__*/React.createElement(window.HeroPremium, null), window.AboutPro ? /*#__PURE__*/React.createElement(window.AboutPro, {
+    onServices: () => go('services')
+  }) : /*#__PURE__*/React.createElement(window.MosaicHome, {
     onRead: () => {
       location.href = 'about.html';
     },
@@ -48060,7 +49823,7 @@ function Site() {
         go('contact');
       }
     }, "Go to form"))
-  }, "Consulting, outbound training or leadership programs \u2014 tell us what your team needs and we'll get back to you."), toast && /*#__PURE__*/React.createElement("div", {
+  }, "Consulting, outbound training or leadership programs - tell us what your team needs and we'll get back to you."), toast && /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'fixed',
       right: 24,
@@ -48153,7 +49916,7 @@ function AboutFilm() {
       maxWidth: 380,
       textWrap: 'pretty'
     }
-  }, "Confederation of Indian Industry (CII), Salem Zone \u2014 experiential learning, on the ground.")), /*#__PURE__*/React.createElement("div", {
+  }, "Confederation of Indian Industry (CII), Salem Zone - experiential learning, on the ground.")), /*#__PURE__*/React.createElement("div", {
     "data-fv": "1",
     style: {
       position: 'relative',
@@ -48175,7 +49938,7 @@ function AboutFilm() {
     }
   }), /*#__PURE__*/React.createElement("iframe", {
     src: 'https://www.youtube-nocookie.com/embed/' + VID + '?autoplay=1&mute=1&loop=1&playlist=' + VID + '&controls=0&disablekb=1&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&fs=0',
-    title: "N'kisi \xD7 CII \u2014 OBT for first-time managers",
+    title: "N'kisi \xD7 CII - OBT for first-time managers",
     tabIndex: -1,
     allow: "autoplay; encrypted-media",
     style: {
@@ -48259,7 +50022,7 @@ function AboutPage() {
         go('contact');
       }
     }, "Go to form"))
-  }, "Consulting, outbound training or leadership programs \u2014 tell us what your team needs and we'll get back to you."), toast && /*#__PURE__*/React.createElement("div", {
+  }, "Consulting, outbound training or leadership programs - tell us what your team needs and we'll get back to you."), toast && /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'fixed',
       right: 24,
@@ -48467,7 +50230,7 @@ function ServicesPage() {
         go('contact');
       }
     }, "Go to form"))
-  }, "Consulting, outbound training or leadership programs \u2014 tell us what your team needs and we'll get back to you."), toast && /*#__PURE__*/React.createElement("div", {
+  }, "Consulting, outbound training or leadership programs - tell us what your team needs and we'll get back to you."), toast && /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'fixed',
       right: 24,
@@ -48643,7 +50406,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   }));
   const KEY = w => w === 'best' || w === 'version';
 
-  /* 1a — Hyperspace: words fly out of deep space and lock into the line */
+  /* 1a - Hyperspace: words fly out of deep space and lock into the line */
   const WORDS = [...L1.split(' ').map(w => [w, 0]), ...L2.split(' ').map(w => [w, 1])];
   const STREAKS = Array.from({
     length: 70
@@ -48752,7 +50515,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 1b — Convergence: organization and individuals swing in from two sides and meet */
+  /* 1b - Convergence: organization and individuals swing in from two sides and meet */
   const P2 = Array.from({
     length: 80
   }, (_, i) => [i % 2 ? 1 : -1, rnd(i, 1), rnd(i, 2), rnd(i, 3)]);
@@ -48896,7 +50659,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 1c — Extruded monument: "BEST VERSION" as solid 3D type under a moving spotlight */
+  /* 1c - Extruded monument: "BEST VERSION" as solid 3D type under a moving spotlight */
   const LAY = 16;
   function T1Extrude() {
     const [lt, t, replay] = useLoop(12000);
@@ -49021,7 +50784,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }));
   }
 
-  /* 1d — Split-flap board: characters flap and settle, reflected on a glossy floor */
+  /* 1d - Split-flap board: characters flap and settle, reflected on a glossy floor */
   const CH = 'ABCDEFGHIJKLMNOPRSTUVWXYZ&';
   const R1 = L1.toUpperCase(),
     R2 = L2.toUpperCase();
@@ -49309,13 +51072,13 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   }
   window.MonumentBand = MonumentBand;
   window.TaglineMonument = MonumentBand;
-  window.TAGLINE_VARIANTS = [['1a', 'Hyperspace', T1Hyper, 'Light streaks rush past as each word flies out of deep space and locks into place; “best version” ignites in teal with an underline wipe.'], ['1b', 'Convergence', T1Converge, '“the organization” and “individuals” swing in from opposite sides in 3D and meet at a spinning “&” — particles from both sides collide into one.'], ['1c', 'Extruded monument', T1Extrude, '“BEST VERSION” as solid extruded 3D type that turns under a spotlight cone with a moving chrome glint; the rest of the line frames it.'], ['1d', 'Split-flap board', T1Flap, 'A departures-board: every character flaps through letters and settles, “best version” lands on teal tiles, reflected on a glossy floor.']];
+  window.TAGLINE_VARIANTS = [['1a', 'Hyperspace', T1Hyper, 'Light streaks rush past as each word flies out of deep space and locks into place; “best version” ignites in teal with an underline wipe.'], ['1b', 'Convergence', T1Converge, '“the organization” and “individuals” swing in from opposite sides in 3D and meet at a spinning “&” - particles from both sides collide into one.'], ['1c', 'Extruded monument', T1Extrude, '“BEST VERSION” as solid extruded 3D type that turns under a spotlight cone with a moving chrome glint; the rest of the line frames it.'], ['1d', 'Split-flap board', T1Flap, 'A departures-board: every character flaps through letters and settles, “best version” lands on teal tiles, reflected on a glossy floor.']];
 })();
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/TaglineVariants.jsx", error: String((e && e.message) || e) }); }
 
 // ui_kits/website/WorkCats3D.js
 try { (() => {
-/* Work page — "College · Content · Corporate" 3D category deck. Needs gsap + ScrollTrigger + lucide. */
+/* Work page - "College · Content · Corporate" 3D category deck. Needs gsap + ScrollTrigger + lucide. */
 (() => {
   const CSS = `#wc3{position:relative;overflow:hidden;padding:104px 0 96px;background:radial-gradient(900px 500px at 50% 0%,rgba(68,224,226,.07),transparent 70%)}
 #wc3 .in{max-width:var(--container,1200px);margin:0 auto;padding:0 var(--gutter,24px);box-sizing:border-box;display:flex;flex-direction:column;gap:40px}
@@ -49338,7 +51101,7 @@ try { (() => {
 #wc3 .rw>*{position:relative}#wc3 .rw small{font-size:13px;font-weight:500;color:var(--fg-3)}#wc3 .rw .nm{display:flex;gap:10px;align-items:center}#wc3 .rw svg{width:16px;height:16px;color:#44E0E2}#wc3 a.rw:hover .ar{transform:translate(3px,-3px)}#wc3 .ar{transition:transform .3s}
 #wc3 .mr{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:10px 0 0;background:none;border:0;cursor:pointer;color:#44E0E2;font:700 12px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;transform:translateZ(30px)}#wc3 .mr svg{width:14px;height:14px;transition:transform .4s}#wc3 .cd.open .mr svg{transform:rotate(180deg)}
 #wc3 .flr{position:absolute;left:10%;right:10%;bottom:-30px;height:60px;background:radial-gradient(50% 50% at 50% 50%,rgba(68,224,226,.18),transparent);filter:blur(10px);pointer-events:none}
-@media(max-width:900px){#wc3 .stage{grid-template-columns:minmax(0,1fr)}}`;
+@media(max-width:900px){#wc3 .stage{grid-template-columns:minmax(0,1fr);perspective:none}#wc3 .cd{transform:none!important}#wc3 .fc{transform:none!important;opacity:1!important}#wc3 .in{padding-left:20px;padding-right:20px}#wc3 .bn{font-size:120px}}`;
   const $ = (q, r) => r.querySelector(q),
     $$ = (q, r) => [...r.querySelectorAll(q)],
     RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -49575,7 +51338,7 @@ try { (() => {
 
 // ui_kits/website/WorkCatsVariants.js
 try { (() => {
-/* Work page — "College · Content · Corporate" iterations A–D. Needs gsap + ScrollTrigger + lucide + WorkCats3D.js */
+/* Work page - "College · Content · Corporate" iterations A-D. Needs gsap + ScrollTrigger + lucide + WorkCats3D.js */
 (() => {
   const ALL = [['Confederation of Indian Industry (CII)', 'Corporate Team Building Activity for 12+ companies around Tamil Nadu', 'Corporate'], ['Christ University, Bengaluru', 'Branding workshop for Graduates', 'Academic'], ['Kongu Business School, Erode', 'Ad-Strategies Workshop', 'Academic'], ['SRM University, Chennai', 'Branding Workshop', 'Academic'], ['One School of Business', 'Marketing Workshop', 'Academic'], ['Milton Roy India Pvt Ltd, Chennai', 'Corporate Team Building Activity for 120 Employees', 'Corporate'], ['New Horizon College of Engineering, Bengaluru', 'Outbound Training for 180 students', 'Academic'], ['Knowledge Institute of Technology, Salem', 'Freshers Induction Program for 550+ students', 'Academic'], ['Velalar College of Engineering & Technology', 'Branding workshop', 'Academic'], ['Sri Krishna College of Engineering', 'Guest Lecture', 'Academic'], ['Shri Shanmugha College of Engineering', 'Freshers Induction Program', 'Academic'], ['Nandha College of Engineering, Erode', 'Guest Lecture', 'Academic'], ['Gnanamani College of Technology', 'Soft skill Training', 'Academic'], ['Muthayammal Engineering College, Namakkal', 'Workshop', 'Academic'], ["Idhaya Women's College", 'Guest Lecture', 'Academic'], ['St. Francis College, Bengaluru', 'Guest Lecture', 'Academic'], ['National College', 'Guest Lecture', 'Academic']];
   const split = o => {
@@ -49635,7 +51398,7 @@ try { (() => {
     });
   });
 
-  /* B — Rotating prism: section pins, a 3-sided prism turns face by face */
+  /* B - Rotating prism: section pins, a 3-sided prism turns face by face */
   function B(el) {
     el.innerHTML = `<div class="pin">${head('College <i>·</i> Content <i>·</i> Corporate')}<div class="scn"><div class="prism">${CATS.map((c, k) => `<div class="face" data-k="${k}"><div class="ftop"><span class="ic"><i data-lucide="${c.ic}"></i></span><span class="no">0${k + 1} / 03</span></div><h3>${c.t}</h3><span class="ct"><b data-n="${c.n}">${c.n}</b>${c.u}</span><p>${c.d}</p><div class="ls">${rowsHTML(c, 6)}</div></div>`).join('')}</div></div><div class="tabs">${CATS.map((c, k) => `<button type="button" data-k="${k}"><span>0${k + 1}</span>${c.t}<i></i></button>`).join('')}</div></div>`;
     const pr = $('.prism', el),
@@ -49717,7 +51480,7 @@ try { (() => {
     });
   }
 
-  /* C — Depth stack: pinned, each category flies forward from the distance and tips away */
+  /* C - Depth stack: pinned, each category flies forward from the distance and tips away */
   function C(el) {
     el.innerHTML = `<div class="pin">${head('Three ways we work')}<div class="dep">${CATS.map((c, k) => `<article class="pl" data-k="${k}"><span class="big">0${k + 1}</span><div class="l"><span class="ic"><i data-lucide="${c.ic}"></i></span><h3>${c.t}</h3><span class="ct"><b>${c.n}</b>${c.u}</span><p>${c.d}</p></div><div class="ls">${rowsHTML(c, 8)}</div></article>`).join('')}</div><div class="prog">${CATS.map(c => `<i><b></b></i>`).join('')}</div></div>`;
     const pls = $$('.pl', el),
@@ -49799,7 +51562,7 @@ try { (() => {
     });
   }
 
-  /* D — Folding panels: three tall 3D panels; hover/click unfolds one, others fold back */
+  /* D - Folding panels: three tall 3D panels; hover/click unfolds one, others fold back */
   function D(el) {
     el.innerHTML = `${head('Pick a lens on our work')}<div class="fold">${CATS.map((c, k) => `<article class="fp${k === 0 ? ' on' : ''}" data-k="${k}"><div class="cl"><span class="vn">0${k + 1}</span><span class="vt">${c.t}</span><span class="ic"><i data-lucide="${c.ic}"></i></span></div><div class="op"><div class="tp"><span class="ic"><i data-lucide="${c.ic}"></i></span><span class="ct"><b data-n="${c.n}">0</b>${c.u}</span></div><h3>${c.t}</h3><p>${c.d}</p><div class="ls">${rowsHTML(c, 7)}</div></div></article>`).join('')}</div>`;
     const fps = $$('.fp', el);
@@ -49876,7 +51639,7 @@ try { (() => {
 
 // ui_kits/website/WorkHero.js
 try { (() => {
-/* N'kisi — Our Work hero (15c Polaroid desk). Needs gsap, ScrollTrigger, Draggable. */
+/* N'kisi - Our Work hero (15c Polaroid desk). Needs gsap, ScrollTrigger, Draggable. */
 (() => {
   const CSS = "#hc{position:relative;min-height:min(100vh,860px);overflow:hidden;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#hc .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px var(--gutter,32px) 64px;box-sizing:border-box}\n#hc .crumb{display:flex;gap:8px;font:var(--text-label);color:var(--fg-3)}\n#hc .crumb b{font-weight:inherit;color:var(--fg-1)}\n#hc .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#hc .h1{margin:0;font:var(--text-display);font-size:clamp(44px,6vw,84px);line-height:1;letter-spacing:var(--ls-display);color:var(--fg-1);text-wrap:balance}\n#hc .lead{margin:0;color:var(--fg-2);font-size:clamp(16px,1.3vw,19px);line-height:1.6;max-width:520px;text-wrap:pretty}\n#hc .ctas{display:flex;gap:12px;flex-wrap:wrap}\n#hc .btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;white-space:nowrap;flex:none;font:600 15px/1 var(--font-sans);text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}\n#hc .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}\n#hc .btn.p:hover{background:#7FF0F1;color:#04191A}\n#hc .btn.s{border:1px solid var(--border-2);color:var(--fg-1)}\n#hc .btn.s:hover{border-color:#44E0E2;color:#44E0E2}\n#hc .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase;white-space:nowrap}\n#hc .ln{display:block;overflow:hidden;padding-bottom:.04em}\n#hc .ln>span{display:block}\n#hc .l{display:flex;flex-direction:column;gap:24px}\n#hc .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center;min-height:calc(min(100vh,860px) - 160px)}\n#hc .lamp{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(700px circle at var(--lx,72%) var(--ly,40%),rgba(255,236,200,.07),transparent 60%),radial-gradient(ellipse 50% 60% at 72% 55%,rgba(68,224,226,.07),transparent 70%)}\n#hc .desk{position:relative;height:min(78vh,680px);min-height:560px;perspective:1400px}\n#hc .area{position:absolute;left:0;right:0;top:28px;bottom:76px}\n#hc .board{position:absolute;left:0;right:0;top:28px;bottom:76px;border:1px dashed rgba(255,255,255,.08);background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}\n#hc .pl{position:absolute;left:0;top:0;width:var(--cw,180px);box-sizing:border-box;padding:10px 10px 0;background:#f2f5f4;box-shadow:0 2px 0 rgba(0,0,0,.15),0 18px 40px rgba(0,0,0,.55);cursor:grab;user-select:none;touch-action:none;will-change:transform}\n#hc .pl:active{cursor:grabbing}\n#hc .pl .im{position:relative;aspect-ratio:1;overflow:hidden;background:#0b1416}\n#hc .pl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;filter:sepia(.25) saturate(.9) brightness(1.05)}\n#hc .pl .glare{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%);transform:translateX(-120%)}\n#hc .pl .cap{display:flex;flex-direction:column;gap:3px;padding:8px 2px 10px;height:46px;box-sizing:border-box;justify-content:center}\n#hc .pl .cap b{font:600 12px/1.2 var(--font-sans);color:#0b1416;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n#hc .pl .cap span{font:700 9px/1 var(--font-mono);letter-spacing:.14em;color:#1a7f80;text-transform:uppercase}\n#hc .pl em{position:absolute;left:50%;top:-11px;width:64px;height:22px;margin-left:-32px;background:rgba(68,224,226,.5);transform:rotate(-4deg);font-style:normal;box-shadow:0 1px 2px rgba(0,0,0,.2);-webkit-mask:linear-gradient(90deg,transparent 0 2px,#000 2px calc(100% - 2px),transparent 0)}\n#hc .pl.hero-pick{box-shadow:0 0 0 2px #44E0E2,0 18px 40px rgba(0,0,0,.55)}\n#hc .shadow{position:absolute;left:8%;right:8%;bottom:-18px;height:20px;background:radial-gradient(ellipse at center,rgba(0,0,0,.5),transparent 70%);filter:blur(6px);z-index:-1}\n#hc .tools{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:10px;z-index:30}\n#hc .tools button{all:unset;cursor:pointer;height:36px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border-2);font:600 13px/1 var(--font-sans);color:var(--fg-1);background:rgba(6,16,18,.8);transition:all .25s}\n#hc .tools button:hover{border-color:#44E0E2;color:#04191A;background:#44E0E2}\n#hc .focus{position:absolute;left:0;bottom:0;z-index:30;display:flex;flex-direction:column;gap:6px;max-width:55%}\n#hc .pl .flip{position:absolute;inset:10px 10px auto;aspect-ratio:1;background:#0b1416;color:var(--fg-1);display:flex;flex-direction:column;justify-content:center;gap:8px;padding:14px;box-sizing:border-box;transform:rotateY(180deg);backface-visibility:hidden;font-size:12px;line-height:1.45}\n#hc .pl .flip b{font:600 13px/1.3 var(--font-sans);color:#44E0E2}\n#hc .pl .front{backface-visibility:hidden}\n#hc .pl{transform-style:preserve-3d}\n#hc .pl .pin{position:absolute;left:50%;top:-6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#BFFAFB,#44E0E2 45%,#0e6f70);box-shadow:0 3px 6px rgba(0,0,0,.5);z-index:3;display:none}\n#hc .pl.pinned .pin{display:block}\n#hc .pl.pinned em{display:none}\n#hc .stamp{position:absolute;right:8px;bottom:8px;top:auto;z-index:3;padding:4px 7px;border:1.5px solid #c0392b;color:#c0392b;font:700 9px/1 var(--font-mono);letter-spacing:.14em;transform:rotate(8deg);opacity:0;pointer-events:none}\n#hc .pl.pinned .stamp{opacity:.85}\n#hc .string{position:absolute;inset:0;z-index:0;pointer-events:none;width:100%;height:100%}\n#hc .dust{position:absolute;width:2px;height:2px;border-radius:50%;background:rgba(255,240,210,.5);pointer-events:none;z-index:1}\n#hc .cnt{position:absolute;right:0;top:6px;z-index:2;opacity:.85;font:700 10px/1 var(--font-mono);letter-spacing:.14em;color:var(--fg-3);white-space:nowrap}\n#hc .tools{position:absolute}\n#hc .focus{right:120px;max-width:none!important;min-width:0}\n#hc .focus b,#hc .focus .m{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.wlb{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;background:rgba(3,8,9,.86);backdrop-filter:blur(6px);opacity:0;pointer-events:none}\n.wlb.on{pointer-events:auto}\n.wlbc{position:relative;width:min(92vw,880px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:#f2f5f4;padding:14px;gap:22px;box-shadow:0 40px 100px rgba(0,0,0,.7)}\n.wlbc img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}\n.wlbc .tx{display:flex;flex-direction:column;justify-content:center;gap:12px;color:#0b1416;padding-right:10px}\n.wlbc .tx b{font:var(--text-display);font-size:clamp(22px,2.4vw,32px);line-height:1.1}\n.wlbc .tx span{font:700 11px/1 var(--font-mono);letter-spacing:.14em;color:#1a7f80;text-transform:uppercase}\n.wlbc .tx p{margin:0;font-size:15px;line-height:1.5;color:#2b3a3c}\n.wlbc .x{all:unset;cursor:pointer;position:absolute;right:-14px;top:-14px;width:36px;height:36px;border-radius:50%;background:#44E0E2;color:#04191A;display:flex;align-items:center;justify-content:center;font:700 16px var(--font-sans)}\n.wlbc .nv{display:flex;gap:8px}\n.wlbc .nv button{all:unset;cursor:pointer;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid #0b1416;color:#0b1416}\n.wlbc .nv button:hover{background:#0b1416;color:#fff}\n#hc .zoom{position:absolute;right:8px;bottom:8px;z-index:3;width:28px;height:28px;display:flex;align-items:center;justify-content:center;background:rgba(3,8,9,.75);color:#fff;font:700 13px var(--font-sans);opacity:0;transition:opacity .3s;cursor:zoom-in;border:0}\n#hc .pl:hover .zoom{opacity:1}\n#hc .trail{position:absolute;pointer-events:none;z-index:0;width:6px;height:6px;border-radius:50%;background:#44E0E2;opacity:.5}\n#hc .focus b{font:600 16px/1.3 var(--font-sans);color:var(--fg-1)}\n#hc .focus span.m{font-size:13px;color:var(--fg-2)}\n@media (max-width:900px){#hc .wrap{grid-template-columns:1fr}#hc .desk{height:520px;min-height:0}}\n@media (prefers-reduced-motion:reduce){#hc *{transition:none!important}}\n#hc{min-height:calc(100vh - 64px);border-top:0}#hc a{text-decoration:none}\n";
   function mount(el) {
@@ -50552,7 +52315,7 @@ try { (() => {
 
 // ui_kits/website/WorkHero.v1.js
 try { (() => {
-/* N'kisi — Our Work hero (15c Polaroid desk). Needs gsap, ScrollTrigger, Draggable. */
+/* N'kisi - Our Work hero (15c Polaroid desk). Needs gsap, ScrollTrigger, Draggable. */
 (() => {
   const CSS = "#hc{position:relative;min-height:min(100vh,860px);overflow:hidden;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#hc .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px var(--gutter,32px) 64px;box-sizing:border-box}\n#hc .crumb{display:flex;gap:8px;font:var(--text-label);color:var(--fg-3)}\n#hc .crumb b{font-weight:inherit;color:var(--fg-1)}\n#hc .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#hc .h1{margin:0;font:var(--text-display);font-size:clamp(44px,6vw,84px);line-height:1;letter-spacing:var(--ls-display);color:var(--fg-1);text-wrap:balance}\n#hc .lead{margin:0;color:var(--fg-2);font-size:clamp(16px,1.3vw,19px);line-height:1.6;max-width:520px;text-wrap:pretty}\n#hc .ctas{display:flex;gap:12px;flex-wrap:wrap}\n#hc .btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;white-space:nowrap;flex:none;font:600 15px/1 var(--font-sans);text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}\n#hc .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}\n#hc .btn.p:hover{background:#7FF0F1;color:#04191A}\n#hc .btn.s{border:1px solid var(--border-2);color:var(--fg-1)}\n#hc .btn.s:hover{border-color:#44E0E2;color:#44E0E2}\n#hc .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase;white-space:nowrap}\n#hc .ln{display:block;overflow:hidden;padding-bottom:.04em}\n#hc .ln>span{display:block}\n#hc .l{display:flex;flex-direction:column;gap:24px}\n#hc .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center;min-height:calc(min(100vh,860px) - 160px)}\n#hc .lamp{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(700px circle at var(--lx,72%) var(--ly,40%),rgba(255,236,200,.07),transparent 60%),radial-gradient(ellipse 50% 60% at 72% 55%,rgba(68,224,226,.07),transparent 70%)}\n#hc .desk{position:relative;height:min(78vh,680px);min-height:560px;perspective:1400px}\n#hc .area{position:absolute;left:0;right:0;top:28px;bottom:76px}\n#hc .board{position:absolute;left:0;right:0;top:28px;bottom:76px;border:1px dashed rgba(255,255,255,.08);background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}\n#hc .pl{position:absolute;left:0;top:0;width:var(--cw,180px);box-sizing:border-box;padding:10px 10px 0;background:#f2f5f4;box-shadow:0 2px 0 rgba(0,0,0,.15),0 18px 40px rgba(0,0,0,.55);cursor:grab;user-select:none;touch-action:none;will-change:transform}\n#hc .pl:active{cursor:grabbing}\n#hc .pl .im{position:relative;aspect-ratio:1;overflow:hidden;background:#0b1416}\n#hc .pl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;filter:sepia(.25) saturate(.9) brightness(1.05)}\n#hc .pl .glare{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%);transform:translateX(-120%)}\n#hc .pl .cap{display:flex;flex-direction:column;gap:3px;padding:8px 2px 10px;height:46px;box-sizing:border-box;justify-content:center}\n#hc .pl .cap b{font:600 12px/1.2 var(--font-sans);color:#0b1416;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n#hc .pl .cap span{font:700 9px/1 var(--font-mono);letter-spacing:.14em;color:#1a7f80;text-transform:uppercase}\n#hc .pl em{position:absolute;left:50%;top:-11px;width:64px;height:22px;margin-left:-32px;background:rgba(68,224,226,.5);transform:rotate(-4deg);font-style:normal;box-shadow:0 1px 2px rgba(0,0,0,.2);-webkit-mask:linear-gradient(90deg,transparent 0 2px,#000 2px calc(100% - 2px),transparent 0)}\n#hc .pl.hero-pick{box-shadow:0 0 0 2px #44E0E2,0 18px 40px rgba(0,0,0,.55)}\n#hc .shadow{position:absolute;left:8%;right:8%;bottom:-18px;height:20px;background:radial-gradient(ellipse at center,rgba(0,0,0,.5),transparent 70%);filter:blur(6px);z-index:-1}\n#hc .tools{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:10px;z-index:30}\n#hc .tools button{all:unset;cursor:pointer;height:36px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border-2);font:600 13px/1 var(--font-sans);color:var(--fg-1);background:rgba(6,16,18,.8);transition:all .25s}\n#hc .tools button:hover{border-color:#44E0E2;color:#04191A;background:#44E0E2}\n#hc .focus{position:absolute;left:0;bottom:0;z-index:30;display:flex;flex-direction:column;gap:6px;max-width:55%}\n#hc .pl .flip{position:absolute;inset:10px 10px auto;aspect-ratio:1;background:#0b1416;color:var(--fg-1);display:flex;flex-direction:column;justify-content:center;gap:8px;padding:14px;box-sizing:border-box;transform:rotateY(180deg);backface-visibility:hidden;font-size:12px;line-height:1.45}\n#hc .pl .flip b{font:600 13px/1.3 var(--font-sans);color:#44E0E2}\n#hc .pl .front{backface-visibility:hidden}\n#hc .pl{transform-style:preserve-3d}\n#hc .pl .pin{position:absolute;left:50%;top:-6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#BFFAFB,#44E0E2 45%,#0e6f70);box-shadow:0 3px 6px rgba(0,0,0,.5);z-index:3;display:none}\n#hc .pl.pinned .pin{display:block}\n#hc .pl.pinned em{display:none}\n#hc .stamp{position:absolute;right:8px;bottom:8px;top:auto;z-index:3;padding:4px 7px;border:1.5px solid #c0392b;color:#c0392b;font:700 9px/1 var(--font-mono);letter-spacing:.14em;transform:rotate(8deg);opacity:0;pointer-events:none}\n#hc .pl.pinned .stamp{opacity:.85}\n#hc .string{position:absolute;inset:0;z-index:0;pointer-events:none;width:100%;height:100%}\n#hc .dust{position:absolute;width:2px;height:2px;border-radius:50%;background:rgba(255,240,210,.5);pointer-events:none;z-index:1}\n#hc .cnt{position:absolute;right:0;top:6px;z-index:2;opacity:.85;font:700 10px/1 var(--font-mono);letter-spacing:.14em;color:var(--fg-3);white-space:nowrap}\n#hc .tools{position:absolute}\n#hc .focus{right:120px;max-width:none!important;min-width:0}\n#hc .focus b,#hc .focus .m{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.wlb{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;background:rgba(3,8,9,.86);backdrop-filter:blur(6px);opacity:0;pointer-events:none}\n.wlb.on{pointer-events:auto}\n.wlbc{position:relative;width:min(92vw,880px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:#f2f5f4;padding:14px;gap:22px;box-shadow:0 40px 100px rgba(0,0,0,.7)}\n.wlbc img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}\n.wlbc .tx{display:flex;flex-direction:column;justify-content:center;gap:12px;color:#0b1416;padding-right:10px}\n.wlbc .tx b{font:var(--text-display);font-size:clamp(22px,2.4vw,32px);line-height:1.1}\n.wlbc .tx span{font:700 11px/1 var(--font-mono);letter-spacing:.14em;color:#1a7f80;text-transform:uppercase}\n.wlbc .tx p{margin:0;font-size:15px;line-height:1.5;color:#2b3a3c}\n.wlbc .x{all:unset;cursor:pointer;position:absolute;right:-14px;top:-14px;width:36px;height:36px;border-radius:50%;background:#44E0E2;color:#04191A;display:flex;align-items:center;justify-content:center;font:700 16px var(--font-sans)}\n.wlbc .nv{display:flex;gap:8px}\n.wlbc .nv button{all:unset;cursor:pointer;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid #0b1416;color:#0b1416}\n.wlbc .nv button:hover{background:#0b1416;color:#fff}\n#hc .zoom{position:absolute;right:8px;bottom:8px;z-index:3;width:28px;height:28px;display:flex;align-items:center;justify-content:center;background:rgba(3,8,9,.75);color:#fff;font:700 13px var(--font-sans);opacity:0;transition:opacity .3s;cursor:zoom-in;border:0}\n#hc .pl:hover .zoom{opacity:1}\n#hc .trail{position:absolute;pointer-events:none;z-index:0;width:6px;height:6px;border-radius:50%;background:#44E0E2;opacity:.5}\n#hc .focus b{font:600 16px/1.3 var(--font-sans);color:var(--fg-1)}\n#hc .focus span.m{font-size:13px;color:var(--fg-2)}\n@media (max-width:900px){#hc .wrap{grid-template-columns:1fr}#hc .desk{height:520px;min-height:0}}\n@media (prefers-reduced-motion:reduce){#hc *{transition:none!important}}\n#hc{min-height:calc(100vh - 64px);border-top:0}#hc a{text-decoration:none}\n";
   function mount(el) {
@@ -51118,7 +52881,7 @@ try { (() => {
 
 // ui_kits/website/WorkHeroFilm.js
 try { (() => {
-/* N'kisi — Our Work hero (B Filmstrip gate). Needs gsap + ScrollTrigger. */
+/* N'kisi - Our Work hero (B Filmstrip gate). Needs gsap + ScrollTrigger. */
 (() => {
   const CSS = "#wh{position:relative;min-height:min(100vh,860px);overflow:hidden;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#wh .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px var(--gutter) 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:24px}\n#wh .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#wh .h1{margin:0;font:var(--text-display);font-size:clamp(44px,6vw,84px);line-height:1.02;letter-spacing:var(--ls-display)}#wh .h1 .wd{display:inline-block;white-space:nowrap}#wh .h1 .ch{display:inline-block}\n#wh .lead{margin:0;color:var(--fg-2);font-size:clamp(16px,1.3vw,19px);line-height:1.6;max-width:520px;text-wrap:pretty}\n#wh .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n#wh .ctas{display:flex;gap:12px;flex-wrap:wrap}#wh .btn{display:inline-flex;align-items:center;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;transition:background .25s,border-color .25s,color .25s}#wh .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#wh .btn.p:hover{background:#7FF0F1;color:#04191A}#wh .btn.s{border:1px solid var(--border-2);color:var(--fg-1)}#wh .btn.s:hover{border-color:#44E0E2;color:#44E0E2}\n#wh .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(32px,5vw,80px);align-items:center;min-height:min(100vh,860px)}#wh .l{display:flex;flex-direction:column;gap:24px}\n#wh .gcap{display:flex;flex-direction:column;gap:6px;padding-top:20px;border-top:1px solid var(--border-1);max-width:420px}#wh .gk{color:#44E0E2}#wh .gn{font:600 18px/1.3 var(--font-sans)}#wh .gd{color:var(--fg-2);font-size:14px}\n#wh .film{position:relative;height:min(78vh,680px);overflow:hidden;transform:rotate(3deg);background:#030809;padding:0 28px;border-left:1px solid var(--border-1);border-right:1px solid var(--border-1);-webkit-mask:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(transparent,#000 14%,#000 86%,transparent)}\n#wh .film:before,#wh .film:after{content:\"\";position:absolute;top:0;bottom:0;width:14px;background:repeating-linear-gradient(transparent 0 10px,rgba(68,224,226,.3) 10px 22px);z-index:2}#wh .film:before{left:6px}#wh .film:after{right:6px}\n#wh .tr{display:flex;flex-direction:column;gap:18px}#wh .fr{position:relative;aspect-ratio:4/3;overflow:hidden;filter:grayscale(1) brightness(.5);transition:filter .5s}#wh .fr.on{filter:none}#wh .fr img{width:100%;height:100%;object-fit:cover;display:block}#wh .fr span{position:absolute;left:10px;bottom:10px;color:#fff}\n#wh .gate{position:absolute;left:0;right:0;top:50%;height:1px;background:#44E0E2;box-shadow:0 0 14px #44E0E2;z-index:3}#wh .gl{position:absolute;right:30px;top:calc(50% - 18px);color:#44E0E2;z-index:3}\n@media(max-width:860px){#wh .wrap{grid-template-columns:minmax(0,1fr)}#wh .film{height:50vh}}\n#wh .crumb{display:flex;gap:8px;font:var(--text-label);color:var(--fg-3)}#wh .crumb b{font-weight:inherit;color:var(--fg-1)}#wh .crumb a{color:inherit;text-decoration:none}#wh .crumb a:hover{color:#44E0E2}#wh .h1 .acc .ch{color:#44E0E2}#wh .btn .ar{display:inline-block;margin-left:8px;transition:transform .3s}#wh .btn:hover .ar{transform:translateY(3px)}" + "\n#wh .film{transform:none!important}#wh .rig{position:relative;height:min(78vh,680px);perspective:1400px;transform-style:preserve-3d}\n#wh .f1{position:absolute;inset:0 8% 0 14%;height:auto;transform:rotateY(-16deg) rotateX(4deg)!important;box-shadow:-40px 40px 90px rgba(0,0,0,.6),0 0 0 1px rgba(68,224,226,.12)}\n#wh .f2{position:absolute;top:6%;bottom:6%;left:-6%;width:36%;height:auto;transform:translateZ(-260px) rotateY(-24deg)!important;filter:blur(2px) brightness(.45);opacity:.8;padding:0 16px}#wh .f2 .fr{filter:grayscale(1)}\n#wh .fr{transition:filter .5s,transform .5s}#wh .fr.on{box-shadow:0 0 0 2px #44E0E2,0 0 40px rgba(68,224,226,.35)}#wh .fr img{will-change:transform}\n#wh .grain{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.05;background:repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 4px)}\n#wh .beam{position:absolute;right:86%;top:50%;width:60%;height:220px;margin-top:-110px;pointer-events:none;z-index:1;background:linear-gradient(270deg,rgba(68,224,226,.22),transparent 85%);clip-path:polygon(100% 46%,0 0,0 100%,100% 54%);opacity:.45;mix-blend-mode:screen}\n#wh .ghost{position:absolute;left:0;right:0;bottom:6%;z-index:0;overflow:hidden;white-space:nowrap;pointer-events:none}#wh .ghost span{display:inline-block;font:800 clamp(120px,16vw,240px)/1 var(--font-display);color:transparent;-webkit-text-stroke:1px rgba(68,224,226,.08);padding-right:.3em}\n#wh .acc{position:relative;display:inline-block}#wh .uline{position:absolute;left:0;right:0;bottom:.02em;height:.07em;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 18px rgba(68,224,226,.55)}\n#wh .gcap{gap:10px;max-width:440px}#wh .gtop{display:flex;justify-content:space-between;align-items:center}#wh .gc{display:flex;align-items:baseline;gap:6px;font:700 12px var(--font-mono);color:var(--fg-3)}#wh .gc .gi{display:inline-block;font:700 22px/1 var(--font-mono);color:#fff;overflow:hidden;height:1em}\n#wh .gbar{display:flex;gap:4px;margin-top:4px}#wh .gbar i{flex:1;height:2px;background:rgba(255,255,255,.12);overflow:hidden}#wh .gbar b{display:block;height:100%;background:#44E0E2;transform-origin:left;transform:scaleX(0)}\n#wh .gnav{display:flex;gap:8px;margin-top:6px}#wh .gnav button{all:unset;cursor:pointer;width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--border-2);color:var(--fg-1);font:600 16px/1 var(--font-sans);transition:border-color .25s,color .25s,background .25s}#wh .gnav button:hover{border-color:#44E0E2;color:#44E0E2;background:rgba(68,224,226,.08)}#wh .gnav button:focus-visible{outline:2px solid #44E0E2;outline-offset:2px}\n@media(max-width:860px){#wh .rig{height:56vh}#wh .f1{inset:0 4%}#wh .f2,#wh .beam{display:none}}";
   const U = 'https://nkisi.in/wp-content/uploads/elementor/thumbs/';
@@ -51485,7 +53248,7 @@ try { (() => {
 
 // ui_kits/website/WorkHeroFilm.v1.js
 try { (() => {
-/* N'kisi — Our Work hero (B Filmstrip gate). Needs gsap + ScrollTrigger. */
+/* N'kisi - Our Work hero (B Filmstrip gate). Needs gsap + ScrollTrigger. */
 (() => {
   const CSS = "#wh{position:relative;min-height:min(100vh,860px);overflow:hidden;background:#061012;border-top:1px solid var(--border-1);border-bottom:1px solid var(--border-1)}\n#wh .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px var(--gutter) 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:24px}\n#wh .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#wh .h1{margin:0;font:var(--text-display);font-size:clamp(44px,6vw,84px);line-height:1.02;letter-spacing:var(--ls-display)}#wh .h1 .wd{display:inline-block;white-space:nowrap}#wh .h1 .ch{display:inline-block}\n#wh .lead{margin:0;color:var(--fg-2);font-size:clamp(16px,1.3vw,19px);line-height:1.6;max-width:520px;text-wrap:pretty}\n#wh .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n#wh .ctas{display:flex;gap:12px;flex-wrap:wrap}#wh .btn{display:inline-flex;align-items:center;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;transition:background .25s,border-color .25s,color .25s}#wh .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#wh .btn.p:hover{background:#7FF0F1;color:#04191A}#wh .btn.s{border:1px solid var(--border-2);color:var(--fg-1)}#wh .btn.s:hover{border-color:#44E0E2;color:#44E0E2}\n#wh .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(32px,5vw,80px);align-items:center;min-height:min(100vh,860px)}#wh .l{display:flex;flex-direction:column;gap:24px}\n#wh .gcap{display:flex;flex-direction:column;gap:6px;padding-top:20px;border-top:1px solid var(--border-1);max-width:420px}#wh .gk{color:#44E0E2}#wh .gn{font:600 18px/1.3 var(--font-sans)}#wh .gd{color:var(--fg-2);font-size:14px}\n#wh .film{position:relative;height:min(78vh,680px);overflow:hidden;transform:rotate(3deg);background:#030809;padding:0 28px;border-left:1px solid var(--border-1);border-right:1px solid var(--border-1);-webkit-mask:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(transparent,#000 14%,#000 86%,transparent)}\n#wh .film:before,#wh .film:after{content:\"\";position:absolute;top:0;bottom:0;width:14px;background:repeating-linear-gradient(transparent 0 10px,rgba(68,224,226,.3) 10px 22px);z-index:2}#wh .film:before{left:6px}#wh .film:after{right:6px}\n#wh .tr{display:flex;flex-direction:column;gap:18px}#wh .fr{position:relative;aspect-ratio:4/3;overflow:hidden;filter:grayscale(1) brightness(.5);transition:filter .5s}#wh .fr.on{filter:none}#wh .fr img{width:100%;height:100%;object-fit:cover;display:block}#wh .fr span{position:absolute;left:10px;bottom:10px;color:#fff}\n#wh .gate{position:absolute;left:0;right:0;top:50%;height:1px;background:#44E0E2;box-shadow:0 0 14px #44E0E2;z-index:3}#wh .gl{position:absolute;right:30px;top:calc(50% - 18px);color:#44E0E2;z-index:3}\n@media(max-width:860px){#wh .wrap{grid-template-columns:minmax(0,1fr)}#wh .film{height:50vh}}\n#wh .crumb{display:flex;gap:8px;font:var(--text-label);color:var(--fg-3)}#wh .crumb b{font-weight:inherit;color:var(--fg-1)}#wh .crumb a{color:inherit;text-decoration:none}#wh .crumb a:hover{color:#44E0E2}#wh .h1 .acc .ch{color:#44E0E2}#wh .btn .ar{display:inline-block;margin-left:8px;transition:transform .3s}#wh .btn:hover .ar{transform:translateY(3px)}";
   const U = 'https://nkisi.in/wp-content/uploads/elementor/thumbs/';
@@ -51694,9 +53457,9 @@ try { (() => {
 
 // ui_kits/website/WorkHeroL.js
 try { (() => {
-/* N'kisi — Our Work hero (L · Editorial split). Needs gsap + ScrollTrigger. */
+/* N'kisi - Our Work hero (L · Editorial split). Needs gsap + ScrollTrigger. */
 (() => {
-  const CSS = "#wl{position:relative;overflow:hidden;background:#061012;border-bottom:1px solid var(--border-1)}\n#wl .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px var(--gutter) 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:24px}\n#wl .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#wl .h1{margin:0;font:var(--text-display);line-height:1.02}\n#wl .lead{margin:0;color:var(--fg-2);text-wrap:pretty}\n#wl .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n#wl .ctas{display:flex;gap:12px;flex-wrap:wrap}#wl .btn{display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;transition:background .25s,border-color .25s,color .25s}#wl .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#wl .btn.p:hover{background:#7FF0F1;color:#04191A}#wl .btn.s{border:1px solid var(--border-2);color:var(--fg-1)}#wl .btn.s:hover{border-color:#44E0E2;color:#44E0E2}#wl .btn .ar{display:inline-block;transition:transform .3s}#wl .btn:hover .ar{transform:translateY(3px)}\n#wl .m{display:block;overflow:hidden;padding-bottom:.06em}#wl .m>span{display:block}\n#wl .wrap{min-height:min(100vh,860px);justify-content:center;gap:48px;padding-top:120px;padding-bottom:40px}\n#wl .rule{position:relative;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:16px 0}#wl .rule .ln{position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--border-1);transform-origin:0 50%}\n#wl .gd{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,5vw,88px);align-items:center}#wl .tx{display:flex;flex-direction:column;gap:28px}#wl .h1{font-size:clamp(52px,6.2vw,100px);line-height:.95;letter-spacing:-.025em}#wl .lead{max-width:440px}\n#wl .acc{position:relative;display:inline-block}#wl .ul{position:absolute;left:0;right:.12em;bottom:.03em;height:.06em;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 16px rgba(68,224,226,.5)}\n#wl .stg{position:relative;display:flex;flex-direction:column;gap:28px}#wl .glow{position:absolute;left:6%;right:6%;top:6%;height:62%;background:radial-gradient(closest-side,rgba(68,224,226,.2),transparent);filter:blur(40px);pointer-events:none}\n#wl .fw{position:relative}#wl .fr{position:relative;aspect-ratio:16/9;overflow:hidden;background:#071314;box-shadow:0 50px 100px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06);transition:box-shadow .3s}\n#wl .sl{position:absolute;inset:0}#wl .sl video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:0;transition:opacity .8s}#wl .fr.has .sl video{opacity:1}\n#wl .vph{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 1px,transparent 1px 14px),radial-gradient(ellipse at center,#0E2225,#071314 70%);transition:opacity .6s}#wl .fr.has .vph{opacity:0;pointer-events:none}\n#wl .vph b{font:600 clamp(18px,1.8vw,24px)/1.25 var(--font-display);color:var(--fg-1)}#wl .vph .mono:first-child{color:#44E0E2}\n#wl .pick{margin-top:6px;padding:10px 14px;border:1px solid var(--border-2);color:var(--fg-1);cursor:pointer;transition:border-color .25s,color .25s}#wl .pick:hover{border-color:#44E0E2;color:#44E0E2}\n#wl .fr.drag{box-shadow:0 50px 100px rgba(0,0,0,.6),0 0 0 2px #44E0E2}\n#wl .fr:after{content:\"\";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(3,8,9,.45),transparent 26%,transparent 72%,rgba(3,8,9,.35))}\n#wl .gl{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(520px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.1),transparent 50%);opacity:0;transition:opacity .4s}#wl .fw:hover .gl{opacity:1}\n#wl .tag{position:absolute;left:20px;top:18px;z-index:4;color:#fff}\n#wl .cb{position:absolute;z-index:5;width:20px;height:20px;border:0 solid #44E0E2;pointer-events:none}#wl .c1{left:-12px;top:-12px;border-left-width:1px;border-top-width:1px}#wl .c2{right:-12px;top:-12px;border-right-width:1px;border-top-width:1px}#wl .c3{left:-12px;bottom:-12px;border-left-width:1px;border-bottom-width:1px}#wl .c4{right:-12px;bottom:-12px;border-right-width:1px;border-bottom-width:1px}\n#wl .cap{margin:0;display:grid;grid-template-columns:minmax(0,1.7fr) repeat(3,minmax(0,1fr));gap:20px}#wl .cap div{position:relative;display:flex;flex-direction:column;gap:8px;padding-top:14px}#wl .cap .hl{position:absolute;left:0;right:0;top:0;height:1px;background:var(--border-2);transform-origin:0 50%}#wl .cap div:first-child .hl{background:#44E0E2}#wl .cap dt{color:var(--fg-3)}#wl .cap dd{margin:0;font:500 15px/1.35 var(--font-sans);color:var(--fg-1)}\n#wl .trust{position:relative;display:flex;flex-direction:column;gap:6px;padding:28px 0 56px;border-top:1px solid var(--border-1)}\n#wl .trh{max-width:1280px;width:100%;margin:0 auto 10px;padding:0 var(--gutter);box-sizing:border-box;display:flex;justify-content:space-between;gap:20px}\n#wl .mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}#wl .mt{display:inline-flex;white-space:nowrap;will-change:transform}\n#wl .mt{--k:0em;display:inline-flex;align-items:center;white-space:nowrap;will-change:transform}\n#wl .mt span{display:inline-flex;align-items:flex-start;gap:.14em;padding-right:.5em;position:relative;cursor:default}\n#wl .mt b{display:inline-flex;font-weight:inherit}\n#wl .mt span.it b{font:italic 400 clamp(46px,6.2vw,100px)/1.1 'Zilla Slab',Georgia,serif;letter-spacing:calc(-.015em + var(--k))}\n#wl .mt span.up b{font:800 clamp(34px,4.4vw,70px)/1.1 var(--font-sans);text-transform:uppercase;letter-spacing:calc(-.03em + var(--k))}\n#wl .mt em{display:inline-block;font-style:inherit;color:#E9F1F1;transition:color .45s,transform .7s cubic-bezier(.2,.8,.2,1),-webkit-text-stroke-color .45s;transition-delay:calc(var(--i)*22ms)}\n#wl .mt span.up em{color:transparent;-webkit-text-stroke:1.2px rgba(233,241,241,.55)}\n#wl .mt span:hover em{color:#44E0E2;transform:translateY(-.07em)}#wl .mt span.up:hover em{-webkit-text-stroke-color:#44E0E2}\n#wl .mt sup{font-size:12px;line-height:1;letter-spacing:.08em;color:#44E0E2;margin-top:.9em;transition:transform .5s}#wl .mt span:hover sup{transform:translateY(-4px)}\n#wl .mt i{align-self:center;width:1px;height:.9em;margin-left:.35em;background:linear-gradient(transparent,#44E0E2,transparent);transform:rotate(18deg);font-size:clamp(34px,4.4vw,70px)}\n#wl .h1{font-family:var(--font-sans);font-weight:800;letter-spacing:-.045em}#wl .h1 .w2{font:italic 400 1.06em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:var(--fg-2)}#wl .h1 .acc{font-family:'Zilla Slab',Georgia,serif;font-weight:600;letter-spacing:-.02em;color:#44E0E2}\n#wl .lead{font-size:18px;line-height:1.65;color:var(--fg-2)}#wl .cap dd{font:500 18px/1.3 'Zilla Slab',Georgia,serif;letter-spacing:-.005em}#wl .cap dt{letter-spacing:.16em}\n@media(max-width:900px){#wl .gd{grid-template-columns:minmax(0,1fr)}#wl .cap{grid-template-columns:1fr 1fr}#wl .trh .mono:last-child{display:none}}\n#wl .wrap{min-height:100vh;padding-top:88px;padding-bottom:48px;gap:36px;justify-content:center}\n#wl .gd{align-items:center}#wl .tx{gap:24px}\n#wl .h1{font-size:clamp(44px,5.2vw,88px);line-height:1}#wl .h1 .m{padding-bottom:.22em;margin-bottom:-.2em}\n#wl .h1 .acc{padding-bottom:.1em}#wl .ul{bottom:0;height:.055em}\n#wl .lead{font-size:17px;line-height:1.6;max-width:460px}\n#wl .stg{gap:24px}#wl .cap dd{font-size:17px}\n@media(max-height:820px){#wl .h1{font-size:clamp(40px,4.6vw,72px)}#wl .wrap{gap:28px}}\n\n#wl .wrap{min-height:0;justify-content:flex-start;padding-top:28px;padding-bottom:56px}";
+  const CSS = "#wl{position:relative;overflow:hidden;background:#061012;border-bottom:1px solid var(--border-1)}\n#wl .wrap{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px var(--gutter) 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:24px}\n#wl .eb{font:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--fg-accent)}\n#wl .h1{margin:0;font:var(--text-display);line-height:1.02}\n#wl .lead{margin:0;color:var(--fg-2);text-wrap:pretty}\n#wl .mono{font:700 11px/1 var(--font-mono);letter-spacing:.16em;color:var(--fg-3);text-transform:uppercase}\n#wl .ctas{display:flex;gap:12px;flex-wrap:wrap}#wl .btn{display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 24px;font:600 15px/1 var(--font-sans);text-decoration:none;transition:background .25s,border-color .25s,color .25s}#wl .btn.p{background:#44E0E2;color:#04191A;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}#wl .btn.p:hover{background:#7FF0F1;color:#04191A}#wl .btn.s{border:1px solid var(--border-2);color:var(--fg-1)}#wl .btn.s:hover{border-color:#44E0E2;color:#44E0E2}#wl .btn .ar{display:inline-block;transition:transform .3s}#wl .btn:hover .ar{transform:translateY(3px)}\n#wl .m{display:block;overflow:hidden;padding-bottom:.06em}#wl .m>span{display:block}\n#wl .wrap{min-height:min(100vh,860px);justify-content:center;gap:48px;padding-top:120px;padding-bottom:40px}\n#wl .rule{position:relative;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:16px 0}#wl .rule .ln{position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--border-1);transform-origin:0 50%}\n#wl .gd{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,5vw,88px);align-items:center}#wl .tx{display:flex;flex-direction:column;gap:28px}#wl .h1{font-size:clamp(52px,6.2vw,100px);line-height:.95;letter-spacing:-.025em}#wl .lead{max-width:440px}\n#wl .acc{position:relative;display:inline-block}#wl .ul{position:absolute;left:0;right:.12em;bottom:.03em;height:.06em;background:#44E0E2;transform-origin:0 50%;box-shadow:0 0 16px rgba(68,224,226,.5)}\n#wl .stg{position:relative;display:flex;flex-direction:column;gap:28px}#wl .glow{position:absolute;left:6%;right:6%;top:6%;height:62%;background:radial-gradient(closest-side,rgba(68,224,226,.2),transparent);filter:blur(40px);pointer-events:none}\n#wl .fw{position:relative}#wl .fr{position:relative;aspect-ratio:16/9;overflow:hidden;background:#071314;box-shadow:0 50px 100px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06);transition:box-shadow .3s}\n#wl .sl{position:absolute;inset:0}#wl .sl video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:0;transition:opacity .8s}#wl .fr.has .sl video{opacity:1}\n#wl .vph{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 1px,transparent 1px 14px),radial-gradient(ellipse at center,#0E2225,#071314 70%);transition:opacity .6s}#wl .fr.has .vph{opacity:0;pointer-events:none}\n#wl .vph b{font:600 clamp(18px,1.8vw,24px)/1.25 var(--font-display);color:var(--fg-1)}#wl .vph .mono:first-child{color:#44E0E2}\n#wl .pick{margin-top:6px;padding:10px 14px;border:1px solid var(--border-2);color:var(--fg-1);cursor:pointer;transition:border-color .25s,color .25s}#wl .pick:hover{border-color:#44E0E2;color:#44E0E2}\n#wl .fr.drag{box-shadow:0 50px 100px rgba(0,0,0,.6),0 0 0 2px #44E0E2}\n#wl .fr:after{content:\"\";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(3,8,9,.45),transparent 26%,transparent 72%,rgba(3,8,9,.35))}\n#wl .gl{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(520px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.1),transparent 50%);opacity:0;transition:opacity .4s}#wl .fw:hover .gl{opacity:1}\n#wl .tag{position:absolute;left:20px;top:18px;z-index:4;color:#fff}\n#wl .cb{position:absolute;z-index:5;width:20px;height:20px;border:0 solid #44E0E2;pointer-events:none}#wl .c1{left:-12px;top:-12px;border-left-width:1px;border-top-width:1px}#wl .c2{right:-12px;top:-12px;border-right-width:1px;border-top-width:1px}#wl .c3{left:-12px;bottom:-12px;border-left-width:1px;border-bottom-width:1px}#wl .c4{right:-12px;bottom:-12px;border-right-width:1px;border-bottom-width:1px}\n#wl .cap{margin:0;display:grid;grid-template-columns:minmax(0,1.7fr) repeat(3,minmax(0,1fr));gap:20px}#wl .cap div{position:relative;display:flex;flex-direction:column;gap:8px;padding-top:14px}#wl .cap .hl{position:absolute;left:0;right:0;top:0;height:1px;background:var(--border-2);transform-origin:0 50%}#wl .cap div:first-child .hl{background:#44E0E2}#wl .cap dt{color:var(--fg-3)}#wl .cap dd{margin:0;font:500 15px/1.35 var(--font-sans);color:var(--fg-1)}\n#wl .trust{position:relative;display:flex;flex-direction:column;gap:6px;padding:28px 0 56px;border-top:1px solid var(--border-1)}\n#wl .trh{max-width:1280px;width:100%;margin:0 auto 10px;padding:0 var(--gutter);box-sizing:border-box;display:flex;justify-content:space-between;gap:20px}\n#wl .mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}#wl .mt{display:inline-flex;white-space:nowrap;will-change:transform}\n#wl .mt{--k:0em;display:inline-flex;align-items:center;white-space:nowrap;will-change:transform}\n#wl .mt span{display:inline-flex;align-items:flex-start;gap:.14em;padding-right:.5em;position:relative;cursor:default}\n#wl .mt b{display:inline-flex;font-weight:inherit}\n#wl .mt span.it b{font:italic 400 clamp(46px,6.2vw,100px)/1.1 'Zilla Slab',Georgia,serif;letter-spacing:calc(-.015em + var(--k))}\n#wl .mt span.up b{font:800 clamp(34px,4.4vw,70px)/1.1 var(--font-sans);text-transform:uppercase;letter-spacing:calc(-.03em + var(--k))}\n#wl .mt em{display:inline-block;font-style:inherit;color:#E9F1F1;transition:color .45s,transform .7s cubic-bezier(.2,.8,.2,1),-webkit-text-stroke-color .45s;transition-delay:calc(var(--i)*22ms)}\n#wl .mt span.up em{color:transparent;-webkit-text-stroke:1.2px rgba(233,241,241,.55)}\n#wl .mt span:hover em{color:#44E0E2;transform:translateY(-.07em)}#wl .mt span.up:hover em{-webkit-text-stroke-color:#44E0E2}\n#wl .mt sup{font-size:12px;line-height:1;letter-spacing:.08em;color:#44E0E2;margin-top:.9em;transition:transform .5s}#wl .mt span:hover sup{transform:translateY(-4px)}\n#wl .mt i{align-self:center;width:1px;height:.9em;margin-left:.35em;background:linear-gradient(transparent,#44E0E2,transparent);transform:rotate(18deg);font-size:clamp(34px,4.4vw,70px)}\n#wl .h1{font-family:var(--font-sans);font-weight:800;letter-spacing:-.045em}#wl .h1 .w2{font:italic 400 1.06em/1 'Zilla Slab',Georgia,serif;letter-spacing:-.02em;color:var(--fg-2)}#wl .h1 .acc{font-family:'Zilla Slab',Georgia,serif;font-weight:600;letter-spacing:-.02em;color:#44E0E2}\n#wl .lead{font-size:18px;line-height:1.65;color:var(--fg-2)}#wl .cap dd{font:500 18px/1.3 'Zilla Slab',Georgia,serif;letter-spacing:-.005em}#wl .cap dt{letter-spacing:.16em}\n@media(max-width:900px){#wl .gd{grid-template-columns:minmax(0,1fr)}#wl .cap{grid-template-columns:1fr 1fr}#wl .trh .mono:last-child{display:none}}\n#wl .wrap{min-height:100vh;padding-top:88px;padding-bottom:48px;gap:36px;justify-content:center}\n#wl .gd{align-items:center}#wl .tx{gap:24px}\n#wl .h1{font-size:clamp(44px,5.2vw,88px);line-height:1}#wl .h1 .m{padding-bottom:.22em;margin-bottom:-.2em}\n#wl .h1 .acc{padding-bottom:.1em}#wl .ul{bottom:0;height:.055em}\n#wl .lead{font-size:17px;line-height:1.6;max-width:460px}\n#wl .stg{gap:24px}#wl .cap dd{font-size:17px}\n@media(max-height:820px){#wl .h1{font-size:clamp(40px,4.6vw,72px)}#wl .wrap{gap:28px}}\n\n#wl .wrap{min-height:0;justify-content:flex-start;padding-top:28px;padding-bottom:56px}\n@media(max-width:900px){#wl .wrap{padding-top:24px;gap:28px}#wl .rule .mono:nth-child(2){display:none}#wl .h1{font-size:clamp(40px,11vw,56px)}#wl .ctas .btn{flex:1;justify-content:center;padding:0 16px}#wl .cb{display:none}#wl .trust{padding:20px 0 36px}#wl .mt span.it b{font-size:40px}#wl .mt span.up b{font-size:30px}}";
   const U = 'https://nkisi.in/wp-content/uploads/elementor/thumbs/';
   const IMG = [U + 'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg', U + 'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg', U + '0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp', U + 'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg', U + 'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg', U + 'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
   const P = [['Confederation of Indian Industry', 'Team Building', 'Tamil Nadu'], ['Christ University', 'Branding Workshop', 'Bengaluru'], ['Milton Roy India', 'Team Building', 'Chennai'], ['New Horizon College of Engineering', 'Outbound Training', 'Bengaluru'], ['Knowledge Institute of Technology', 'Induction Program', 'Salem'], ['SRM University', 'Branding Workshop', 'Chennai']];
@@ -51762,7 +53525,7 @@ try { (() => {
     };
   };
 
-  /* L — Editorial split v5: 16:9 video holder, credits caption, kinetic client marquee */
+  /* L - Editorial split v5: 16:9 video holder, credits caption, kinetic client marquee */
   function L(el) {
     const CAP = [['Client', 'New Horizon College of Engineering'], ['Programme', 'Outbound Training'], ['Participants', '180 students'], ['Location', 'Bengaluru']];
     const row = (c, cls) => `<div class="mq ${cls}"><div class="mt">${[...CL, ...CL].map((n, j) => `<span class="${j % 2 ? 'up' : 'it'}"><b>${[...n].map((c, k) => `<em style="--i:${k}">${c === ' ' ? '&nbsp;' : c}</em>`).join('')}</b><sup class="mono">${String(j % CL.length + 1).padStart(2, '0')}</sup><i></i></span>`).join('')}</div></div>`;
@@ -52071,7 +53834,7 @@ try { (() => {
 
 // ui_kits/website/WorkHeroVariants.js
 try { (() => {
-/* Work page — "Our work" hero iterations A–D. Needs gsap + ScrollTrigger. */
+/* Work page - "Our work" hero iterations A-D. Needs gsap + ScrollTrigger. */
 (() => {
   const U = 'https://nkisi.in/wp-content/uploads/elementor/thumbs/';
   const IMG = [U + 'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg', U + 'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg', U + '0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp', U + 'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg', U + 'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg', U + 'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
@@ -52113,7 +53876,7 @@ try { (() => {
     return tl;
   };
 
-  /* A — Photo in type */
+  /* A - Photo in type */
   function A(el) {
     el.innerHTML = `<div class="wrap"><span class="eb">Our work</span><div class="tw"><h1 class="big" style="background-image:url(${im(0)})">OUR WORK</h1><h1 class="big b2" style="background-image:url(${im(1)})">OUR WORK</h1></div><div class="row"><p class="lead">${LEAD}</p><div class="capx"><span class="mono k">${P[0][2]}</span><b class="nm">${P[0][0]}</b><span class="mono ds">${P[0][1]}</span></div></div>${ctas}<div class="dots">${P.map((_, i) => `<i${i ? '' : ' class="on"'}></i>`).join('')}</div></div>`;
     const a = $('.big', el),
@@ -52201,7 +53964,7 @@ try { (() => {
     });
   }
 
-  /* B — Filmstrip gate */
+  /* B - Filmstrip gate */
   function B(el) {
     const fr = [...P, ...P].map((p, i) => `<div class="fr" data-i="${i % N}"><img src="${im(i)}" alt=""><span class="mono">${String(i % N + 1).padStart(2, '0')} · ${p[2]}</span></div>`).join('');
     el.innerHTML = `<div class="wrap"><div class="l"><span class="eb">Our work</span><h1 class="h1">${chars('Every programme,')}<br>${chars('a story')}</h1><p class="lead">${LEAD}</p>${ctas}<div class="gcap"><span class="mono gk">Now showing</span><b class="gn">${P[0][0]}</b><span class="gd">${P[0][1]}</span></div></div><div class="film"><div class="tr">${fr}</div><i class="gate"></i><span class="mono gl">GATE</span></div></div>`;
@@ -52287,7 +54050,7 @@ try { (() => {
     });
   }
 
-  /* C — Shutter mosaic */
+  /* C - Shutter mosaic */
   function C(el) {
     el.innerHTML = `<div class="mos">${Array.from({
       length: 12
@@ -52375,7 +54138,7 @@ try { (() => {
     });
   }
 
-  /* D — Client marquee */
+  /* D - Client marquee */
   function D(el) {
     const row = d => `<div class="mq" data-d="${d}"><div class="mt">${[...CL, ...CL].map((c, i) => `<span>${c}<i></i></span>`).join('')}</div></div>`;
     el.innerHTML = `<div class="wrap"><span class="eb">Our work</span><h1 class="h1">${chars('Trusted by the')}<br>${chars('people we train')}</h1><p class="lead">${LEAD}</p>${ctas}</div><div class="rows">${row(1)}${row(-1)}${row(1)}</div><div class="spot"><img src="${im(0)}" alt=""></div>`;
@@ -52489,7 +54252,7 @@ try { (() => {
 
 // ui_kits/website/WorkHeroVariants2.js
 try { (() => {
-/* Work page — "Our work" hero iterations E–H. Needs gsap + ScrollTrigger. */
+/* Work page - "Our work" hero iterations E-H. Needs gsap + ScrollTrigger. */
 (() => {
   const U = 'https://nkisi.in/wp-content/uploads/elementor/thumbs/';
   const IMG = [U + 'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg', U + 'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg', U + '0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp', U + 'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg', U + 'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg', U + 'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
@@ -52515,7 +54278,7 @@ try { (() => {
     ease: 'power3.out'
   });
 
-  /* E — Aperture: pinned; a lens opens on scroll, then programme photos cycle inside it */
+  /* E - Aperture: pinned; a lens opens on scroll, then programme photos cycle inside it */
   function E(el) {
     el.innerHTML = `<div class="pin"><div class="ap">${P.map((p, i) => `<img src="${im(i)}" alt="" data-i="${i}">`).join('')}<i class="sh"></i></div><i class="ring"></i><div class="hl"><span class="eb">Our work</span><h1 class="h1"><span class="t1">${chars('Every project,')}</span><span class="t2">${chars('seen up close')}</span></h1></div><div class="cap"><span class="mono k">${P[0][2]} · ${P[0][3]}</span><b class="nm">${P[0][0]}</b><span class="ds">${P[0][1]}</span></div><div class="ix"><b class="n">01</b><span>/ ${nn(N - 1)}</span></div><div class="ft"><p class="lead">${LEAD}</p>${ctas}</div><span class="mono cue">Scroll to open ↓</span></div>`;
     const imgs = $$('.ap img', el),
@@ -52624,7 +54387,7 @@ try { (() => {
     });
   }
 
-  /* F — 3D ring: pinned; programme photos ride a rotating cylinder, front card is featured */
+  /* F - 3D ring: pinned; programme photos ride a rotating cylinder, front card is featured */
   function F(el) {
     const M = 8;
     el.innerHTML = `<div class="pin"><div class="l"><span class="eb">Our work</span><h1 class="h1">${chars('Around the')}<br><span class="acc">${chars('room')}</span></h1><p class="lead">${LEAD}</p>${ctas}<div class="cap"><span class="mono k">${P[0][2]}</span><b class="nm">${P[0][0]}</b><span class="ds">${P[0][1]}</span></div></div><div class="sc"><div class="cyl">${Array.from({
@@ -52728,7 +54491,7 @@ try { (() => {
     });
   }
 
-  /* G — Split-flap board: a departures-style board flips through programmes */
+  /* G - Split-flap board: a departures-style board flips through programmes */
   function G(el) {
     const W1 = 28,
       W2 = 30,
@@ -52854,7 +54617,7 @@ try { (() => {
     });
   }
 
-  /* H — Zoom-out grid: starts on one full-bleed photo, scroll pulls back to reveal the whole body of work */
+  /* H - Zoom-out grid: starts on one full-bleed photo, scroll pulls back to reveal the whole body of work */
   function H(el) {
     const T = 15,
       C = 7;
@@ -52955,7 +54718,7 @@ try { (() => {
 
 // ui_kits/website/WorkHeroVariants3.js
 try { (() => {
-/* Work page — "Our work" hero iterations I–K (premium). Needs gsap + ScrollTrigger. */
+/* Work page - "Our work" hero iterations I-K (premium). Needs gsap + ScrollTrigger. */
 (() => {
   const U = 'https://nkisi.in/wp-content/uploads/elementor/thumbs/';
   const IMG = [U + 'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg', U + 'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg', U + '0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp', U + 'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg', U + 'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg', U + 'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
@@ -52969,7 +54732,7 @@ try { (() => {
   const ctas = '<div class="ctas"><a class="btn p" href="#">View all projects ↓</a><a class="btn s" href="#">Work with us</a></div>';
   const m = t => `<span class="m"><span>${t}</span></span>`;
 
-  /* I — Editorial index: giant serif list, cursor-following image reveal */
+  /* I - Editorial index: giant serif list, cursor-following image reveal */
   function I(el) {
     el.innerHTML = `<div class="wrap"><div class="tp"><div class="hl"><span class="eb">Our work · Index</span><h1 class="h1">${m('Selected')}${m('<em>programmes</em>')}</h1></div><p class="lead">${LEAD}</p></div><div class="ls">${P.map((p, i) => `<a class="r" href="#" data-i="${i}"><i class="hr"></i><span class="n mono">${nn(i)}</span><span class="t">${m(`<b>${p[0]}</b>`)}</span><span class="k mono">${p[1]}</span><span class="c">${p[3]}</span></a>`).join('')}</div><div class="bt">${ctas}<span class="mono">${String(N).padStart(2, '0')} programmes · hover to preview</span></div></div><div class="pv"><div class="pvi">${P.map((p, i) => `<img src="${im(i)}" alt="">`).join('')}</div></div>`;
     const pv = $('.pv', el),
@@ -53094,7 +54857,7 @@ try { (() => {
     });
   }
 
-  /* J — Cinematic showreel: letterbox opens, chapters wipe across, timecode runs */
+  /* J - Cinematic showreel: letterbox opens, chapters wipe across, timecode runs */
   function J(el) {
     el.innerHTML = `<div class="stg">${P.map((p, i) => `<div class="sl"><img src="${im(i)}" alt=""></div>`).join('')}<i class="edge"></i><i class="vg"></i></div><i class="bar t"></i><i class="bar b"></i><div class="wrap"><span class="eb">Our work · Showreel</span><h1 class="h1">${m('Stories from')}${m('<span class="o">the field</span>')}</h1><p class="lead">${LEAD}</p>${ctas}</div><div class="hud"><div class="np"><span class="mono">Now playing · <span class="k">${P[0][2]}</span></span><b class="nm">${P[0][0]}</b></div><div class="ch">${P.map((p, i) => `<button type="button" aria-label="${p[0]}"><i><b></b></i><span class="mono">${nn(i)}</span></button>`).join('')}</div><span class="tc mono">00:00:00:00</span></div>`;
     const sls = $$('.sl', el),
@@ -53264,7 +55027,7 @@ try { (() => {
     }, 0);
   }
 
-  /* K — Spatial gallery: pinned; scrolling flies the camera through floating programme photos */
+  /* K - Spatial gallery: pinned; scrolling flies the camera through floating programme photos */
   function K(el) {
     const M = 14,
       D = 650,
@@ -53394,7 +55157,7 @@ try { (() => {
 
 // ui_kits/website/WorkHeroVariants4.js
 try { (() => {
-/* Work page — "Our work" hero iterations L–M (professional / premium). Needs gsap + ScrollTrigger. */
+/* Work page - "Our work" hero iterations L-M (professional / premium). Needs gsap + ScrollTrigger. */
 (() => {
   const U = 'https://nkisi.in/wp-content/uploads/elementor/thumbs/';
   const IMG = [U + 'pexels-photo-18304835-18304835-scaled-ro2g9ifckfobgu41eh9ce9g8jas3822m2xrc4mzsg4.jpg', U + 'people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg', U + '0x0-qrkx6s9he5yfugidh6fufl1z9g0x8hjvvdiub6eax0.webp', U + 'pexels-photo-36765734-36765734-scaled-ro2g82q84jpjqa74scwv34hvv3uwgpddjtvmqf4fyc.jpg', U + 'a-qrkhmp5j318nv42ezktp7f58l2mbp71qj7e8smuchw.jpg', U + 'g93d7b3757e829734dd2df3799375dde05772e09621afc9db398187c27f2235a2d605be8065ce854eeb18de5b8cd9ab84dfae0cfa354ec95e46f109c2e41f7115_1280-3639565-ro2g4xxlcff512qz305mrwykkvaut0xl4bld57rop0.jpg'];
@@ -53461,7 +55224,7 @@ try { (() => {
     };
   };
 
-  /* L — Editorial split v5: 16:9 video holder, credits caption, kinetic client marquee */
+  /* L - Editorial split v5: 16:9 video holder, credits caption, kinetic client marquee */
   function L(el) {
     const CAP = [['Client', 'New Horizon College of Engineering'], ['Programme', 'Outbound Training'], ['Participants', '180 students'], ['Location', 'Bengaluru']];
     const row = (c, cls) => `<div class="mq ${cls}"><div class="mt">${[...CL, ...CL].map((n, j) => `<span class="${j % 2 ? 'up' : 'it'}"><b>${[...n].map((c, k) => `<em style="--i:${k}">${c === ' ' ? '&nbsp;' : c}</em>`).join('')}</b><sup class="mono">${String(j % CL.length + 1).padStart(2, '0')}</sup><i></i></span>`).join('')}</div></div>`;
@@ -53736,11 +55499,11 @@ try { (() => {
     magnet(el);
   }
 
-  /* M — Full-bleed, quiet luxury */
+  /* M - Full-bleed, quiet luxury */
   function M(el) {
     el.innerHTML = `<div class="bg">${P.map((p, i) => `<img src="${im(i)}" alt="">`).join('')}<i class="gr"></i></div><div class="cols">${'<i></i>'.repeat(4)}</div>
 <div class="wrap"><div class="tr"><span class="eb">${m('Our work')}</span><nav class="idx">${['College', 'Content', 'Corporate'].map((c, i) => `<a href="#"><span class="mono">${nn(i)}</span>${m(c)}</a>`).join('')}</nav></div>
-<div class="bt"><h1 class="h1">${m('The work speaks')}${m('<span class="acc">in rooms full</span>')}${m('<span class="acc">of people.</span>')}</h1><div class="side"><p class="lead">${LEAD}</p>${ctas}<div class="now"><div class="nh"><span class="mono">Now showing</span><span class="mono"><b class="ix">${nn(0)}</b> — ${nn(N - 1)}</span></div><span class="m"><b class="nm">${P[0][0]}</b></span><span class="mono ds">${P[0][1]} · ${P[0][2]}</span><div class="dots">${P.map((_, i) => `<button type="button" aria-label="${P[i][0]}"><i></i></button>`).join('')}</div></div></div></div></div>`;
+<div class="bt"><h1 class="h1">${m('The work speaks')}${m('<span class="acc">in rooms full</span>')}${m('<span class="acc">of people.</span>')}</h1><div class="side"><p class="lead">${LEAD}</p>${ctas}<div class="now"><div class="nh"><span class="mono">Now showing</span><span class="mono"><b class="ix">${nn(0)}</b> - ${nn(N - 1)}</span></div><span class="m"><b class="nm">${P[0][0]}</b></span><span class="mono ds">${P[0][1]} · ${P[0][2]}</span><div class="dots">${P.map((_, i) => `<button type="button" aria-label="${P[i][0]}"><i></i></button>`).join('')}</div></div></div></div></div>`;
     const bgs = $$('.bg img', el),
       nm = $('.nm', el),
       ds = $('.ds', el),
@@ -53882,15 +55645,14 @@ try { (() => {
 // Copied omelette starter. Re-running copy_starter_component with this kind overwrites this file with the latest version (page content is unaffected).
 /* BEGIN USAGE */
 /**
- * <image-slot> — user-fillable image placeholder.
+ * <image-slot> - user-fillable image placeholder.
  *
  * Drop this into a deck, mockup, or page wherever a design needs an image.
  * You control the slot's shape; it sizes to its container by default. When the search_stock_photos tool
- * is available, prefill the slot by default — write the photo's URL into
+ * is available, prefill the slot by default - write the photo's URL into
  * src (with credit/credit-href); the user can still fill or replace it
  * by dragging an image file onto it (or clicking to browse). The dropped
- * image persists across reloads via a .image-slots.state.json sidecar —
- * same read-via-fetch / write-via-window.omelette pattern as
+ * image persists across reloads via a .image-slots.state.json sidecar -  * same read-via-fetch / write-via-window.omelette pattern as
  * design_canvas.jsx, so the filled slot shows on share links, downloaded
  * zips, and PPTX export. Outside the omelette runtime the slot is read-only.
  *
@@ -53901,19 +55663,18 @@ try { (() => {
  * sidecar; keep slot ids distinct across them.
  *
  * Attributes:
- *   id           Persistence key. REQUIRED for the drop to survive reload —
- *                every slot on the page needs a distinct id.
+ *   id           Persistence key. REQUIRED for the drop to survive reload -  *                every slot on the page needs a distinct id.
  *   shape        'rect' | 'rounded' | 'circle' | 'pill'   (default 'rounded')
  *                'circle' applies 50% border-radius; on a non-square slot
- *                that's an ellipse — set equal width and height for a true
+ *                that's an ellipse - set equal width and height for a true
  *                circle.
  *   radius       Corner radius in px for 'rounded'.       (default 12)
- *   mask         Any CSS clip-path value. Overrides `shape` — use this for
+ *   mask         Any CSS clip-path value. Overrides `shape` - use this for
  *                hexagons, blobs, arbitrary polygons.
  *   fit          Initial framing baseline: cover | contain.   (default 'cover')
  *                cover starts the image filling the frame (overflow cropped);
  *                contain starts it fully visible (letterboxed). Either way the
- *                user can always pan/scale from there — double-click, or the
+ *                user can always pan/scale from there - double-click, or the
  *                Edit control, enters reframe mode (drag to move, scroll or
  *                corner-handles to scale; Escape / click-out commits). The
  *                crop persists alongside the image in the sidecar.
@@ -53928,34 +55689,33 @@ try { (() => {
  *                plus.unsplash.com, …): an Unsplash src with no credit
  *                renders an error tile INSTEAD of the photo (Unsplash
  *                terms forbid showing their photos unattributed). Use the
- *                exact form 'Photo by {photographer name} on Unsplash' —
- *                the overlay then links the name to credit-href and
+ *                exact form 'Photo by {photographer name} on Unsplash' -  *                the overlay then links the name to credit-href and
  *                'Unsplash' to the Unsplash homepage, and links back to
  *                unsplash.com automatically get the required utm referral
  *                params appended at render time. The credit belongs to
  *                the src image, so it only shows while src is what's
- *                displayed — a user-dropped image hides it.
+ *                displayed - a user-dropped image hides it.
  *   credit-href  Link for the photographer's name in the credit overlay
  *                (their Unsplash profile URL from the stock-photo search
- *                results). http(s) URLs only — anything else renders the
+ *                results). http(s) URLs only - anything else renders the
  *                name as plain text.
  *
  * Sizing: the slot fills its container by default (width/height 100%).
- * Put it in a sized wrapper — absolutely positioned, a grid cell, a fixed
- * frame — and it takes exactly that box. When the parent's height is
+ * Put it in a sized wrapper - absolutely positioned, a grid cell, a fixed
+ * frame - and it takes exactly that box. When the parent's height is
  * indefinite (ordinary flow), it falls back to full width at a 3:2 aspect
  * ratio instead of collapsing. In a shrink-to-fit parent (a float,
  * width:max-content, an unsized absolute wrapper), percentages have
- * nothing to resolve against — size the slot or its wrapper explicitly
+ * nothing to resolve against - size the slot or its wrapper explicitly
  * there. For a fixed-size slot, set
  * width/height on the element itself (inline style), which overrides the
  * default. When
  * layering content above a slot (full-bleed layouts), make the overlay
- * click-through — pointer-events: none on scrims/text plates, re-enabled
- * on interactive children — so the slot's hover controls stay reachable.
+ * click-through - pointer-events: none on scrims/text plates, re-enabled
+ * on interactive children - so the slot's hover controls stay reachable.
  * Keep the slot's bottom-left corner visually clear as well: the credit
  * overlay renders there, and a dark fade or text plate covering it hides
- * the attribution Unsplash's terms require — end the fade above that
+ * the attribution Unsplash's terms require - end the fade above that
  * corner, or keep it nearly transparent where the credit sits.
  *
  * Usage:
@@ -53983,16 +55743,16 @@ try { (() => {
   //    params appended when absent (credit-href values live in page
   //    content that can't be edited after the fact).
   // Keep the utm_source value in sync with UTM_SOURCE in
-  // platform/web-agent/unsplash.ts — this file is a project-local
+  // platform/web-agent/unsplash.ts - this file is a project-local
   // artifact and cannot import it (equality is pinned by tests).
   const UNSPLASH_HOMEPAGE_HREF = 'https://unsplash.com/?utm_source=claude_design&utm_medium=referral';
   // Host rule mirrors the hotlink validator that admits Unsplash srcs into
   // pages in the first place (cdn$ in unsplash.ts: apex or any subdomain)
-  // — Unsplash+ results serve from plus.unsplash.com, not just images.*,
+  // - Unsplash+ results serve from plus.unsplash.com, not just images.*,
   // and an admitted-but-uncredited photo must error whatever unsplash
   // host it rides on.
   // Trailing-dot FQDNs (images.unsplash.com.) are the same host to the
-  // browser but would miss the regex — strip one dot so the check fails
+  // browser but would miss the regex - strip one dot so the check fails
   // CLOSED (unrecognized-but-real Unsplash srcs must error, not render).
   const isUnsplashHost = u => {
     try {
@@ -54023,13 +55783,13 @@ try { (() => {
       return href;
     }
   };
-  // 2× a ~600px slot in a 1920-wide deck — retina-sharp without making the
+  // 2× a ~600px slot in a 1920-wide deck - retina-sharp without making the
   // sidecar enormous. A 1200px WebP at q=0.85 is ~150-300KB.
   const MAX_DIM = 1200;
   // Raster formats only. SVG is excluded (can carry script; createImageBitmap
   // on SVG blobs is inconsistent). GIF is excluded because the canvas
   // re-encode keeps only the first frame, so an animated GIF would silently
-  // go still — better to reject than surprise.
+  // go still - better to reject than surprise.
   const ACCEPT = ['image/png', 'image/jpeg', 'image/webp', 'image/avif'];
 
   // ── Shared sidecar store ────────────────────────────────────────────────
@@ -54039,7 +55799,7 @@ try { (() => {
   // the host allowlists to *.state.json basenames only.
   const subs = new Set();
   let slots = {};
-  // ids explicitly cleared before the sidecar fetch resolved — otherwise
+  // ids explicitly cleared before the sidecar fetch resolved - otherwise
   // the merge below can't tell "never set" from "just deleted" and would
   // resurrect the sidecar's stale value.
   const tombstones = new Set();
@@ -54053,7 +55813,7 @@ try { (() => {
       if (j && typeof j === 'object') {
         const merged = Object.assign({}, j, slots);
         // A framing-only write that raced ahead of hydration must not
-        // drop a user image that's only on disk — inherit u from the
+        // drop a user image that's only on disk - inherit u from the
         // sidecar for any in-memory entry that lacks one.
         for (const k in slots) {
           if (merged[k] && !merged[k].u && j[k]) {
@@ -54079,14 +55839,13 @@ try { (() => {
   let saveDirty = false;
   // Unload-time flush: save()'s serialization defers a mid-RTT re-fire to a
   // .then that never runs in an unloading document, silently dropping a
-  // pagehide commit. Post the current slots immediately instead — content
+  // pagehide commit. Post the current slots immediately instead - content
   // is a superset snapshot of any in-flight save's, the write is a
   // whole-file last-writer-wins replace, and postMessage FIFO delivers it
   // to the host after the in-flight one, so a backend-side reorder at
   // worst reproduces the dropped-commit outcome this flush improves on.
   // Guarded on the initial sidecar read: pre-hydration slots can miss
-  // other slots' persisted entries, and flushing it would clobber them —
-  // that narrow case stays best-effort (the in-memory merge in load()
+  // other slots' persisted entries, and flushing it would clobber them -   // that narrow case stays best-effort (the in-memory merge in load()
   // cannot happen in an unloading document anyway).
   function flushNow() {
     if (!loaded) return;
@@ -54137,7 +55896,7 @@ try { (() => {
       if (!loaded) tombstones.add(id);
     }
     subs.forEach(fn => fn());
-    // A drop is rare + high-value — write immediately so nav-away can't lose
+    // A drop is rare + high-value - write immediately so nav-away can't lose
     // it. Gate on the initial read so we don't overwrite a sidecar we haven't
     // merged yet; the merge in load() keeps this change once the read lands.
     if (loaded) save();else load().then(save);
@@ -54169,15 +55928,14 @@ try { (() => {
   const stylesheet =
   // Fill the container by default: slots are usually placed inside a
   // sized wrapper (a hero frame, a grid cell, an inset:0 layer) and are
-  // expected to take that box — a fixed intrinsic size would render as
+  // expected to take that box - a fixed intrinsic size would render as
   // a small tile in the corner of a full-bleed wrapper instead.
   // aspect-ratio is the companion fallback that keeps a bare slot
   // visible when the parent's height is indefinite: height:100%
   // resolves to auto there, and the ratio then derives height from
   // width instead of letting the slot collapse to zero height.
   // Explicit width/height on the element override all of this.
-  // color:inherit (not a fixed near-black): the placeholder chrome —
-  // empty-state icon/caption (currentColor) and the dashed ring — must
+  // color:inherit (not a fixed near-black): the placeholder chrome -     // empty-state icon/caption (currentColor) and the dashed ring - must
   // read on dark decks too, and the slide's own text color is the one
   // color guaranteed to contrast with the slide background. The soft
   // look comes from opacity on those parts, not from a baked-in alpha.
@@ -54202,13 +55960,13 @@ try { (() => {
   // legible over the image.
   // The UA [popover] base rule styles the element in EVERY state (only
   // display:none is gated on :not(:popover-open), and the display:flex
-  // below overrides that) — so the UA resets live HERE, like .spill's,
+  // below overrides that) - so the UA resets live HERE, like .spill's,
   // or the ordinary hover-state strip renders as a bordered Canvas box
   // centered by margin:auto. inset:auto precedes top/right (shorthand).
   '.ctl{position:absolute;inset:auto;top:8px;right:8px;margin:0;border:0;padding:0;' + '  background:transparent;overflow:visible;' + '  display:flex;gap:6px;opacity:0;pointer-events:none;transition:opacity .12s;z-index:2;' + '  white-space:nowrap}' +
   // While reframing, the spill owns the top layer and would swallow every
   // click on the in-frame controls. Promoting .ctl into the top layer
-  // ABOVE the spill (shown after it — later popovers stack higher) keeps
+  // ABOVE the spill (shown after it - later popovers stack higher) keeps
   // Edit-as-toggle and Replace clickable mid-reframe. _applyView pins it
   // to the frame's top-right in viewport px (translateX(-100%)
   // right-aligns against the computed left edge); inset:auto clears the
@@ -54217,34 +55975,33 @@ try { (() => {
   // Replacement in flight: after a src swap the browser keeps painting
   // the PREVIOUS image until the new one decodes, so a Replace would
   // flash the old photo and then pop. Hide the stale frame (visibility,
-  // not display — _applyView geometry still applies) and spin until the
+  // not display - _applyView geometry still applies) and spin until the
   // new image reports in (load/error clears data-swapping).
   ':host([data-swapping]) .frame img{visibility:hidden}' + '.loading{position:absolute;inset:0;display:none;align-items:center;' + '  justify-content:center;pointer-events:none}' + ':host([data-swapping]) .loading{display:flex}' + '.loading::after{content:"";width:22px;height:22px;border-radius:50%;' + '  border:2px solid rgba(127,127,127,.25);border-top-color:currentColor;' + '  animation:om-slot-spin .7s linear infinite}' + '@keyframes om-slot-spin{to{transform:rotate(360deg)}}' +
   // Reduced motion: the static two-tone ring still reads as "working".
   '@media (prefers-reduced-motion:reduce){.loading::after{animation:none}}' + '.credit{position:absolute;left:6px;bottom:6px;max-width:calc(100% - 12px);display:none;' + '  padding:3px 7px;border-radius:5px;background:rgba(0,0,0,.55);color:#fff;' + '  font:10px/1.2 system-ui,-apple-system,sans-serif;text-decoration:none;' + '  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;backdrop-filter:blur(6px)}' +
   // The credit is a SPAN holding one or two <a>s (Unsplash's prescribed
-  // form links the photographer AND Unsplash) — anchors style inline so
+  // form links the photographer AND Unsplash) - anchors style inline so
   // the overlay reads as one line of text.
   '.credit a{color:inherit;text-decoration:none}' + '.credit a:hover,.credit a:focus-visible{text-decoration:underline}' + ':host([data-filled][data-credit]) .credit{display:block}' +
-  // Exports must ship JUST the image — no hover controls, no credit chip
+  // Exports must ship JUST the image - no hover controls, no credit chip
   // (the host marks <html data-om-exporting> for the capture window; the
   // page-level hide script can't reach shadow DOM, this rule can).
   ':host-context([data-om-exporting]) .ctl,' + ':host-context([data-om-exporting]) .credit{display:none !important}' +
   // Print must ship just the image too: the hover-gated controls can be
-  // mid-hover when print() fires, and the credit chip is screen chrome —
-  // the same rule the capture window gets, keyed on print media instead
+  // mid-hover when print() fires, and the credit chip is screen chrome -     // the same rule the capture window gets, keyed on print media instead
   // of the host's data-om-exporting mark (the print path sets no mark).
   '@media print{.ctl,.credit{display:none !important}}' +
   // No export-window mask rules here on purpose: the export capture
   // releases the replacement mask by REMOVING data-swapping (the
   // shadow-root pass in pages/export/shared.ts HIDE_EXPORT_CHROME_SCRIPT)
-  // — attribute removal works in every engine (:host-context is
+  // - attribute removal works in every engine (:host-context is
   // Chromium-only), is scoped by construction to slots actually
   // mid-swap, and hides the spinner through the same gate. A masked img
   // would otherwise be silently dropped from PPTX decks (the capture
   // walk skips visibility:hidden imgs).
   // Attribution error tile: REPLACES the photo when an Unsplash src has
-  // no credit attribute — rendering the photo uncredited is the terms
+  // no credit attribute - rendering the photo uncredited is the terms
   // violation, so the photo must not appear at all.
   // Calm and neutral on purpose (review feedback): the tile informs the
   // user; the fix instructions are machine-facing (usage docblock, tool
@@ -54260,13 +56017,13 @@ try { (() => {
 
     /** Duplicate-slide hook (called by deck-stage, see its
      *  _remintDuplicateIds): copy this id's stored image, if any, under a
-     *  freshly minted key and return that key — so a duplicated slide's
+     *  freshly minted key and return that key - so a duplicated slide's
      *  slot keeps its dropped photo instead of reverting to the
      *  placeholder. 'isFree' is the caller's uniqueness check (document
      *  ids); candidates must ALSO be unused in the sidecar, which can
      *  hold keys from other pages sharing the project root. (An EMPTY
      *  slot on another page leaves no sidecar entry, so its id is not
-     *  detectable here — a minted key can collide with it and that slot
+     *  detectable here - a minted key can collide with it and that slot
      *  would show this photo. Same blast radius as two pages reusing an
      *  id by hand, which the shared sidecar already permits.) Returns null
      *  when no id could be minted (caller strips the id, today's
@@ -54274,7 +56031,7 @@ try { (() => {
     static cloneSlot(fromId, isFree) {
       if (typeof fromId !== 'string' || !fromId) return null;
       // Pre-hydration the store can't veto candidates or source the copy
-      // — degrade to the strip (today's behavior) rather than mint
+      // - degrade to the strip (today's behavior) rather than mint
       // against keys we can't see yet. Any rendered (= droppable) slot
       // means load() has already settled.
       if (!loaded) return null;
@@ -54284,7 +56041,7 @@ try { (() => {
         if (toId === fromId) continue;
         if (slots[toId] !== undefined) {
           // Reuse a key holding this exact value (bytes AND crop) if no
-          // live element here owns it — a duplicate op the host refused
+          // live element here owns it - a duplicate op the host refused
           // after minting leaves such a key behind, and reusing keeps
           // refused retries from accumulating one orphaned copy per
           // attempt. Full equality (not just bytes) so a byte-identical
@@ -54306,7 +56063,7 @@ try { (() => {
       super();
       // clonable: rail thumbnails deep-clone slides and carry this shadow
       // along; reuse an already-cloned root so upgrade-after-clone works.
-      // (Deliberately NOT serializable — a getHTML consumer would embed
+      // (Deliberately NOT serializable - a getHTML consumer would embed
       // multi-MB sidecar data-URLs into serialized page HTML.)
       const root = this.shadowRoot || this.attachShadow({
         mode: 'open',
@@ -54315,14 +56072,14 @@ try { (() => {
       // .spill and .ctl sit OUTSIDE .frame so overflow:hidden + border-radius
       // on the frame (circle, pill, rounded) can't clip them.
       root.innerHTML = '<style>' + stylesheet + '</style>' + '<div class="frame" part="frame">' + '  <img part="image" alt="" draggable="false" style="display:none">' + '  <div class="empty" part="empty">' + icon + '    <div class="cap"></div>' + '    <div class="sub">or <u>browse files</u></div></div>' + '  <div class="attr-error" part="attribution-error">' + warnIcon + '    <div class="cap">This photo needs attribution</div></div>' + '  <div class="loading" part="loading"></div>' + '  <div class="ring" part="ring"></div>' + '</div>' +
-      // Outside .frame, like .spill/.ctl — the frame's overflow:hidden +
+      // Outside .frame, like .spill/.ctl - the frame's overflow:hidden +
       // border-radius/clip-path would cut the credit off on circle/pill/mask.
       // A SPAN, not an <a>: the prescribed Unsplash credit holds two links
       // (photographer + Unsplash), built per-render in _render().
       '<span class="credit" part="credit"></span>' + '<div class="spill" popover="manual" data-dc-edit-transparent>' + '  <img class="ghost" alt="" draggable="false">' + '  <div class="handle" data-c="nw"></div><div class="handle" data-c="ne"></div>' + '  <div class="handle" data-c="sw"></div><div class="handle" data-c="se"></div>' + '</div>' +
       // data-dc-edit-transparent: the DC editor's edit-mode picker lets
       // clicks through for chrome marked with it (EDIT_TRANSPARENT_SEL)
-      // — without it, Replace/Edit clicks in Edit mode are swallowed by
+      // - without it, Replace/Edit clicks in Edit mode are swallowed by
       // element selection and the controls look dead.
       '<div class="ctl" popover="manual" data-dc-edit-transparent><button data-act="replace" title="Replace image">Replace</button>' + '  <button data-act="edit" title="Reframe image">Edit</button></div>' + '<input type="file" accept="' + ACCEPT.join(',') + '" hidden>';
       this._frame = root.querySelector('.frame');
@@ -54344,13 +56101,12 @@ try { (() => {
       this._depth = 0;
       this._gen = 0;
       // Encode-in-flight marker (the owning _ingest generation): while set,
-      // the same-src "nothing in flight" clear in _render must not fire —
-      // the stored value still points at the OLD image until the encode
+      // the same-src "nothing in flight" clear in _render must not fire -       // the stored value still points at the OLD image until the encode
       // lands, so that clear would unmask the stale image mid-replace.
       this._swapGen = 0;
       // Render-owned swap in flight: set when _render assigns a new src,
       // cleared only by the img's own load/error (or the empty branch).
-      // img.complete CANNOT stand in for this — setting src only QUEUES
+      // img.complete CANNOT stand in for this - setting src only QUEUES
       // the current-request swap (a microtask), so synchronously after an
       // assignment, complete still reports the OLD settled request. The
       // pick path does exactly that: the host sets src, credit, and
@@ -54368,13 +56124,13 @@ try { (() => {
         y: 0
       };
       this._subFn = () => this._render();
-      // Shadow-DOM listeners live with the shadow DOM — bound once here so
+      // Shadow-DOM listeners live with the shadow DOM - bound once here so
       // disconnect/reconnect (e.g. React remount) doesn't stack handlers.
       this._empty.addEventListener('click', () => this._input.click());
       root.addEventListener('click', e => {
         const act = e.target && e.target.getAttribute && e.target.getAttribute('data-act');
         if (!act) return;
-        // The hidden controls are opacity-0 but still tabbable — without
+        // The hidden controls are opacity-0 but still tabbable - without
         // this gate a keyboard user could drive them on a read-only share
         // link (mirrors the dblclick handler's editable gate).
         if (!this.hasAttribute('data-editable')) return;
@@ -54399,7 +56155,7 @@ try { (() => {
         if (f) this._ingest(f);
         this._input.value = '';
       });
-      // naturalWidth/Height aren't known until load — re-apply so the cover
+      // naturalWidth/Height aren't known until load - re-apply so the cover
       // baseline is computed from real dimensions, not the 100%×100% fallback.
       // load/error also release the replacement-in-flight mask (via the
       // single discipline in _releaseMask): the swap is only revealed once
@@ -54414,7 +56170,7 @@ try { (() => {
         this._loadPending = false;
         this._releaseMask(true);
       });
-      // Gated only on editable — any filled slot can be repositioned/scaled,
+      // Gated only on editable - any filled slot can be repositioned/scaled,
       // regardless of fit. Share links (no writeFile) stay static.
       this.addEventListener('dblclick', e => {
         if (!this.hasAttribute('data-editable') || !this._reframes()) return;
@@ -54438,7 +56194,7 @@ try { (() => {
         if (corner) {
           // Resize about the OPPOSITE corner. Viewport-px throughout (rect
           // fw/fh, not clientWidth) so the math survives a transform:scale()
-          // ancestor — deck_stage renders slides scaled-to-fit.
+          // ancestor - deck_stage renders slides scaled-to-fit.
           const iw = this._img.naturalWidth || 1,
             ih = this._img.naturalHeight || 1;
           const contain = (this.getAttribute('fit') || 'cover').toLowerCase() === 'contain';
@@ -54497,8 +56253,7 @@ try { (() => {
         this._spill.addEventListener('pointerup', up);
         this._spill.addEventListener('pointercancel', up);
       });
-      // Wheel zoom stays available inside reframe mode as a trackpad nicety —
-      // zooms toward the cursor (offset' = cursor·(1-k) + offset·k).
+      // Wheel zoom stays available inside reframe mode as a trackpad nicety -       // zooms toward the cursor (offset' = cursor·(1-k) + offset·k).
       this.addEventListener('wheel', e => {
         if (!this.hasAttribute('data-reframe')) return;
         e.preventDefault();
@@ -54519,7 +56274,7 @@ try { (() => {
       });
     }
     connectedCallback() {
-      // Warn once per page — an id-less slot works for the session but
+      // Warn once per page - an id-less slot works for the session but
       // cannot persist, and two id-less slots would share nothing.
       if (!this.id && !ImageSlot._warned) {
         ImageSlot._warned = true;
@@ -54533,8 +56288,7 @@ try { (() => {
       // The host may inject window.omelette.writeFile AFTER the first render;
       // re-render on hover so the editable-gated controls reliably appear.
       this.addEventListener('pointerenter', this._subFn);
-      // width%/height% in _applyView encode the frame aspect at call time —
-      // a host resize (responsive grid, pane divider) would stretch the
+      // width%/height% in _applyView encode the frame aspect at call time -       // a host resize (responsive grid, pane divider) would stretch the
       // image until the next _render. Re-render on size change: _render()
       // re-seeds _view from stored before clamp/apply, so a shrink→grow
       // cycle round-trips instead of ratcheting x/y toward the narrower
@@ -54555,7 +56309,7 @@ try { (() => {
         this._ro.disconnect();
         this._ro = null;
       }
-      // commit=false: a disconnect is not a user intent — committing here
+      // commit=false: a disconnect is not a user intent - committing here
       // would persist whatever half-finished drag a React remount or DOM
       // splice happened to interrupt. Deliberate exits commit on their own
       // paths (Escape/click-out/toggle), and unloads commit via pagehide.
@@ -54654,7 +56408,7 @@ try { (() => {
     }
 
     // Reframe state lives only in this DOM until commit, invisible to the
-    // host's dirty signals — announce enter/exit so the host can hold
+    // host's dirty signals - announce enter/exit so the host can hold
     // auto-reloads for exactly the gesture (the guest bundle forwards
     // image-slot:reframe to the host as imageSlotReframe). Dispatched on
     // the element (composed, so it escapes shadow roots) while connected;
@@ -54678,13 +56432,13 @@ try { (() => {
       this._input.click();
     }
 
-    // A src write is a newer intent for this slot's content — the host
-    // pick path (setImageSlotImage) or an agent edit — so it must win
+    // A src write is a newer intent for this slot's content - the host
+    // pick path (setImageSlotImage) or an agent edit - so it must win
     // over any encode still in flight from an earlier drop: left live,
     // that encode lands later, passes _ingest's gen guard, and its
     // setSlot silently overwrites the pick (the stored value shadows
     // src in _render). Bumping _gen kills the encode before its own
-    // _swapGen clear runs, so clear the dead claim here too — otherwise
+    // _swapGen clear runs, so clear the dead claim here too - otherwise
     // _releaseMask (gated on !_swapGen) never fires and the pick's
     // spinner is stranded. src ONLY: the pick sets credit/credit-href
     // in the same task, and clearing _swapGen on those would let the
@@ -54697,7 +56451,7 @@ try { (() => {
       if (this.shadowRoot) this._render();
     }
 
-    // handleEvent — one listener object for all four drag events keeps the
+    // handleEvent - one listener object for all four drag events keeps the
     // add/remove symmetric and the depth counter correct.
     handleEvent(e) {
       if (e.type === 'dragenter' || e.type === 'dragover') {
@@ -54708,7 +56462,7 @@ try { (() => {
         if (e.type === 'dragenter') this._depth++;
         this.setAttribute('data-over', '');
       } else if (e.type === 'dragleave') {
-        // dragenter/leave fire for every descendant crossing — count depth
+        // dragenter/leave fire for every descendant crossing - count depth
         // so hovering the icon inside the empty state doesn't flicker.
         if (--this._depth <= 0) {
           this._depth = 0;
@@ -54731,10 +56485,10 @@ try { (() => {
       }
       // toDataUrl can take hundreds of ms on a large photo. A Clear or a
       // newer drop during that window would be clobbered when this await
-      // resumes — bump + capture a generation so stale encodes bail.
+      // resumes - bump + capture a generation so stale encodes bail.
       const gen = ++this._gen;
       // Replacing a shown image: surface the swap through the encode too,
-      // not just the decode — otherwise the old photo sits there with no
+      // not just the decode - otherwise the old photo sits there with no
       // feedback while the canvas re-encode runs. An empty slot keeps its
       // placeholder (no spinner) until the encode lands, as before.
       // _swapGen guards the mask against re-renders DURING the encode
@@ -54749,7 +56503,7 @@ try { (() => {
         const w = this.clientWidth || this.offsetWidth || MAX_DIM;
         const url = await toDataUrl(file, w);
         if (gen !== this._gen) return;
-        // Only exit reframe once the new image is in hand — a rejected type
+        // Only exit reframe once the new image is in hand - a rejected type
         // or decode failure leaves the in-progress crop untouched.
         this._exitReframe(false);
         // Clear BEFORE setSlot: its synchronous re-render must see no
@@ -54772,7 +56526,7 @@ try { (() => {
       } catch (err) {
         if (gen !== this._gen) return;
         this._swapGen = 0;
-        // Reveal the kept old image — unless another replacement (a
+        // Reveal the kept old image - unless another replacement (a
         // remote pick's src swap) is still in flight, in which case the
         // mask stays until THAT image settles (its load/error releases).
         this._releaseMask();
@@ -54799,7 +56553,7 @@ try { (() => {
       }, 3000);
     }
 
-    // Reframing (pan/resize) is available on any filled slot — the user can
+    // Reframing (pan/resize) is available on any filled slot - the user can
     // always reposition/scale. `fit` only sets the initial baseline (see
     // _geom): contain starts fully-visible, cover starts frame-filling.
     _reframes() {
@@ -54808,9 +56562,9 @@ try { (() => {
 
     // The single release discipline for the replacement-in-flight mask
     // (data-swapping). The mask comes off only when BOTH hold:
-    //  - no encode is pending (_swapGen) — mid-encode the stored value
+    //  - no encode is pending (_swapGen) - mid-encode the stored value
     //    still resolves to the old image, so any reveal paints it;
-    //  - the frame img has settled on its current src — an unsettled src
+    //  - the frame img has settled on its current src - an unsettled src
     //    means some replacement is still in flight (e.g. a remote pick),
     //    whoever started it, and revealing would paint the previous
     //    frame. The load/error listeners pass settled=true (the event IS
@@ -54818,7 +56572,7 @@ try { (() => {
     //    other callers rely on the complete flag (covers loaded AND
     //    failed).
     // Every release path funnels through here EXCEPT _render's empty
-    // branch (the img is being cleared — nothing will ever settle).
+    // branch (the img is being cleared - nothing will ever settle).
     _releaseMask(settled) {
       if (!this._swapGen && !this._loadPending && (settled || this._img.complete)) {
         this.removeAttribute('data-swapping');
@@ -54830,7 +56584,7 @@ try { (() => {
     // contain = fit fully inside (letterboxed). Zooming a contain image past
     // s where it overflows naturally becomes a crop. Null until the img has
     // loaded (naturalWidth is 0 before that) or when the slot has no layout
-    // box — ResizeObserver fires with a 0×0 rect under display:none, and
+    // box - ResizeObserver fires with a 0×0 rect under display:none, and
     // clamping against a degenerate 1×1 frame would silently pull the stored
     // pan toward zero.
     _geom() {
@@ -54861,14 +56615,14 @@ try { (() => {
     _applyView() {
       const g = this._geom();
       // Top-layer controls: pin to the frame's top-right in viewport px
-      // (the same 8px inset as the in-frame layout; unscaled — top-layer UI
+      // (the same 8px inset as the in-frame layout; unscaled - top-layer UI
       // reads as chrome, not page content). BEFORE the geometry branch:
       // placement needs only the frame rect, and a not-yet-loaded or broken
       // src must not leave the promoted strip floating unpositioned. Gated
       // on the popover actually being open: without the Popover API,
       // showPopover() threw (swallowed in _enterReframe), .ctl stays in
       // its in-frame absolute layout, and viewport-px coordinates would
-      // shove it off-frame — and matches(':popover-open') itself throws
+      // shove it off-frame - and matches(':popover-open') itself throws
       // there (unknown pseudo-class), hence the try/catch.
       if (this.hasAttribute('data-reframe')) {
         let onTop = false;
@@ -54882,7 +56636,7 @@ try { (() => {
         }
       }
       if (!g) {
-        // Dimensions not known yet (before img load) — centered fit so there
+        // Dimensions not known yet (before img load) - centered fit so there
         // is no flash of an unpositioned image before the geometry lands.
         const contain = (this.getAttribute('fit') || 'cover').toLowerCase() === 'contain';
         this._img.style.width = '100%';
@@ -54893,7 +56647,7 @@ try { (() => {
         return;
       }
       // Baseline (cover-fill or contain-fit) × view scale. Width/height and
-      // left/top are all frame-% — depends only on the frame aspect ratio, so
+      // left/top are all frame-% - depends only on the frame aspect ratio, so
       // a responsive resize keeps the same crop. The spill layer mirrors the
       // same box so its corners = image corners.
       const k = g.base * this._view.s;
@@ -54910,8 +56664,7 @@ try { (() => {
         // Top-layer spill: position in viewport px over the frame. The top
         // layer escapes ancestor transforms entirely, so EVERY term must be
         // in viewport units: getBoundingClientRect gives the frame's scaled
-        // origin AND size, and the rect/layout ratio rescales the ghost —
-        // sizing from layout px alone renders it 1/scale too large under a
+        // origin AND size, and the rect/layout ratio rescales the ghost -         // sizing from layout px alone renders it 1/scale too large under a
         // scaled deck slide. Inner ghost + handles stay box-relative.
         const r = this.getBoundingClientRect();
         const sx = g.fw ? r.width / g.fw : 1;
@@ -54958,7 +56711,7 @@ try { (() => {
       this._sub.style.display = editable ? '' : 'none';
 
       // Content. The sidecar is also writable by the agent's write_file
-      // tool, so its value isn't guaranteed canvas-originated — only accept
+      // tool, so its value isn't guaranteed canvas-originated - only accept
       // data:image/ URLs from it. The `src` attribute is author-controlled
       // (Claude wrote it into the HTML) so it passes through unchanged.
       let stored = this.id ? getSlot(this.id) : this._local;
@@ -54975,14 +56728,14 @@ try { (() => {
         };
       }
       this._cap.textContent = this.getAttribute('placeholder') || 'Drop an image';
-      // Toggle via style.display — the [hidden] attribute alone loses to
+      // Toggle via style.display - the [hidden] attribute alone loses to
       // the display:flex / display:block rules in the stylesheet above.
-      // An Unsplash src with no credit attribute must NOT render — showing
+      // An Unsplash src with no credit attribute must NOT render - showing
       // the photo uncredited is the Unsplash-terms violation itself. The
       // error tile replaces the photo until the credit is written. A
       // user-dropped image is the user's own content and always renders.
       // Trimmed: credit is agent/user-editable content, and a whitespace-
-      // only value must count as missing — otherwise it would suppress the
+      // only value must count as missing - otherwise it would suppress the
       // error tile AND render an empty credit box (no text, no links),
       // exactly the unattributed state this gate exists to prevent.
       const credit = (this.getAttribute('credit') || '').trim();
@@ -54994,7 +56747,7 @@ try { (() => {
           // Replacing an already-shown image: mark the swap BEFORE setting
           // src so the stale frame is never revealed (see the data-swapping
           // stylesheet rules). First fill (prev empty) keeps the existing
-          // placeholder-until-load behavior — no spinner. _hidShowing
+          // placeholder-until-load behavior - no spinner. _hidShowing
           // covers the pick path's transient attribution-error wipe: prev
           // is gone, but an image WAS showing, so this is a replacement.
           if (prev || this._hidShowing) this.setAttribute('data-swapping', '');
@@ -55007,7 +56760,7 @@ try { (() => {
           this._img.src = url;
           this._ghost.src = url;
         } else {
-          // Same-src re-render — release if settled, so an ingest-set
+          // Same-src re-render - release if settled, so an ingest-set
           // spinner can't stick after a byte-identical re-upload (same
           // data URL, no further load event ever fires).
           this._releaseMask();
@@ -55020,7 +56773,7 @@ try { (() => {
         this._applyView();
       } else {
         this.removeAttribute('data-swapping');
-        // The src is being removed — no load/error will ever fire for it.
+        // The src is being removed - no load/error will ever fire for it.
         this._loadPending = false;
         // A transient attribution-error wipe of a showing image happens on
         // the pick path: the host sets src one setAttribute before credit,
@@ -55063,7 +56816,7 @@ try { (() => {
           a.textContent = text;
           return a;
         };
-        // Unsplash's prescribed credit is TWO links — the photographer's
+        // Unsplash's prescribed credit is TWO links - the photographer's
         // name to their profile (credit-href) and 'Unsplash' to the
         // homepage. Render that split whenever the text has the canonical
         // shape; other text keeps the legacy single-link rendering.

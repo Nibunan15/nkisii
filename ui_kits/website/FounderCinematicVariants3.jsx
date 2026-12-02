@@ -12,7 +12,7 @@ function useG(build){const root=React.useRef();const tl=React.useRef();React.use
 const tilt=(g,q,el,sel,ax=10,ay=6)=>{const rx=g.quickTo(q(sel),'rotationX',{duration:.9,ease:'power3'}),ry=g.quickTo(q(sel),'rotationY',{duration:.9,ease:'power3'});el.onpointermove=e=>{const r=el.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*ax);rx(((e.clientY-r.top)/r.height-.5)*-ay)};el.onpointerleave=()=>{rx(0);ry(0)}};
 const Chars=({w,color})=>w.split('').map((c,j)=><span key={j} data-ch="1" style={{display:'inline-block',whiteSpace:'pre',color}}>{c}</span>);
 
-/* 6a — Cover story: a magazine cover rises off the table, photo wipes in, giant name lands */
+/* 6a - Cover story: a magazine cover rises off the table, photo wipes in, giant name lands */
 function F6Cover(){const [root,replay]=useG((g,q,el)=>{
 g.set(q('[data-cover]'),{transformPerspective:1600,rotationX:62,y:220,z:-400,opacity:0});g.set(q('[data-photo]'),{clipPath:'polygon(100% 0,100% 0,100% 100%,100% 100%)'});g.set(q('[data-img]'),{scale:1.25});
 g.set(q('[data-ch]'),{yPercent:110,opacity:0});g.set(q('[data-rise]'),{y:20,opacity:0});g.set(q('[data-rule]'),{scaleX:0});g.set(q('[data-stamp]'),{scale:2.4,opacity:0,rotation:-24});
@@ -42,8 +42,8 @@ return <section ref={root} style={{...sec,background:'radial-gradient(ellipse 70
 </div></div>
 <Replay on={replay}/></section>;}
 
-/* 6b — The journey: the camera tracks along a 3D path of milestones and arrives at him */
-const MS=[['PSG College of Technology','Proud alumnus','school'],['Knowledge Business School','MBA — Finance & Marketing','graduation-cap'],['IIPE, Canada','Design & Facilitation of Experiential Learning','award'],['Life Academy','Certified “GOAL” facilitator','badge-check'],['Tamil Nadu Startup Award','2023 · Title Winner','trophy'],['12,000+','individuals trained','users']];
+/* 6b - The journey: the camera tracks along a 3D path of milestones and arrives at him */
+const MS=[['PSG College of Technology','Proud alumnus','school'],['Knowledge Business School','MBA - Finance & Marketing','graduation-cap'],['IIPE, Canada','Design & Facilitation of Experiential Learning','award'],['Life Academy','Certified “GOAL” facilitator','badge-check'],['Tamil Nadu Startup Award','2023 · Title Winner','trophy'],['12,000+','individuals trained','users']];
 function F6Journey(){const GAP=380;const [root,replay]=useG((g,q,el)=>{
 const cards=[...q('[data-ms]')];
 g.set(q('[data-track]'),{x:300});g.set(cards,{opacity:.25,scale:.85});g.set(q('[data-line]'),{scaleX:0});g.set(q('[data-final]'),{opacity:0,y:30});g.set(q('[data-photo]'),{clipPath:'inset(50% 50% 50% 50%)'});g.set(q('[data-path]'),{opacity:1});g.set(q('[data-ch]'),{yPercent:110});g.set(q('[data-rise]'),{y:20,opacity:0});
@@ -78,7 +78,7 @@ return <section ref={root} style={{...sec,perspective:1200}}>
 <div data-rise="1"><Ctas/></div></div></div>
 <Replay on={replay}/></section>;}
 
-/* 6c — Name window: the photo lives inside giant letters, which split apart in 3D to reveal him */
+/* 6c - Name window: the photo lives inside giant letters, which split apart in 3D to reveal him */
 function F6Letters(){const [root,replay]=useG((g,q,el)=>{
 const L=[...q('[data-big] > span')];
 g.set(q('[data-mask]'),{opacity:1});g.set(L,{yPercent:80,opacity:0,rotationX:-70,transformPerspective:800});g.set(q('[data-img]'),{scale:1.5});g.set(q('[data-frame]'),{opacity:0,scale:.9});g.set(q('[data-rise]'),{y:20,opacity:0});g.set(q('[data-ch]'),{yPercent:110});
@@ -108,7 +108,7 @@ return <section ref={root} style={{...sec,perspective:1200}}>
 <div data-rise="1"><Ctas/></div></div>
 <Replay on={replay}/></section>;}
 
-/* 6d — Kinetic slats: the portrait is cut into 3D prisms that turn to spell his quote, then turn back */
+/* 6d - Kinetic slats: the portrait is cut into 3D prisms that turn to spell his quote, then turn back */
 const NS=8,QS=['Clarity','in','thinking','creates','excellence','in','execution','.'];
 function F6Slats(){const PW=440,PH=560,SW=PW/NS;const [root,replay]=useG((g,q,el)=>{
 const S=[...q('[data-slat]')];
@@ -138,5 +138,5 @@ return <section ref={root} style={{...sec,background:'radial-gradient(ellipse 40
 <div data-rise="1"><Ctas/></div></div>
 <Replay on={replay}/></section>;}
 
-window.FOUNDER_CINEMATIC_VARIANTS_R3=[['6a','Cover story',F6Cover,'A magazine “Founder Issue” cover rises off the table in 3D; the photo wipes in on a diagonal, the giant name lands letter-by-letter and a TN Startup Award 2023 seal stamps on.'],['6b','The journey',F6Journey,'The camera tracks along a glowing 3D path through his milestones — PSG Tech → MBA → IIPE → GOAL → TN Startup Award → 12,000+ — then the portrait irises open at the end.'],['6c','Name window',F6Letters,'His photo first appears only inside giant “AJITH” letters; the letters then fly apart in 3D and the window shrinks into the portrait frame.'],['6d','Kinetic slats',F6Slats,'The portrait is cut into eight 3D prisms that assemble in, then periodically turn to spell his quote on their sides and turn back.']];
+window.FOUNDER_CINEMATIC_VARIANTS_R3=[['6a','Cover story',F6Cover,'A magazine “Founder Issue” cover rises off the table in 3D; the photo wipes in on a diagonal, the giant name lands letter-by-letter and a TN Startup Award 2023 seal stamps on.'],['6b','The journey',F6Journey,'The camera tracks along a glowing 3D path through his milestones - PSG Tech → MBA → IIPE → GOAL → TN Startup Award → 12,000+ - then the portrait irises open at the end.'],['6c','Name window',F6Letters,'His photo first appears only inside giant “AJITH” letters; the letters then fly apart in 3D and the window shrinks into the portrait frame.'],['6d','Kinetic slats',F6Slats,'The portrait is cut into eight 3D prisms that assemble in, then periodically turn to spell his quote on their sides and turn back.']];
 })();

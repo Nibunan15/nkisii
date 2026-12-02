@@ -13,7 +13,7 @@ const Replay=({on})=><button onClick={on} style={{all:'unset',cursor:'pointer',p
 const Next=({o})=><div style={{position:'absolute',left:0,right:0,bottom:56,display:'flex',justifyContent:'center',alignItems:'center',gap:14,opacity:o,transform:`translateY(${(1-o)*14}px)`}}><span style={{width:40,height:1,background:'var(--teal-400)'}}></span><span style={{font:'var(--text-eyebrow)',letterSpacing:'var(--ls-eyebrow)',textTransform:'uppercase',color:'var(--fg-accent)'}}>Our Services</span><span style={{width:40,height:1,background:'var(--teal-400)'}}></span></div>;
 const KEY=w=>w==='best'||w==='version';
 
-/* 1a — Hyperspace: words fly out of deep space and lock into the line */
+/* 1a - Hyperspace: words fly out of deep space and lock into the line */
 const WORDS=[...L1.split(' ').map(w=>[w,0]),...L2.split(' ').map(w=>[w,1])];
 const STREAKS=Array.from({length:70},(_,i)=>[(rnd(i,1)-.5)*2400,(rnd(i,2)-.5)*1400,rnd(i,3)*3000,60+rnd(i,4)*180]);
 function T1Hyper(){const [lt,t,replay]=useLoop(11000);const [m,ph]=usePtr();const speed=1-eo((lt-500)/3200);const travel=lt*1.6+ (1-eo(lt/3500))*lt*2.4;const out=eio((lt-9800)/1000);const hl=eo((lt-3600)/800);
@@ -26,7 +26,7 @@ return <section {...ph} style={{...sec,perspective:900}}>
 <div style={{display:'flex',gap:'.26em',transformStyle:'preserve-3d'}}>{row(0)}</div><div style={{display:'flex',gap:'.26em',transformStyle:'preserve-3d'}}>{row(1)}</div></div>
 <Next o={eo((lt-4400)/800)*(1-out)}/><Replay on={replay}/></section>;}
 
-/* 1b — Convergence: organization and individuals swing in from two sides and meet */
+/* 1b - Convergence: organization and individuals swing in from two sides and meet */
 const P2=Array.from({length:80},(_,i)=>[i%2?1:-1,rnd(i,1),rnd(i,2),rnd(i,3)]);
 function T1Converge(){const [lt,t,replay]=useLoop(11000);const [m,ph]=usePtr();const out=eio((lt-9800)/1000);
 const l1=L1.split('');const a=eo((lt-1700)/1500),b=eo((lt-1900)/1500),amp=eo((lt-3100)/900);const burst=clamp((lt-3300)/1400);
@@ -42,7 +42,7 @@ return <section {...ph} style={{...sec,perspective:1100}}>
 <div style={{position:'absolute',left:'50%',top:390,width:720,marginLeft:-360,height:1,background:'linear-gradient(90deg,transparent,var(--teal-400),transparent)',transform:`scaleX(${eo((lt-3400)/900)})`,opacity:1-out}}></div>
 <Next o={eo((lt-4200)/800)*(1-out)}/><Replay on={replay}/></section>;}
 
-/* 1c — Extruded monument: "BEST VERSION" as solid 3D type under a moving spotlight */
+/* 1c - Extruded monument: "BEST VERSION" as solid 3D type under a moving spotlight */
 const LAY=16;
 function T1Extrude(){const [lt,t,replay]=useLoop(12000);const [m,ph]=usePtr();const out=eio((lt-10800)/1000);const e=eo((lt-400)/2400);const ry=(1-e)*-55+Math.sin(lt/2200)*9*e+m.x*14;const rx=(1-e)*60+Math.sin(lt/3100)*4*e+m.y*-8;const sw=((lt-2400)%4200)/4200;const top=eo((lt-1600)/800),bot=eo((lt-2600)/900);
 const word={font:'800 150px/1 var(--font-display, serif)',letterSpacing:'-.03em',textTransform:'uppercase',whiteSpace:'nowrap'};
@@ -58,7 +58,7 @@ return <section {...ph} style={sec}>
 <div style={{position:'absolute',left:0,right:0,top:470,textAlign:'center',font:'600 36px var(--font-display, serif)',color:'var(--fg-1)',opacity:bot*(1-out),transform:`translateY(${(1-bot)*20}px)`}}>of the organization <span style={{color:'var(--teal-400)'}}>&amp;</span> individuals</div>
 <Next o={eo((lt-3400)/800)*(1-out)}/><Replay on={replay}/></section>;}
 
-/* 1d — Split-flap board: characters flap and settle, reflected on a glossy floor */
+/* 1d - Split-flap board: characters flap and settle, reflected on a glossy floor */
 const CH='ABCDEFGHIJKLMNOPRSTUVWXYZ&';
 const R1=L1.toUpperCase(),R2=L2.toUpperCase();
 function Board({lt,refl}){return <div style={{display:'flex',flexDirection:'column',gap:10,alignItems:'center'}}>{[R1,R2].map((row,r)=><div key={r} style={{display:'flex',gap:4}}>{row.split('').map((c,i)=>{const settle=500+r*700+i*55+rnd(i+r*40,1)*500;const done=lt>settle;const sp=c===' ';const k=r===0&&i>=13&&i<=24&&!sp;const ph=(lt%90)/90;const ch=done?c:(sp&&lt>settle-300?' ':CH[Math.floor(rnd(i+r*40,Math.floor(lt/90))*CH.length)]);
@@ -89,5 +89,5 @@ return <div ref={ref} {...ph} style={{gridColumn:'1 / -1',position:'relative',di
 {bottom!==null&&<span style={{position:'relative',font:'600 clamp(18px,2.8vw,36px)/1.25 var(--font-display, serif)',color:'var(--fg-1)',textAlign:'center',textWrap:'balance',maxWidth:900,opacity:bot,transform:`translateY(${(1-bot)*16}px)`}}>{bottom||<>of the organization <span style={{color:'var(--teal-400)'}}>&amp;</span> individuals</>}</span>}
 </div>;}
 window.MonumentBand=MonumentBand;window.TaglineMonument=MonumentBand;
-window.TAGLINE_VARIANTS=[['1a','Hyperspace',T1Hyper,'Light streaks rush past as each word flies out of deep space and locks into place; “best version” ignites in teal with an underline wipe.'],['1b','Convergence',T1Converge,'“the organization” and “individuals” swing in from opposite sides in 3D and meet at a spinning “&” — particles from both sides collide into one.'],['1c','Extruded monument',T1Extrude,'“BEST VERSION” as solid extruded 3D type that turns under a spotlight cone with a moving chrome glint; the rest of the line frames it.'],['1d','Split-flap board',T1Flap,'A departures-board: every character flaps through letters and settles, “best version” lands on teal tiles, reflected on a glossy floor.']];
+window.TAGLINE_VARIANTS=[['1a','Hyperspace',T1Hyper,'Light streaks rush past as each word flies out of deep space and locks into place; “best version” ignites in teal with an underline wipe.'],['1b','Convergence',T1Converge,'“the organization” and “individuals” swing in from opposite sides in 3D and meet at a spinning “&” - particles from both sides collide into one.'],['1c','Extruded monument',T1Extrude,'“BEST VERSION” as solid extruded 3D type that turns under a spotlight cone with a moving chrome glint; the rest of the line frames it.'],['1d','Split-flap board',T1Flap,'A departures-board: every character flaps through letters and settles, “best version” lands on teal tiles, reflected on a glossy floor.']];
 })();

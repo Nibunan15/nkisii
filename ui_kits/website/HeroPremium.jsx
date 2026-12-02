@@ -32,7 +32,7 @@ return <section id="home" ref={ref} onMouseMove={onMove} onMouseLeave={onLeave} 
 </div>
 <div className="nk-hero-media" style={{position:'relative',height:470,...par(14,10)}}>
 <div style={{position:'absolute',inset:0,overflow:'hidden',clipPath:'polygon(0 0,100% 0,100% calc(100% - 28px),calc(100% - 28px) 100%,0 100%)'}}>
-<div data-anim="1" style={{position:'absolute',inset:0,animation:A('nkZoom',1.9,.6)+',nkDrift 16s ease-in-out 2.5s infinite alternate'}}><image-slot id="site-hero" shape="rect" placeholder="Hero photo"></image-slot></div>
+<div data-anim="1" style={{position:'absolute',inset:0,animation:A('nkZoom',1.9,.6)+',nkDrift 16s ease-in-out 2.5s infinite alternate'}}><image-slot id="site-hero" shape="rect" src="https://nkisi.in/wp-content/uploads/elementor/thumbs/people-discussion-5069845_1920-4-1-1024x683-1-qrkx232j7zitsnc4x5azyrr0c36uqyw7843fxdd610.jpg" placeholder="Hero photo"></image-slot></div>
 <div data-anim="1" style={{position:'absolute',inset:0,background:'var(--teal-400)',transformOrigin:'top',transform:'scaleY(0)',pointerEvents:'none',animation:A('nkWipe',1,.85,E2)}}></div>
 <div data-anim="1" style={{position:'absolute',inset:0,background:'var(--ink-700)',transformOrigin:'top',transform:'scaleY(0)',pointerEvents:'none',animation:A('nkWipe',1,.55,E2)}}></div>
 <div style={{position:'absolute',left:0,right:0,bottom:0,height:120,background:'linear-gradient(to top,rgba(7,14,15,.7),rgba(7,14,15,0))',pointerEvents:'none'}}></div></div>

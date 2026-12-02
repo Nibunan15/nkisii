@@ -1,6 +1,6 @@
 (()=>{
 /* Founder bird → portrait reveal. Asset spec: assets/founder-bird/african-grey-flight.webm (VP9 + alpha) and/or .mov (HEVC + alpha, Safari).
-   Clip: bird filmed in place, facing right, ~3.5s — flapping flight (0–2.5s) then landing + wing fold (2.5–3.5s), holds last frame. */
+   Clip: bird filmed in place, facing right, ~3.5s - flapping flight (0-2.5s) then landing + wing fold (2.5-3.5s), holds last frame. */
 const BASE=()=>window.NK_ASSET_BASE||'../../';
 const SRC=[['assets/founder-bird/african-grey-flight.webm','video/webm; codecs="vp9"'],['assets/founder-bird/african-grey-flight.mov','video/mp4; codecs="hvc1"'],['assets/founder-bird/african-grey.mp4','video/mp4',true]];
 const TINT=true;
@@ -16,7 +16,7 @@ const nextF=(cb)=>{let done=false;const id=requestAnimationFrame(n=>{if(done)ret
 const cl=x=>Math.max(0,Math.min(1,x)),lerp=(a,b,u)=>a+(b-a)*u,easeOut=x=>1-Math.pow(1-x,3);
 
 
-/* Procedural African Grey — drawn every frame on an offscreen canvas with genuinely flapping, splaying and folding wings. Used when no video clip is present. */
+/* Procedural African Grey - drawn every frame on an offscreen canvas with genuinely flapping, splaying and folding wings. Used when no video clip is present. */
 const PW=420,PH=420;
 function featherScallops(c,cx,cy,rx,ry,rows,alpha){c.save();c.beginPath();c.ellipse(cx,cy,rx,ry,0,0,Math.PI*2);c.clip();c.strokeStyle='rgba(255,255,255,'+alpha+')';c.lineWidth=1.1;const st=9;for(let r=0;r<rows;r++){const y=cy-ry+r*st+4;for(let x=cx-rx+(r%2?st/2:0);x<cx+rx;x+=st){c.beginPath();c.arc(x,y,st*.55,Math.PI*.15,Math.PI*.85);c.stroke()}}c.restore()}
 function drawWing(c,ang,splay,fold,far){c.save();c.translate(far?20:8,far?-26:-16);c.rotate(ang*Math.PI/180);
